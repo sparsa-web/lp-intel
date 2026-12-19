@@ -21,9 +21,10 @@ def line(it):
     if len(it)==4: f,lp,st,dt=it; return f"<li><b>{e(f)}</b> — {e(lp)} — {e(st)} — {e(dt)}</li>"
     f,st,dt=it; return f"<li><b>{e(f)}</b> — {e(st)} — {e(dt)}</li>"
 def block(rows):
-    rows=[dict(r,items=[i for i in r['items'] if keep(i[-1])]) for r in rows]; rows=[r for r in rows if r['items']]
-    return "".join(f"<h3>{e(r['gp'])}</h3><ul>{''.join(line(i) for i in r['items'])}</ul>" for r in sorted(rows,key=lambda r:r['gp'].lower()))
-s3="".join(f"<h3>{e(r['gp'])}</h3><ul><li>{e(r['text'])}</li></ul>" for r in sorted([r for r in d['s3'] if keep(r['text'])],key=lambda r:r['gp'].lower()))
+    rows=[dict(r,items=sorted([i for i in r['items'] if keep(i[-1])],key=lambda i:when(i[-1]),reverse=True)) for r in rows]; rows=[r for r in rows if r['items']]
+    rows.sort(key=lambda r:(r['items'][0] and when(r['items'][0][-1]),r['gp'].lower()),reverse=True)
+    return "".join(f"<h3>{e(r['gp'])}</h3><ul>{''.join(line(i) for i in r['items'])}</ul>" for r in rows)
+s3="".join(f"<h3>{e(r['gp'])}</h3><ul><li>{e(r['text'])}</li></ul>" for r in sorted([r for r in d['s3'] if keep(r['text'])],key=lambda r:when(r['text']),reverse=True))
 H=lambda t:f'<div class="hd">{t}</div>'
 cut=(datetime.date.fromisoformat(upd)-datetime.timedelta(days=7)).isoformat()
 NAMES=[("s1","1. New LP Commitments"),("s2","2. Under Active Review"),("s3","3. SEC Form D / New Raises"),("s4a","4A. Media-Reported Launches (actively raising)"),("s4b","4B. Recent Final Closes")]
