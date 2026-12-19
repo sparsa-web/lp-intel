@@ -124,17 +124,6 @@
    ]
   },
   {
-   "gp": "Canal Grande / Lambtown / Triangle Investment Opportunities II",
-   "items": [
-    [
-     "$1B each",
-     "CalPERS",
-     "Private equity / opportunistic",
-     "Nov (disclosed)"
-    ]
-   ]
-  },
-  {
    "gp": "Clayton, Dubilier & Rice",
    "items": [
     [
@@ -149,10 +138,10 @@
    "gp": "Copenhagen Infrastructure Partners",
    "items": [
     [
-     "Fund not specified",
-     "Norges Bank IM $1.35B, New Mexico SIC $225M",
+     "CI VI (Copenhagen Infrastructure VI, renewable energy)",
+     "Norges Bank IM $1.36B (\u20ac1.2B)",
      "Infrastructure",
-     "Q4"
+     "Oct 1 (NBIM)"
     ]
    ]
   },
@@ -199,10 +188,10 @@
    "gp": "GB Palisade",
    "items": [
     [
-     "$750M",
+     "GB Palisade Partners, L.P. $750M",
      "CalPERS",
-     "Private equity",
-     "Nov (disclosed)"
+     "Private equity (middle-market buyout)",
+     "Sep (Dakota; disclosed Nov)"
     ]
    ]
   },
@@ -249,21 +238,10 @@
    "gp": "GoldenTree",
    "items": [
     [
-     "$2.996B",
+     "CalPERS customized private credit account with GoldenTree $2.996B",
      "CalPERS",
      "Private credit",
-     "Nov (disclosed)"
-    ]
-   ]
-  },
-  {
-   "gp": "Grand Isle / Innovation Opportunities II",
-   "items": [
-    [
-     "$1B / $872M",
-     "CalPERS",
-     "Private equity / opportunistic",
-     "Nov (disclosed)"
+     "Sep (Dakota; disclosed Nov)"
     ]
    ]
   },
@@ -282,7 +260,7 @@
    "gp": "IFM Investors",
    "items": [
     [
-     "$250M",
+     "IFM Global Value-Add Infrastructure Fund SCSp $250M",
      "Connecticut CRPTF",
      "Infrastructure",
      "Sep 11 (IREI)"
@@ -348,10 +326,10 @@
    "gp": "Meridiam",
    "items": [
     [
-     "$280M",
+     "Meridiam Infrastructure North America Core Infrastructure Fund (MINA CIF) $280M",
      "Maine PERS",
      "Infrastructure",
-     "Q4"
+     "Nov 2 (IREI)"
     ]
    ]
   },
@@ -431,10 +409,10 @@
    "gp": "Reverence Capital Partners",
    "items": [
     [
-     "Up to $130M (new manager)",
+     "PE Opportunities Fund IV, up to $100M + $30M co-invest sidecar (new manager)",
      "Penn SERS",
      "Financial services PE",
-     "Oct"
+     "Oct 7 (Alternatives Watch)"
     ]
    ]
   },
@@ -464,7 +442,7 @@
    "gp": "Sixth Street",
    "items": [
     [
-     "TAO Partners (G) $2.35B",
+     "Sixth Street Cottonwood Strategic Holdings I $1B",
      "CalPERS",
      "Private credit",
      "Nov (disclosed)"
@@ -489,13 +467,13 @@
    ]
   },
   {
-   "gp": "Two Seventy St. Marks Credit",
+   "gp": "J.P. Morgan Asset Management",
    "items": [
     [
-     "$800M",
+     "Two Seventy St. Marks Credit Partners, L.P. $500M",
      "Florida SBA",
-     "Private credit",
-     "Q3 slate (disclosed Sep)"
+     "Private credit (direct lending)",
+     "Jul 15 (Bloomberg)"
     ]
    ]
   },
@@ -522,10 +500,32 @@
    ]
   },
   {
-   "gp": "Wings Fund",
+   "gp": "RedBird Capital Partners",
    "items": [
     [
-     "$500M",
+     "Canal Grande Fund $1B",
+     "CalPERS",
+     "Private equity",
+     "Nov (disclosed)"
+    ]
+   ]
+  },
+  {
+   "gp": "One Rock Capital Partners",
+   "items": [
+    [
+     "Lambtown $1B (increase)",
+     "CalPERS",
+     "Private equity",
+     "Nov (disclosed)"
+    ]
+   ]
+  },
+  {
+   "gp": "Prysm Capital",
+   "items": [
+    [
+     "Triangle Investment Opportunities II $1B (increase)",
      "CalPERS",
      "Private equity",
      "Nov (disclosed)"
