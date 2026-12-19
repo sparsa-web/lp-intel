@@ -20,3 +20,6 @@ Repo contents: data.json (all entries), build_site.py (renders index.html), this
 
 ## Page format
 build_site.py renders the original layout: five numbered sections, managers alphabetical. At the top is "Added in the past 7 days", built from meta.log. For every item you add to data.json, also append {"date":"<today ISO>","section":"s1|s2|s3|s4a|s4b","gp":"...","line":"Fund — LP — Strategy — Date"} to meta.log. Drop log entries older than 30 days.
+
+## Dates
+Every item must carry a specific date (month and day, e.g. "Nov 12") plus the outlet or filing. If no exact day is published, write "<Month> (date not published)". Never leave a date blank or use only a status word. Section 3 items need the Form D filing date.

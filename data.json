@@ -191,7 +191,7 @@
      "Lending Fund V $500M total",
      "Connecticut CRPTF",
      "Private credit",
-     "Q4"
+     "Sep 14 (CRPTF IAC minutes)"
     ]
    ]
   },
@@ -285,7 +285,7 @@
      "$250M",
      "Connecticut CRPTF",
      "Infrastructure",
-     "Q4"
+     "Sep 11 (IREI)"
     ]
    ]
   },
@@ -552,7 +552,7 @@
      "AIP Capital Fund IX up to $250M",
      "NJ Division of Investment",
      "Buyout",
-     "Docs pending (legal review)"
+     "Oct 28 (NJ DOI; legal review pending)"
     ]
    ]
   },
@@ -563,7 +563,7 @@
      "Fund XI ($22\u201325B target)",
      "Fund-level",
      "Buyout",
-     "Marketing"
+     "Nov 12 (Dakota)"
     ]
    ]
   },
@@ -574,7 +574,7 @@
      "CD&R XIII ($26B target)",
      "Fund-level: final close Q1 2027",
      "Buyout",
-     "Marketing"
+     "Oct 28 (Bloomberg)"
     ]
    ]
   },
@@ -585,7 +585,7 @@
      "Infrastructure (size n/a)",
      "Oklahoma Police",
      "Infrastructure",
-     "Finalist"
+     "Finalist; date not published"
     ]
    ]
   },
@@ -596,7 +596,7 @@
      "Fund IV $25M",
      "Howard County (NEPC rec.)",
      "Infrastructure",
-     "Under review"
+     "Under review (NEPC rec.); date not published"
     ]
    ]
   },
@@ -607,47 +607,43 @@
      "Capital Solutions II ($5B target)",
      "Fund-level",
      "Private credit",
-     "Marketing"
+     "Nov 11 (Bloomberg)"
     ]
    ]
   }
  ],
  "s3": [
   {
-   "gp": "Altimeter",
-   "text": "Premier Growth IX \u2014 $2.5B target"
-  },
-  {
    "gp": "Apollo",
-   "text": "Fund XI \u2014 $22\u201325B target"
+   "text": "Fund XI \u2014 $22\u201325B target \u2014 filed/reported Nov 12 (Dakota)"
   },
   {
    "gp": "Clayton, Dubilier & Rice",
-   "text": "CD&R XIII \u2014 $26B target, ~$20B raised"
+   "text": "CD&R XIII \u2014 $26B target, ~$20B raised \u2014 reported Oct 28 (Bloomberg)"
   },
   {
    "gp": "Clipway",
-   "text": "Infrastructure secondaries \u2014 $1.5B"
+   "text": "Infrastructure secondaries \u2014 $1.5B \u2014 WSJ Oct 14"
   },
   {
    "gp": "CIP",
-   "text": "Credit Opportunities \u2014 $1B"
+   "text": "Credit Opportunities \u2014 $1B \u2014 Form D Oct 27; launched Nov 16"
   },
   {
    "gp": "Five Point",
-   "text": "Infrastructure V \u2014 $4B"
+   "text": "Infrastructure V \u2014 $4B \u2014 Form D Sep 29"
   },
   {
    "gp": "Global Infrastructure Partners",
-   "text": "AI Infrastructure \u2014 $20B of $30B"
+   "text": "AI Infrastructure \u2014 $20B of $30B \u2014 date not published (Dakota)"
   },
   {
    "gp": "ISQ",
-   "text": "Fund IV \u2014 $11.4B of $15B"
+   "text": "Fund IV \u2014 $11.4B of $15B \u2014 reported Nov 10 (Dakota)"
   },
   {
    "gp": "EnCap Investments",
-   "text": "Energy Capital Fund XIII \u2014 new Form D (Sept 2026; size not stated)"
+   "text": "Energy Capital Fund XIII \u2014 new Form D, Sep 2026 (exact day not published); size not stated"
   },
   {
    "gp": "NGP",
@@ -655,7 +651,7 @@
   },
   {
    "gp": "Warburg Pincus",
-   "text": "Capital Solutions II $5B target"
+   "text": "Capital Solutions II $5B target \u2014 reported Nov 11 (Bloomberg)"
   }
  ],
  "s4a": [
