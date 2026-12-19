@@ -110,7 +110,7 @@
      "Sep"
     ],
     [
-     "BETP V",
+     "Energy Transition Partners V (BETP V)",
      "CalSTRS $300M, Minnesota SBI $300M",
      "Energy transition PE",
      "Oct (disclosed); Sep"
@@ -356,23 +356,6 @@
    ]
   },
   {
-   "gp": "Other (unattributed Sep 2 minutes)",
-   "items": [
-    [
-     "ICG Global Total Credit $250M",
-     "Plan not named",
-     "Private credit",
-     "Sep 2"
-    ],
-    [
-     "LS Power Fund VI $80M",
-     "Plan not named",
-     "Infrastructure",
-     "Sep 2"
-    ]
-   ]
-  },
-  {
    "gp": "Pantheon",
    "items": [
     [
@@ -442,13 +425,13 @@
    "gp": "Sixth Street",
    "items": [
     [
-     "Sixth Street Cottonwood Strategic Holdings I $1B",
+     "Sixth Street TAO Partners (G) $2.35B",
      "CalPERS",
      "Private credit",
      "Nov (disclosed)"
     ],
     [
-     "Cottonwood $1B",
+     "Sixth Street Cottonwood Strategic Holdings I $1B",
      "CalPERS",
      "Private credit",
      "Nov (disclosed)"
@@ -529,6 +512,28 @@
      "CalPERS",
      "Private equity",
      "Nov (disclosed)"
+    ]
+   ]
+  },
+  {
+   "gp": "ICG",
+   "items": [
+    [
+     "ICG Global Total Credit $250M",
+     "Plan not named",
+     "Private credit",
+     "Sep 2"
+    ]
+   ]
+  },
+  {
+   "gp": "LS Power",
+   "items": [
+    [
+     "LS Power Fund VI $80M",
+     "Plan not named",
+     "Infrastructure",
+     "Sep 2"
     ]
    ]
   }
