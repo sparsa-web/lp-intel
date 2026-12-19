@@ -1201,7 +1201,77 @@
     "section": "s3",
     "gp": "EnCap Investments",
     "line": "Energy Capital Fund XIII \u2014 new Form D (Sept 2026)"
+   },
+   {
+    "date": "2026-12-19",
+    "section": "s5",
+    "gp": "Third Harbor Partners",
+    "line": "Fund I, $750M hard cap \u2014 Dec 18"
+   },
+   {
+    "date": "2026-12-19",
+    "section": "s5",
+    "gp": "Aldaron",
+    "line": "Fund I, $884M hard cap \u2014 Ex-Palantir / Carlyle \u2014 Oct 16"
+   },
+   {
+    "date": "2026-12-19",
+    "section": "s5",
+    "gp": "Altair Industries",
+    "line": "Debut fund, $550M target \u2014 ex-Stellex \u2014 Nov"
+   },
+   {
+    "date": "2026-12-19",
+    "section": "s5",
+    "gp": "Eyre Street Capital",
+    "line": "Fund II, $800M target \u2014 spin-out of Avenue Capital \u2014 Nov 26"
    }
   ]
- }
+ },
+ "s5": [
+  {
+   "gp": "Third Harbor Partners",
+   "items": [
+    [
+     "Fund I, $750M hard cap (target $550M)",
+     "Founders: Dustin Smith, Mark Paolano (prior firm not published)",
+     "Operationally focused middle-market buyout",
+     "Dec 18 (CityBiz)"
+    ]
+   ]
+  },
+  {
+   "gp": "Eyre Street Capital",
+   "items": [
+    [
+     "Sustainable Solutions Fund II, $800M target",
+     "Spin-out of Avenue Capital (impact lending platform)",
+     "Private credit",
+     "Nov 26 (Within Intelligence)"
+    ]
+   ]
+  },
+  {
+   "gp": "Altair Industries",
+   "items": [
+    [
+     "Debut Fund I, $550M target",
+     "Ex-Stellex Capital: Michael Livanos, David Waxman; seeded by Taproot Capital",
+     "Control equity, aerospace & defense / mission-critical industrial",
+     "Nov (Within Intelligence)"
+    ]
+   ]
+  },
+  {
+   "gp": "Aldaron",
+   "items": [
+    [
+     "Fund I, $884M hard cap ($850M LP; ~$951M AUM incl. co-invest)",
+     "Ex-Palantir (Jay Grewal), ex-Carlyle US tech buyout (Evan Mendez), Will Oberndorf",
+     "AI-enabled control buyouts, EV $200M\u2013$1B",
+     "Oct 16 (WSJ via Private Equity Wire / AltAssets)"
+    ]
+   ]
+  }
+ ]
 }

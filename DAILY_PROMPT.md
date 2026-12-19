@@ -26,3 +26,6 @@ Every item must carry a specific date (month and day, e.g. "Nov 12") plus the ou
 
 ## 90-day window
 Every section shows only items dated within the last 90 days (build_site.py filters on the date text at render time; a month-only date counts through the end of that month; items with no parseable date are hidden). When adding items, use dates in the form "Nov 12". Remove entries from data.json that are older than 120 days.
+
+## Section 5: Spinouts and team departures
+Add managers newly launched by a partner or team leaving a larger PE / private credit firm (media-reported departures, spin-outs, debut funds). Rules: US-headquartered; PE or private credit only (no VC, no real estate); target or raised size at least $250M, unless a senior team (partner level at a $5B+ firm) is named, then include with size "not disclosed". Item = [Fund & size, "Ex-<old firm>: names; seeder/anchor if published", Strategy, "Mon DD (outlet)"]. Put prior firm in the second field; if not published write "prior firm not published". Search for: 'leaves to launch own firm', 'spins out', 'debut fund', 'seeded by', 'new firm founded by former'. Log new items under section "s5".

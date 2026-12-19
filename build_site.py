@@ -27,7 +27,7 @@ def block(rows):
 s3="".join(f"<h3>{e(r['gp'])}</h3><ul><li>{e(r['text'])}</li></ul>" for r in sorted([r for r in d['s3'] if keep(r['text'])],key=lambda r:when(r['text']),reverse=True))
 H=lambda t:f'<div class="hd">{t}</div>'
 cut=(datetime.date.fromisoformat(upd)-datetime.timedelta(days=7)).isoformat()
-NAMES=[("s1","1. New LP Commitments"),("s2","2. Under Active Review"),("s3","3. SEC Form D / New Raises"),("s4a","4A. Media-Reported Launches (actively raising)"),("s4b","4B. Recent Final Closes")]
+NAMES=[("s1","1. New LP Commitments"),("s2","2. Under Active Review"),("s3","3. SEC Form D / New Raises"),("s4a","4A. Media-Reported Launches (actively raising)"),("s4b","4B. Recent Final Closes"),("s5","5. Spinouts / Team Departures")]
 wk=""
 for k,n in NAMES:
     rows=sorted([x for x in log if x['section']==k and x['date']>=cut],key=lambda x:x['date'],reverse=True)
@@ -45,5 +45,6 @@ h3{{color:#14284B;font-size:15px;margin:12px 0 2px}}ul{{margin:2px 0 6px 18px;pa
 {H("3. New SEC Form D Filings / New Raises (&gt;$500M, actively fundraising)")}{s3}
 {H("4. Media-Reported Fundraising Launches and Recent Closes")}<div class="note">US managers only; excludes venture and real estate.</div>
 <h3 style="color:#555">Part A — Actively raising</h3>{block(d['s4a'])}<h3 style="color:#555">Part B — Final closes, past 3 months</h3>{block(d['s4b'])}
+{H("5. Spinouts and Team Departures (new managers)")}<div class="note">Senior team or platform leaving a larger firm to launch a PE / private credit manager. US only, $250M+ target or raise. Prior firm shown where published.</div>{block(d['s5'])}
 </body></html>"""
 open('index.html','w').write(page); print("built",len(page))
