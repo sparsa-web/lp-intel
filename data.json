@@ -146,17 +146,6 @@
    ]
   },
   {
-   "gp": "Copenhagen Infrastructure Partners",
-   "items": [
-    [
-     "Fund not specified",
-     "Norges Bank IM $1.35B, New Mexico SIC $225M",
-     "Infrastructure",
-     "Q4"
-    ]
-   ]
-  },
-  {
    "gp": "CSC Sapphire / Merah Saga",
    "items": [
     [
@@ -381,12 +370,6 @@
    "gp": "Other (unattributed Sep 2 minutes)",
    "items": [
     [
-     "ICG Global Total Credit $250M",
-     "Plan not named",
-     "Private credit",
-     "Sep 2"
-    ],
-    [
      "LS Power Fund VI $80M",
      "Plan not named",
      "Infrastructure",
@@ -413,17 +396,6 @@
      "CalSTRS",
      "Buyout",
      "Oct (disclosed)"
-    ]
-   ]
-  },
-  {
-   "gp": "Providence Strategic Growth",
-   "items": [
-    [
-     "PSG Europe III $370M combined",
-     "North Carolina IA + Wisconsin",
-     "Growth equity",
-     "Q4"
     ]
    ]
   },
@@ -620,14 +592,6 @@
   {
    "gp": "Clayton, Dubilier & Rice",
    "text": "CD&R XIII \u2014 $26B target, ~$20B raised \u2014 reported Oct 28 (Bloomberg)"
-  },
-  {
-   "gp": "Clipway",
-   "text": "Infrastructure secondaries \u2014 $1.5B \u2014 WSJ Oct 14"
-  },
-  {
-   "gp": "CIP",
-   "text": "Credit Opportunities \u2014 $1B \u2014 Form D Oct 27; launched Nov 16"
   },
   {
    "gp": "Five Point",
@@ -1091,16 +1055,6 @@
      "Dec 11 (target per PEI)"
     ]
    ]
-  },
-  {
-   "gp": "TPG",
-   "items": [
-    [
-     "TPG Emerging Companies Asia, $1.3B final close, above target",
-     "Asia growth equity",
-     "Oct 29 (Dealroom; Q3 earnings call)"
-    ]
-   ]
   }
  ],
  "meta": {
@@ -1183,12 +1137,6 @@
     "section": "s4a",
     "gp": "TPG",
     "line": "Capital X and Healthcare Partners III, additional $1.7B raised in Q3; Tech Adjacencies III, $2.5B; Peppertree, $2.2B \u2014 Oct 29"
-   },
-   {
-    "date": "2026-12-17",
-    "section": "s4b",
-    "gp": "TPG",
-    "line": "TPG Emerging Companies Asia, $1.3B final close \u2014 Oct 29"
    },
    {
     "date": "2026-12-17",
