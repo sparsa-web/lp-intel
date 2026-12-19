@@ -14,9 +14,9 @@ Repo contents: data.json (all entries), build_site.py (renders index.html), this
    - s4a = media-reported launches [Fund & target, Strategy, "Date (outlet)"]; s4b = final closes in the last 3 months, same format. Reputable outlets only; no 2025 items.
    - Excluded managers: Brookfield and any CRE manager, Lone Star, Francisco Partners commitments.
    - Nothing unsourced. If sources conflict, keep the better-sourced figure.
-5. Do not drop old entries by age. Remove an entry only if it is wrong, superseded (e.g. an active raise that has since closed moves from s4a to s4b) or violates the rules. Set meta.latest to this run's new items as [{"gp":..., "line":"Fund — LP — Strategy — Date"}], or [] if none.
+5. Do not drop old entries by age. Remove an entry only if it is wrong, superseded (e.g. an active raise that has since closed moves from s4a to s4b) or violates the rules. Log new items in meta.log (see Page format).
 6. Run `python3 build_site.py`, commit data.json and index.html, push to main. Commit message: "LPIntel update <date> (+N items)".
 7. Do not publish the relationship-manager mapping or watchlist markers. They stay out of the public page.
 
-## Ordering
-build_site.py orders the page: new items first, then actionable sections (actively raising, Form D, under review), then commitments, then closes. Within each section the newest date comes first. Always write dates in a parseable form ("Dec 10", "Nov 3 (PEI)") so the sort works.
+## Page format
+build_site.py renders the original layout: five numbered sections, managers alphabetical. At the top is "Added in the past 7 days", built from meta.log. For every item you add to data.json, also append {"date":"<today ISO>","section":"s1|s2|s3|s4a|s4b","gp":"...","line":"Fund — LP — Strategy — Date"} to meta.log. Drop log entries older than 30 days.

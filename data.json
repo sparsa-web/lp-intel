@@ -1109,6 +1109,103 @@
  ],
  "meta": {
   "updated": "2026-12-19",
-  "latest": []
+  "log": [
+   {
+    "date": "2026-12-12",
+    "section": "s4a",
+    "gp": "BharCap Partners",
+    "line": "Fund III, $750M target \u2014 Financial services buyout \u2014 Nov 3 (PEI)"
+   },
+   {
+    "date": "2026-12-12",
+    "section": "s4b",
+    "gp": "424 Capital",
+    "line": "Fund III, $400M hard cap (target $350M) \u2014 Lower-middle-market buyout \u2014 Closed Nov 24; announced Dec 1"
+   },
+   {
+    "date": "2026-12-12",
+    "section": "s4b",
+    "gp": "Advent International",
+    "line": "GPE XI, ~$27B final close (target $26B); Mid-Market PE, >$3B \u2014 Oct 27"
+   },
+   {
+    "date": "2026-12-12",
+    "section": "s4b",
+    "gp": "Benefit Street Partners",
+    "line": "Senior Secured Opportunities Fund III, $2.5B investable capital \u2014 Dec 10"
+   },
+   {
+    "date": "2026-12-12",
+    "section": "s4b",
+    "gp": "Blackstone",
+    "line": "Energy Transition Partners V, $8.7B hard cap \u2014 Oct 20"
+   },
+   {
+    "date": "2026-12-12",
+    "section": "s4b",
+    "gp": "Churchill Asset Management",
+    "line": "Junior Capital Opportunities Fund III, $1.54B \u2014 Week of Nov 2"
+   },
+   {
+    "date": "2026-12-12",
+    "section": "s4b",
+    "gp": "Consonance Capital Partners",
+    "line": "Private Equity III, $1.35B hard cap \u2014 Oct 12"
+   },
+   {
+    "date": "2026-12-12",
+    "section": "s4b",
+    "gp": "FFL Partners",
+    "line": "Capital Partners VI, >$1.35B (target $1B) \u2014 Oct 22"
+   },
+   {
+    "date": "2026-12-12",
+    "section": "s4b",
+    "gp": "GTCR",
+    "line": "Flagship (Fund XV), >$14.2B \u2014 Oct"
+   },
+   {
+    "date": "2026-12-12",
+    "section": "s4b",
+    "gp": "I Squared Capital",
+    "line": "Global Infrastructure Credit Fund II, >$2.4B \u2014 Week of Nov 2"
+   },
+   {
+    "date": "2026-12-12",
+    "section": "s4b",
+    "gp": "Reverence Capital Partners",
+    "line": "PE Opportunities Fund IV, $4B hard cap \u2014 Dec 11"
+   },
+   {
+    "date": "2026-12-12",
+    "section": "s4b",
+    "gp": "TJC",
+    "line": "Resolute Fund VII, $10.9B (target $8.5B) \u2014 Dec 11"
+   },
+   {
+    "date": "2026-12-17",
+    "section": "s4a",
+    "gp": "TPG",
+    "line": "Capital X and Healthcare Partners III, additional $1.7B raised in Q3; Tech Adjacencies III, $2.5B; Peppertree, $2.2B \u2014 Oct 29"
+   },
+   {
+    "date": "2026-12-17",
+    "section": "s4b",
+    "gp": "TPG",
+    "line": "TPG Emerging Companies Asia, $1.3B final close \u2014 Oct 29"
+   },
+   {
+    "date": "2026-12-17",
+    "section": "s4b",
+    "gp": "EnCap Investments",
+    "line": "EnCap Minerals / Rock River Minerals continuation vehicle, ~$3.5B \u2014 Oct 20"
+   },
+   {
+    "date": "2026-12-17",
+    "section": "s3",
+    "gp": "EnCap Investments",
+    "line": "Energy Capital Fund XIII \u2014 new Form D (Sept 2026)"
+   }
+  ]
  }
 }
