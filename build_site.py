@@ -47,8 +47,17 @@ cnt=lambda k:sum(len(r['items']) for r in P[k])
 cut=(U-datetime.timedelta(days=7)).isoformat()
 SEC={"s1":"LP Commitments","s2":"Under Review","s3":"Form D / Raises","s4a":"Raising","s4b":"Closes","s5":"Spinouts"}
 nw=[x for x in sorted(log,key=lambda x:x['date'],reverse=True) if x['date']>=cut and x['section'] in SEC]
-wk='<table><thead><tr><th>Added</th><th>Section</th><th>Manager</th><th colspan=3>Item</th></tr></thead><tbody>'+"".join(f'<tr class="first" data-s="{e((x["gp"]+" "+x["line"]).lower())}"><td class="d">{x["date"][5:].replace("-","/")}</td><td class="s">{SEC[x["section"]]}</td><td class="g">{e(x["gp"])}</td><td class="f" colspan=3>{e(x["line"])}</td></tr>' for x in nw)+'</tbody></table>'
-tabs=[("new","New (7d)",len(nw),wk),("s1","LP Commitments",cnt("s1"),table(P["s1"])),("s2","Under Review",cnt("s2"),table(P["s2"])),
+FULL={"s1":"New LP Commitments","s2":"LP Commitments Under Review","s3":"SEC Form D / New Raises","s4a":"Fund Launches (actively raising)","s4b":"Final Closes","s5":"Spinouts / New Managers"}
+wk='<table><thead><tr><th>Deal date</th><th>Manager</th><th>What was added</th></tr></thead><tbody>'
+for k in SEC:
+    its=[x for x in nw if x['section']==k]
+    if not its: continue
+    wk+=f'<tr class="band"><td colspan=3>{FULL[k]} <i>{len(its)}</i></td></tr>'
+    for x in sorted(its,key=lambda x:(when(x['line']) or datetime.date.fromisoformat(x['date'])),reverse=True):
+        dd=dstr(x['line']) if dkey(x['line'])[0] else x['date'][5:].replace("-","/")
+        wk+=f'<tr data-s="{e((x["gp"]+" "+x["line"]).lower())}"><td class="d">{dd}</td><td class="g">{e(x["gp"])}</td><td class="f">{e(x["line"])}</td></tr>'
+wk+='</tbody></table><div class="foot">Items first added to the page in the past 7 days, grouped by section. Date shown is the deal / announcement date.</div>'
+tabs=[("new","Added this week",len(nw),wk),("s1","LP Commitments",cnt("s1"),table(P["s1"])),("s2","Under Review",cnt("s2"),table(P["s2"])),
  ("s3","Form D / Raises",n3,T3),("s4a","Raising",cnt("s4a"),table(P["s4a"],("Date","Manager","Fund / target","","Strategy","Source"))),
  ("s4b","Closes",cnt("s4b"),table(P["s4b"],("Date","Manager","Fund / size","","Strategy","Source"))),("s5","Spinouts",cnt("s5"),table(P["s5"],("Date","Manager","Fund / size","Background","Strategy","Source")))]
 nav="".join(f'<button data-t="{k}"{" class=on" if k=="new" else ""}>{n} <i>{c}</i></button>' for k,n,c,_ in tabs)
@@ -67,7 +76,7 @@ main{max-width:1200px;margin:0 auto;padding:10px 12px 30px}.pane{display:none;ba
 table{width:100%;border-collapse:collapse}th{position:sticky;top:0;background:var(--c);text-align:left;font-size:10.5px;text-transform:uppercase;letter-spacing:.06em;color:var(--mut);padding:7px 8px;border-bottom:1px solid var(--line)}
 td{padding:4px 8px;vertical-align:top;border-bottom:1px solid var(--line)}tr.first td{border-top:1px solid var(--line)}
 td.d{white-space:nowrap;color:var(--acc);font-weight:700;width:62px}td.g{font-weight:700;width:190px}td.f{font-weight:600}td.l{color:var(--grn);font-weight:600}td.s,td.o{color:var(--mut)}td.o{font-size:11.5px;max-width:190px}
-tbody tr:hover{background:var(--chip)}.hide{display:none}
+tbody tr:hover{background:var(--chip)}.hide{display:none}tr.band td{background:var(--chip);color:var(--acc);font-weight:700;font-size:11.5px;text-transform:uppercase;letter-spacing:.06em;padding:5px 8px}tr.band i{font-style:normal;opacity:.7;margin-left:4px}.foot{color:var(--mut);font-size:11.5px;padding:8px}
 @media(max-width:760px){td.o,th:last-child,td.s,th:nth-child(5){display:none}td.g{width:auto}th:nth-child(2),td.g{min-width:110px}}
 """
 js="""var B=document.querySelectorAll('.bar button'),P=document.querySelectorAll('.pane');
