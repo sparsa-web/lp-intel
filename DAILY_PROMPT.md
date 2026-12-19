@@ -17,3 +17,6 @@ Repo contents: data.json (all entries), build_site.py (renders index.html), this
 5. Do not drop old entries by age. Remove an entry only if it is wrong, superseded (e.g. an active raise that has since closed moves from s4a to s4b) or violates the rules. Set meta.latest to this run's new items as [{"gp":..., "line":"Fund — LP — Strategy — Date"}], or [] if none.
 6. Run `python3 build_site.py`, commit data.json and index.html, push to main. Commit message: "LPIntel update <date> (+N items)".
 7. Do not publish the relationship-manager mapping or watchlist markers. They stay out of the public page.
+
+## Ordering
+build_site.py orders the page: new items first, then actionable sections (actively raising, Form D, under review), then commitments, then closes. Within each section the newest date comes first. Always write dates in a parseable form ("Dec 10", "Nov 3 (PEI)") so the sort works.
