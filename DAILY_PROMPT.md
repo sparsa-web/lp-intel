@@ -23,3 +23,6 @@ build_site.py renders the original layout: five numbered sections, managers alph
 
 ## Dates
 Every item must carry a specific date (month and day, e.g. "Nov 12") plus the outlet or filing. If no exact day is published, write "<Month> (date not published)". Never leave a date blank or use only a status word. Section 3 items need the Form D filing date.
+
+## 90-day window
+Every section shows only items dated within the last 90 days (build_site.py filters on the date text at render time; a month-only date counts through the end of that month; items with no parseable date are hidden). When adding items, use dates in the form "Nov 12". Remove entries from data.json that are older than 120 days.
