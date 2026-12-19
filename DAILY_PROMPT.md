@@ -31,4 +31,4 @@ Every section shows only items dated within the last 90 days (build_site.py filt
 Add managers newly launched by a partner or team leaving a larger PE / private credit firm (media-reported departures, spin-outs, debut funds). Rules: US-headquartered; PE or private credit only (no VC, no real estate); target or raised size at least $250M, unless a senior team (partner level at a $5B+ firm) is named, then include with size "not disclosed". Item = [Fund & size, "Ex-<old firm>: names; seeder/anchor if published", Strategy, "Mon DD (outlet)"]. Put prior firm in the second field; if not published write "prior firm not published". Search for: 'leaves to launch own firm', 'spins out', 'debut fund', 'seeded by', 'new firm founded by former'. Log new items under section "s5".
 
 ## Geography
-Exclude Europe- or Asia-focused managers and funds (e.g. "Europe III", "Asia", Copenhagen/London-based managers). Keep US-focused and global-flagship funds from US managers.
+Exclude individual funds that are Europe- or Asia-focused (e.g. "Europe III", "Emerging Companies Asia"). Do not exclude a manager for its location; keep its global or US-focused funds.

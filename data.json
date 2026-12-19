@@ -146,6 +146,17 @@
    ]
   },
   {
+   "gp": "Copenhagen Infrastructure Partners",
+   "items": [
+    [
+     "Fund not specified",
+     "Norges Bank IM $1.35B, New Mexico SIC $225M",
+     "Infrastructure",
+     "Q4"
+    ]
+   ]
+  },
+  {
    "gp": "CSC Sapphire / Merah Saga",
    "items": [
     [
@@ -370,6 +381,12 @@
    "gp": "Other (unattributed Sep 2 minutes)",
    "items": [
     [
+     "ICG Global Total Credit $250M",
+     "Plan not named",
+     "Private credit",
+     "Sep 2"
+    ],
+    [
      "LS Power Fund VI $80M",
      "Plan not named",
      "Infrastructure",
@@ -592,6 +609,14 @@
   {
    "gp": "Clayton, Dubilier & Rice",
    "text": "CD&R XIII \u2014 $26B target, ~$20B raised \u2014 reported Oct 28 (Bloomberg)"
+  },
+  {
+   "gp": "Clipway",
+   "text": "Infrastructure secondaries \u2014 $1.5B \u2014 WSJ Oct 14"
+  },
+  {
+   "gp": "CIP",
+   "text": "Credit Opportunities \u2014 $1B \u2014 Form D Oct 27; launched Nov 16"
   },
   {
    "gp": "Five Point",
