@@ -32,3 +32,6 @@ Add managers newly launched by a partner or team leaving a larger PE / private c
 
 ## Geography
 Exclude individual funds that are Europe- or Asia-focused (e.g. "Europe III", "Emerging Companies Asia"). Do not exclude a manager for its location; keep its global or US-focused funds.
+
+## Manager websites
+Every manager name on the page links to its official site via websites.json (name -> URL). For any new manager, add its official site only if you verified it in a search result; otherwise leave it unlinked. Never guess a domain.

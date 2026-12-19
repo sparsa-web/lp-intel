@@ -19,6 +19,9 @@ def keep(t):
     w=when(t); return w is not None and CUT<=w<=U
 
 
+WEB=json.load(open('websites.json'))
+def gl(n):
+    u=WEB.get(n); return f'<a href="{u}" target="_blank" rel="noopener noreferrer">{e(n)}</a>' if u else e(n)
 MN="Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec".split()
 def dstr(t):
     m,dd=dkey(t); return f"{MN[m-1]} {dd}" if m and dd else (MN[m-1] if m else "—")
@@ -34,12 +37,12 @@ def table(rows,heads=("Date","Manager","Fund / size","LP","Strategy","Source")):
             else: f,st,dt=i; lp=""
             src=re.sub(r"^\s*(Week of )?(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]*\.?(\s+\d{1,2})?\s*","",dt).strip(" ()") 
             cls=' class="first"' if n==0 else ''
-            out+=f'<tr{cls} data-s="{e((r["gp"]+" "+f+" "+lp+" "+st).lower())}"><td class="d">{dstr(dt)}</td><td class="g">{e(r["gp"]) if n==0 else ""}</td><td class="f">{e(f)}</td><td class="l">{e(lp)}</td><td class="s">{e(st)}</td><td class="o" title="{e(dt)}">{e(src or dt)}</td></tr>'
+            out+=f'<tr{cls} data-s="{e((r["gp"]+" "+f+" "+lp+" "+st).lower())}"><td class="d">{dstr(dt)}</td><td class="g">{gl(r["gp"]) if n==0 else ""}</td><td class="f">{e(f)}</td><td class="l">{e(lp)}</td><td class="s">{e(st)}</td><td class="o" title="{e(dt)}">{e(src or dt)}</td></tr>'
     return out+'</tbody></table>'
 def t3():
     rs=sorted([r for r in d['s3'] if keep(r['text'])],key=lambda r:when(r['text']),reverse=True)
     o='<table><thead><tr><th>Date</th><th>Manager</th><th colspan=4>Raise</th></tr></thead><tbody>'
-    for r in rs: o+=f'<tr class="first" data-s="{e((r["gp"]+" "+r["text"]).lower())}"><td class="d">{dstr(r["text"])}</td><td class="g">{e(r["gp"])}</td><td class="f" colspan=4>{e(r["text"])}</td></tr>'
+    for r in rs: o+=f'<tr class="first" data-s="{e((r["gp"]+" "+r["text"]).lower())}"><td class="d">{dstr(r["text"])}</td><td class="g">{gl(r["gp"])}</td><td class="f" colspan=4>{e(r["text"])}</td></tr>'
     return o+'</tbody></table>',len(rs)
 P={k:prep(d[k]) for k in ("s1","s2","s4a","s4b","s5")}
 T3,n3=t3()
@@ -55,7 +58,7 @@ for k in SEC:
     wk+=f'<tr class="band"><td colspan=3>{FULL[k]} <i>{len(its)}</i></td></tr>'
     for x in sorted(its,key=lambda x:(when(x['line']) or datetime.date.fromisoformat(x['date'])),reverse=True):
         dd=dstr(x['line']) if dkey(x['line'])[0] else x['date'][5:].replace("-","/")
-        wk+=f'<tr data-s="{e((x["gp"]+" "+x["line"]).lower())}"><td class="d">{dd}</td><td class="g">{e(x["gp"])}</td><td class="f">{e(x["line"])}</td></tr>'
+        wk+=f'<tr data-s="{e((x["gp"]+" "+x["line"]).lower())}"><td class="d">{dd}</td><td class="g">{gl(x["gp"])}</td><td class="f">{e(x["line"])}</td></tr>'
 wk+='</tbody></table><div class="foot">Items first added to the page in the past 7 days, grouped by section. Date shown is the deal / announcement date.</div>'
 tabs=[("new","Added this week",len(nw),wk),("s1","LP Commitments",cnt("s1"),table(P["s1"])),("s2","Under Review",cnt("s2"),table(P["s2"])),
  ("s3","Form D / Raises",n3,T3),("s4a","Raising",cnt("s4a"),table(P["s4a"],("Date","Manager","Fund / target","","Strategy","Source"))),
@@ -76,7 +79,7 @@ main{max-width:1200px;margin:0 auto;padding:12px 24px 30px}.pane{display:none;ov
 table{width:100%;border-collapse:collapse}th{position:sticky;top:0;background:#fff;text-align:left;font-size:10.5px;text-transform:uppercase;letter-spacing:.06em;color:var(--acc);padding:6px 8px 6px 0;border-bottom:1.5px solid var(--acc)}
 td{padding:4px 8px 4px 0;vertical-align:top;border-bottom:1px solid #ececec}tr.first td{border-top:0}
 td.d{white-space:nowrap;color:var(--ink);width:62px;font-variant-numeric:tabular-nums}td.g{font-weight:700;width:190px;color:var(--acc)}td.f{font-weight:600}td.l{color:var(--ink)}td.s,td.o{color:var(--mut)}td.o{font-size:11px;max-width:190px}
-tbody tr:hover{background:#f7f8fa}.hide{display:none}
+td.g a{color:var(--acc);text-decoration:none}td.g a:hover{text-decoration:underline}tbody tr:hover{background:#f7f8fa}.hide{display:none}
 tr.band td{background:#f3f4f6;color:var(--acc);font-weight:700;font-size:10.5px;text-transform:uppercase;letter-spacing:.07em;padding:5px 8px;border-top:1px solid var(--line)}tr.band i{font-style:normal;color:#888;margin-left:4px;font-weight:400}.foot{color:var(--mut);font-size:11px;padding:8px 0;font-style:italic}
 @media(max-width:760px){td.o,th:last-child,td.s,th:nth-child(5){display:none}td.g{width:auto}th:nth-child(2),td.g{min-width:110px}header,main,.bar{padding-left:12px;padding-right:12px}}
 """
