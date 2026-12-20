@@ -98,7 +98,7 @@
    "gp": "Blackstone",
    "items": [
     [
-     "Strategic Partners X\u2013C $500M",
+     "Strategic Partners X–C $500M",
      "CalSTRS",
      "Secondaries",
      "Oct (disclosed)"
@@ -139,7 +139,7 @@
    "items": [
     [
      "CI VI (Copenhagen Infrastructure VI, renewable energy)",
-     "Norges Bank IM $1.36B (\u20ac1.2B)",
+     "Norges Bank IM $1.36B (€1.2B)",
      "Infrastructure",
      "Oct 1 (NBIM)"
     ]
@@ -439,17 +439,6 @@
    ]
   },
   {
-   "gp": "J.P. Morgan Asset Management",
-   "items": [
-    [
-     "Two Seventy St. Marks Credit Partners, L.P. $500M",
-     "Florida SBA",
-     "Private credit (direct lending)",
-     "Jul 15 (Bloomberg)"
-    ]
-   ]
-  },
-  {
    "gp": "White Rock",
    "items": [
     [
@@ -543,7 +532,7 @@
    "gp": "Apollo",
    "items": [
     [
-     "Fund XI ($22\u201325B target)",
+     "Fund XI ($22–25B target)",
      "Fund-level",
      "Buyout",
      "Nov 12 (Dakota)"
@@ -598,43 +587,43 @@
  "s3": [
   {
    "gp": "Apollo",
-   "text": "Fund XI \u2014 $22\u201325B target \u2014 filed/reported Nov 12 (Dakota)"
+   "text": "Fund XI — $22–25B target — filed/reported Nov 12 (Dakota)"
   },
   {
    "gp": "Clayton, Dubilier & Rice",
-   "text": "CD&R XIII \u2014 $26B target, ~$20B raised \u2014 reported Oct 28 (Bloomberg)"
+   "text": "CD&R XIII — $26B target, ~$20B raised — reported Oct 28 (Bloomberg)"
   },
   {
    "gp": "Clipway",
-   "text": "Infrastructure secondaries \u2014 $1.5B \u2014 WSJ Oct 14"
+   "text": "Infrastructure secondaries — $1.5B — WSJ Oct 14"
   },
   {
    "gp": "CIP",
-   "text": "Credit Opportunities \u2014 $1B \u2014 Form D Oct 27; launched Nov 16"
+   "text": "Credit Opportunities — $1B — Form D Oct 27; launched Nov 16"
   },
   {
    "gp": "Five Point",
-   "text": "Infrastructure V \u2014 $4B \u2014 Form D Sep 29"
+   "text": "Infrastructure V — $4B — Form D Sep 29"
   },
   {
    "gp": "Global Infrastructure Partners",
-   "text": "AI Infrastructure \u2014 $20B of $30B \u2014 date not published (Dakota)"
+   "text": "AI Infrastructure — $20B of $30B — date not published (Dakota)"
   },
   {
    "gp": "ISQ",
-   "text": "Fund IV \u2014 $11.4B of $15B \u2014 reported Nov 10 (Dakota)"
+   "text": "Fund IV — $11.4B of $15B — reported Nov 10 (Dakota)"
   },
   {
    "gp": "EnCap Investments",
-   "text": "Energy Capital Fund XIII \u2014 new Form D, Sep 2026 (exact day not published); size not stated"
+   "text": "Energy Capital Fund XIII — new Form D, Sep 2026 (exact day not published); size not stated"
   },
   {
    "gp": "NGP",
-   "text": "SRA II Parallel Fund B \u2014 infrastructure (new Form D, week of Nov 30; size not stated)"
+   "text": "SRA II Parallel Fund B — infrastructure (new Form D, week of Nov 30; size not stated)"
   },
   {
    "gp": "Warburg Pincus",
-   "text": "Capital Solutions II $5B target \u2014 reported Nov 11 (Bloomberg)"
+   "text": "Capital Solutions II $5B target — reported Nov 11 (Bloomberg)"
   }
  ],
  "s4a": [
@@ -672,7 +661,7 @@
    "gp": "Apollo",
    "items": [
     [
-     "Investment Fund XI, $22\u201325B reported range",
+     "Investment Fund XI, $22–25B reported range",
      "Flagship buyout",
      "Nov 12 (Dakota); Q1 2027 final close expected"
     ]
@@ -887,7 +876,7 @@
    "gp": "Sixth Street",
    "items": [
     [
-     "TAO re-opened, $5\u20137B additional sought",
+     "TAO re-opened, $5–7B additional sought",
      "Private credit",
      "Oct (Within Intelligence)"
     ]
@@ -1074,124 +1063,172 @@
      "Dec 11 (target per PEI)"
     ]
    ]
+  },
+  {
+   "gp": "Audax Private Debt",
+   "items": [
+    [
+     "Direct Lending Solutions Fund III, $5.4B hard cap (target $4B)",
+     "Middle-market direct lending",
+     "Sep 30 (Business Wire via HedgeCo)"
+    ]
+   ]
+  },
+  {
+   "gp": "Ares Management",
+   "items": [
+    [
+     "Infrastructure Debt Fund VI, $8.1B incl. ~$900M anticipated leverage ($7.2B equity; target $6B)",
+     "Infrastructure debt",
+     "Dec 7 (Alternative Credit Investor; Pulse 2.0)"
+    ]
+   ]
+  },
+  {
+   "gp": "Carousel Capital",
+   "items": [
+    [
+     "Carousel Capital Partners VII, $850M hard cap",
+     "Lower-middle-market buyout",
+     "Dec 4 (Dealroom)"
+    ]
+   ]
   }
  ],
  "meta": {
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "log": [
    {
     "date": "2026-12-12",
     "section": "s4a",
     "gp": "BharCap Partners",
-    "line": "Fund III, $750M target \u2014 Financial services buyout \u2014 Nov 3 (PEI)"
+    "line": "Fund III, $750M target — Financial services buyout — Nov 3 (PEI)"
    },
    {
     "date": "2026-12-12",
     "section": "s4b",
     "gp": "424 Capital",
-    "line": "Fund III, $400M hard cap (target $350M) \u2014 Lower-middle-market buyout \u2014 Closed Nov 24; announced Dec 1"
+    "line": "Fund III, $400M hard cap (target $350M) — Lower-middle-market buyout — Closed Nov 24; announced Dec 1"
    },
    {
     "date": "2026-12-12",
     "section": "s4b",
     "gp": "Advent International",
-    "line": "GPE XI, ~$27B final close (target $26B); Mid-Market PE, >$3B \u2014 Oct 27"
+    "line": "GPE XI, ~$27B final close (target $26B); Mid-Market PE, >$3B — Oct 27"
    },
    {
     "date": "2026-12-12",
     "section": "s4b",
     "gp": "Benefit Street Partners",
-    "line": "Senior Secured Opportunities Fund III, $2.5B investable capital \u2014 Dec 10"
+    "line": "Senior Secured Opportunities Fund III, $2.5B investable capital — Dec 10"
    },
    {
     "date": "2026-12-12",
     "section": "s4b",
     "gp": "Blackstone",
-    "line": "Energy Transition Partners V, $8.7B hard cap \u2014 Oct 20"
+    "line": "Energy Transition Partners V, $8.7B hard cap — Oct 20"
    },
    {
     "date": "2026-12-12",
     "section": "s4b",
     "gp": "Churchill Asset Management",
-    "line": "Junior Capital Opportunities Fund III, $1.54B \u2014 Week of Nov 2"
+    "line": "Junior Capital Opportunities Fund III, $1.54B — Week of Nov 2"
    },
    {
     "date": "2026-12-12",
     "section": "s4b",
     "gp": "Consonance Capital Partners",
-    "line": "Private Equity III, $1.35B hard cap \u2014 Oct 12"
+    "line": "Private Equity III, $1.35B hard cap — Oct 12"
    },
    {
     "date": "2026-12-12",
     "section": "s4b",
     "gp": "FFL Partners",
-    "line": "Capital Partners VI, >$1.35B (target $1B) \u2014 Oct 22"
+    "line": "Capital Partners VI, >$1.35B (target $1B) — Oct 22"
    },
    {
     "date": "2026-12-12",
     "section": "s4b",
     "gp": "GTCR",
-    "line": "Flagship (Fund XV), >$14.2B \u2014 Oct"
+    "line": "Flagship (Fund XV), >$14.2B — Oct"
    },
    {
     "date": "2026-12-12",
     "section": "s4b",
     "gp": "I Squared Capital",
-    "line": "Global Infrastructure Credit Fund II, >$2.4B \u2014 Week of Nov 2"
+    "line": "Global Infrastructure Credit Fund II, >$2.4B — Week of Nov 2"
    },
    {
     "date": "2026-12-12",
     "section": "s4b",
     "gp": "Reverence Capital Partners",
-    "line": "PE Opportunities Fund IV, $4B hard cap \u2014 Dec 11"
+    "line": "PE Opportunities Fund IV, $4B hard cap — Dec 11"
    },
    {
     "date": "2026-12-12",
     "section": "s4b",
     "gp": "TJC",
-    "line": "Resolute Fund VII, $10.9B (target $8.5B) \u2014 Dec 11"
+    "line": "Resolute Fund VII, $10.9B (target $8.5B) — Dec 11"
    },
    {
     "date": "2026-12-17",
     "section": "s4a",
     "gp": "TPG",
-    "line": "Capital X and Healthcare Partners III, additional $1.7B raised in Q3; Tech Adjacencies III, $2.5B; Peppertree, $2.2B \u2014 Oct 29"
+    "line": "Capital X and Healthcare Partners III, additional $1.7B raised in Q3; Tech Adjacencies III, $2.5B; Peppertree, $2.2B — Oct 29"
    },
    {
     "date": "2026-12-17",
     "section": "s4b",
     "gp": "EnCap Investments",
-    "line": "EnCap Minerals / Rock River Minerals continuation vehicle, ~$3.5B \u2014 Oct 20"
+    "line": "EnCap Minerals / Rock River Minerals continuation vehicle, ~$3.5B — Oct 20"
    },
    {
     "date": "2026-12-17",
     "section": "s3",
     "gp": "EnCap Investments",
-    "line": "Energy Capital Fund XIII \u2014 new Form D (Sep 2026)"
+    "line": "Energy Capital Fund XIII — new Form D (Sep 2026)"
    },
    {
     "date": "2026-12-19",
     "section": "s5",
     "gp": "Third Harbor Partners",
-    "line": "Fund I, $750M hard cap \u2014 Dec 18"
+    "line": "Fund I, $750M hard cap — Dec 18"
    },
    {
     "date": "2026-12-19",
     "section": "s5",
     "gp": "Aldaron",
-    "line": "Fund I, $884M hard cap \u2014 Ex-Palantir / Carlyle \u2014 Oct 16"
+    "line": "Fund I, $884M hard cap — Ex-Palantir / Carlyle — Oct 16"
    },
    {
     "date": "2026-12-19",
     "section": "s5",
     "gp": "Altair Industries",
-    "line": "Debut fund, $550M target \u2014 ex-Stellex \u2014 Nov"
+    "line": "Debut fund, $550M target — ex-Stellex — Nov"
    },
    {
     "date": "2026-12-19",
     "section": "s5",
     "gp": "Eyre Street Capital",
-    "line": "Fund II, $800M target \u2014 spin-out of Avenue Capital \u2014 Nov 26"
+    "line": "Fund II, $800M target — spin-out of Avenue Capital — Nov 26"
+   },
+   {
+    "date": "2026-12-20",
+    "section": "s4b",
+    "gp": "Audax Private Debt",
+    "line": "Direct Lending Solutions Fund III, $5.4B hard cap (target $4B) — Sep 30"
+   },
+   {
+    "date": "2026-12-20",
+    "section": "s4b",
+    "gp": "Ares Management",
+    "line": "Infrastructure Debt Fund VI, $8.1B (target $6B) — Dec 7"
+   },
+   {
+    "date": "2026-12-20",
+    "section": "s4b",
+    "gp": "Carousel Capital",
+    "line": "Carousel Capital Partners VII, $850M hard cap — Dec 4"
    }
   ]
  },
@@ -1235,7 +1272,7 @@
     [
      "Fund I, $884M hard cap ($850M LP; ~$951M AUM incl. co-invest)",
      "Ex-Palantir (Jay Grewal), ex-Carlyle US tech buyout (Evan Mendez), Will Oberndorf",
-     "AI-enabled control buyouts, EV $200M\u2013$1B",
+     "AI-enabled control buyouts, EV $200M–$1B",
      "Oct 16 (WSJ via Private Equity Wire / AltAssets)"
     ]
    ]
