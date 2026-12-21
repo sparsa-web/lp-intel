@@ -11,7 +11,7 @@
     ],
     [
      "Fund IV: LACERA $350M, NJ DOI $200M",
-     "LACERA; NJ DOI",
+     "LACERA; NJ DOI, Houston Firefighters' Relief & Retirement Fund $40M, Baltimore City Fire & Police $30M, Los Angeles County ERA $75M, Maine PERS $50M",
      "Aerospace / defense buyout",
      "Mar 11; Aug 3 (LACERA, Dakota)"
     ]
@@ -44,7 +44,7 @@
    "items": [
     [
      "AIP Capital Fund IX up to $250M",
-     "NJ Division of Investment",
+     "NJ Division of Investment, PSERS $150M, Kansas PERS $135M, New Jersey DOI $250M",
      "Buyout (subject to legal review)",
      "Oct 28"
     ]
@@ -55,7 +55,7 @@
    "items": [
     [
      "Fund XI",
-     "Virginia RS $200M, CalSTRS $400M, CPP Investments $500M",
+     "Virginia RS $200M, CalSTRS $400M, CPP Investments $500M, San Antonio Fire & Police Pension Fund $25M, Idaho PERSI $85M",
      "Buyout",
      "Sep; Oct (disclosed); Nov"
     ],
@@ -83,7 +83,7 @@
    "items": [
     [
      "Senior Direct Lending Core BYOT Master Fund up to $500M",
-     "MainePERS",
+     "MainePERS, Anne Arundel County RPS $60M, New Mexico PERA $50M",
      "Private credit",
      "Sep"
     ],
@@ -95,7 +95,7 @@
     ],
     [
      "Pathfinder Fund III $400M",
-     "Virginia RS",
+     "Virginia RS, Texas County & District Retirement System $200M, New York State Common Retirement Fund $200M, Houston Police Officers' Pension System $60M, Kern County ERA $40M, Louisiana School Employees' Retirement System $10M, Fairfax County Educational Employees' SRS $13.3M, Stanislaus County ERA $25M, Seattle City ERS $30M, Orange County ERS $200M, Sacramento County ERS $30M, SFERS $80M, DC Retirement Board $100M",
      "Asset-based credit",
      "Jun (date not published) (Dakota)"
     ]
@@ -135,7 +135,7 @@
     ],
     [
      "Energy Transition Partners V (BETP V)",
-     "CalSTRS $300M, Minnesota SBI $300M",
+     "CalSTRS $300M, Minnesota SBI $300M, Oregon PERF (OPERF) $150M, Oregon Common School Fund $10M, Teacher Retirement System of Texas $200M, Maine PERS $125M, School Employees Retirement System of Ohio $25M, CPP Investments $1.5B, Houston Firefighters RRF $40M, Oregon PERF $160M, South Dakota Investment Council $100M, San Francisco ERS $75M",
      "Energy transition PE",
      "Oct (disclosed); Sep"
     ],
@@ -200,6 +200,12 @@
      "TRS Texas",
      "Energy PE",
      "Q4"
+    ],
+    [
+     "EnCap PE Co-Invest",
+     "Orange County ERS $5.5M, Houston Police Officers Pension $30M, Teachers RS of Louisiana $75M, Teacher RS of Texas $200M",
+     "PE energy co-investment",
+     "Jun (date not published); Aug 11; Oct (date not published) (Dakota)"
     ]
    ]
   },
@@ -208,7 +214,7 @@
    "items": [
     [
      "Lending Fund V $500M total",
-     "Connecticut CRPTF",
+     "Connecticut CRPTF, DC Retirement Board $150M",
      "Private credit",
      "Sep 14 (CRPTF IAC minutes)"
     ]
@@ -269,9 +275,15 @@
    "items": [
     [
      "CalPERS customized private credit account with GoldenTree $2.996B",
-     "CalPERS",
+     "CalPERS, Montana Board of Investments $50M, Louisiana SERS $100M",
      "Private credit",
      "Sep (Dakota; disclosed Nov)"
+    ],
+    [
+     "Distressed Fund V",
+     "Boston Retirement System $40M",
+     "Distressed credit",
+     "Sep 22 (Dakota)"
     ]
    ]
   },
@@ -280,7 +292,7 @@
    "items": [
     [
      "Fund XV",
-     "WSIB $650M, Virginia RS $300M, TRS Texas $200M",
+     "WSIB $650M, Virginia RS $300M, TRS Texas $200M, Boston Retirement System $10M, Louisiana SERS $100M, Maine PERS $75M, Massachusetts PRIM $250M, Teacher RS of Texas $200M, Orange County ERS $75M, Washington SIB $650M, LA Fire & Police $75M, Dallas Police & Fire $25M, Oregon PERF $270M",
      "Buyout",
      "Sep; Q4"
     ]
@@ -324,7 +336,7 @@
    "items": [
     [
      "Master Fund IV up to $100M",
-     "PSERS",
+     "PSERS, Indiana Public Retirement System $50M",
      "Private credit",
      "Oct 22"
     ]
@@ -335,9 +347,15 @@
    "items": [
     [
      "Private Credit Opportunities III $500M",
-     "CPP Investments",
+     "CPP Investments, Contra Costa County ERA $100M, Teachers' Retirement System of Oklahoma $200M, Arkansas Teacher Retirement System $500M",
      "Private credit",
      "Nov"
+    ],
+    [
+     "Enhanced U.S. Direct Lending SCSp",
+     "Sacramento County ERS $75M",
+     "Direct lending",
+     "Oct (date not published) (Dakota)"
     ]
    ]
   },
@@ -346,9 +364,21 @@
    "items": [
     [
      "GEI X $400M + $200M co-invest",
-     "NYSCRF",
+     "NYSCRF, LACERA $400M, Ventura County ERA $15M, Virginia Retirement System $300M, Teacher Retirement System of Texas $200M, Contra Costa CERA $100M, Teachers' Retirement System of Illinois $85M",
      "Buyout",
      "Sep 4"
+    ],
+    [
+     "LGP Co-Invest-T",
+     "Teacher Retirement System of Texas $100M",
+     "PE co-investment",
+     "Feb (date not published) (Dakota)"
+    ],
+    [
+     "GEI-Jade Investors-H",
+     "Idaho PERSI $85M",
+     "Large buyout",
+     "Oct (date not published) (Dakota)"
     ]
    ]
   },
@@ -412,7 +442,7 @@
    "items": [
     [
      "Quantum Capital Solutions III $250M",
-     "Virginia RS",
+     "Virginia RS, Illinois TRS $90M, Fairfax County Educational Employees' SRS $12.5M, Teacher Retirement System of Texas $250M, District of Columbia Retirement Board $100M, Los Angeles City ERS $50M, Santa Barbara County ERS $7.5M, Teachers RS of Louisiana $75M",
      "Energy structured credit",
      "Dec"
     ],
@@ -429,7 +459,7 @@
    "items": [
     [
      "PE Opportunities Fund IV, up to $100M + $30M co-invest sidecar (new manager)",
-     "Penn SERS",
+     "Penn SERS, Pennsylvania SERS $30M",
      "Financial services PE",
      "Oct 7 (Alternatives Watch)"
     ]
@@ -451,7 +481,7 @@
    "items": [
     [
      "Sixth Street TAO Partners (G) $2.35B",
-     "CalPERS",
+     "CalPERS, Connecticut CRPTF (recommended) $300M, New Mexico SIC $450M, San Mateo County ERA $25M",
      "Private credit",
      "Nov (disclosed)"
     ],
@@ -496,7 +526,7 @@
    "items": [
     [
      "Fund V $200M",
-     "LP not named",
+     "LP not named, Maine PERS $250M, NY State Teachers RS $200M, Unnamed $200M",
      "Private credit",
      "Q4"
     ]
@@ -510,6 +540,12 @@
      "CalPERS",
      "Private equity",
      "Nov (disclosed)"
+    ],
+    [
+     "RedBird Capital Partners Financial Services Fund I",
+     "Boston Retirement System $10M",
+     "PE middle-market buyout",
+     "Apr (date not published) (Dakota)"
     ]
    ]
   },
@@ -551,7 +587,7 @@
    "items": [
     [
      "LS Power Fund VI $80M",
-     "Plan not named",
+     "Plan not named, Oregon PERF $25M, Orange County ERS $80M",
      "Infrastructure",
      "Sep 2"
     ]
@@ -562,7 +598,7 @@
    "items": [
     [
      "Credit Opportunities NJDOI Fund $400M + co-invest $200M",
-     "NJ DOI",
+     "NJ DOI, New Jersey Division of Investment $200M",
      "Direct lending",
      "Apr (date not published) (Dakota)"
     ]
@@ -573,7 +609,7 @@
    "items": [
     [
      "Fund VI $100M",
-     "NJ DOI; TRS Texas",
+     "NJ DOI; TRS Texas, New Jersey Division of Investment $100M, Santa Barbara County ERS $7.5M, Teacher Retirement System of Texas $100M, Sacramento County ERS $50M",
      "Middle-market buyout",
      "May 7 (Dakota)"
     ]
@@ -584,9 +620,15 @@
    "items": [
     [
      "Wind Point XI-A $150M",
-     "NJ DOI",
+     "NJ DOI, New Jersey Division of Investment $150M, San Diego County ERA (recommended) $50M",
      "Middle-market buyout",
      "Jan (date not published) (Dakota)"
+    ],
+    [
+     "Fund XI",
+     "San Diego County ERA $50M",
+     "Middle-market buyout",
+     "Jul (date not published) (Dakota)"
     ]
    ]
   },
@@ -595,7 +637,7 @@
    "items": [
     [
      "Quad-C Partners XI $300M",
-     "Virginia RS",
+     "Virginia RS, Kansas PERS $135M",
      "Middle-market buyout",
      "Apr (date not published) (Dakota)"
     ]
@@ -606,7 +648,7 @@
    "items": [
     [
      "Fund V $100M",
-     "TRS Texas",
+     "TRS Texas, Colorado Fire & Police Pension $30M",
      "Middle-market buyout",
      "Aug 5 (Dakota)"
     ]
@@ -617,7 +659,7 @@
    "items": [
     [
      "Opportunities Fund IV: TRS Texas $77M, SWIB $40M, LACERA $220M",
-     "TRS Texas; SWIB; LACERA",
+     "TRS Texas; SWIB; LACERA, Arkansas Teacher Retirement System $50M, Teacher Retirement System of Texas $23M, Santa Barbara County ERS $10M, South Carolina RSIC $50M, University of Vermont Endowment $1.8M",
      "Lower / middle-market buyout",
      "May 7; Jul (Dakota)"
     ],
@@ -634,7 +676,7 @@
    "items": [
     [
      "Equity Partners II $300M",
-     "NYSCRF",
+     "NYSCRF, New York State Common Retirement Fund $300M",
      "Healthcare buyout",
      "May (date not published) (Dakota)"
     ]
@@ -645,7 +687,7 @@
    "items": [
     [
      "Sports Partners Fund III $150M",
-     "Oregon PERF",
+     "Oregon PERF, Kentucky Public Pensions Authority $75M",
      "Sports PE",
      "Jun (date not published) (Dakota)"
     ]
@@ -656,9 +698,15 @@
    "items": [
     [
      "TPG Partners X $250M",
-     "Oregon PERF",
+     "Oregon PERF, Pennsylvania PSERS $75M, Illinois Municipal Retirement Fund $100M, Los Angeles County ERA (LACERA) $75M, San Diego City ERS $25M, Alaska Retirement Management Board $100M, San Jose Police & Fire $28M",
      "Large buyout",
      "Jan (date not published) (Dakota)"
+    ],
+    [
+     "Twin Brook Direct Lending Fund VI",
+     "Ohio Police & Fire $50M, Frederick County ERP $40M",
+     "Direct lending",
+     "Jul (date not published); Aug 4 (Dakota)"
     ]
    ]
   },
@@ -667,7 +715,7 @@
    "items": [
     [
      "Fund VIII $100M",
-     "PSERS",
+     "PSERS, Teacher RS of Texas $100M",
      "Middle-market buyout",
      "Aug 13 (Dakota)"
     ]
@@ -689,7 +737,7 @@
    "items": [
     [
      "Oaktree Sycamore $830M",
-     "Indiana PRS",
+     "Indiana PRS, San Joaquin County ERA $50M, San Diego City ERS $25M",
      "Opportunistic credit",
      "Apr (date not published) (Dakota)"
     ]
@@ -700,7 +748,7 @@
    "items": [
     [
      "Opportunities Fund IV $100M",
-     "SWIB",
+     "SWIB, LA Fire & Police $75M",
      "Distressed credit",
      "Q2 (Dakota)"
     ]
@@ -722,7 +770,7 @@
    "items": [
     [
      "Direct Lending IV $75M",
-     "Ohio SERS",
+     "Ohio SERS, School Employees Retirement System of Ohio $75M",
      "Direct lending",
      "Feb 27 (Dakota)"
     ]
@@ -733,7 +781,7 @@
    "items": [
     [
      "Asset Based Lending Fund IV $50M",
-     "Ohio SERS",
+     "Ohio SERS, OHSERS $50M",
      "Asset-based credit",
      "Jul (date not published) (Dakota)"
     ]
@@ -755,7 +803,7 @@
    "items": [
     [
      "Silver Rock Lobo Fund $550M",
-     "NMSIC",
+     "NMSIC, New Mexico State Investment Council $550M, Kern County ERA $40M",
      "Special situations credit",
      "May 28 (Dakota)"
     ]
@@ -766,9 +814,1730 @@
    "items": [
     [
      "Resolute Fund VII up to $150M",
-     "Penn SERS",
+     "Penn SERS, Pennsylvania SERS $150M, Arapahoe County Retirement $7.5M, Rhode Island State Pension $77M, PSERS $150M, Alaska Retirement Management Board $50M, Illinois Firefighters PIF $33M, Oregon PERF $170M, New Mexico PERA $20M",
      "Middle-market buyout",
      "Jul 28 (PA SERS press release)"
+    ]
+   ]
+  },
+  {
+   "gp": "Regal Healthcare Capital Partners",
+   "items": [
+    [
+     "Regal Healthcare Capital Partners IV",
+     "LACERA $150M",
+     "PE buyout (healthcare)",
+     "Feb 11 (LACERA)"
+    ]
+   ]
+  },
+  {
+   "gp": "Otro Capital",
+   "items": [
+    [
+     "Otro Capital Fund I",
+     "LACERA $100M",
+     "PE buyout (sports/media)",
+     "Feb 11 (LACERA)"
+    ]
+   ]
+  },
+  {
+   "gp": "Francisco Partners",
+   "items": [
+    [
+     "Francisco Partners VIII",
+     "Pennsylvania SERS $50M, Illinois Municipal Retirement Fund $60M combined, Washington State Investment Board $400M, Ohio Police & Fire Pension Fund $15M, Oklahoma Police Pension & Retirement System $5M, Teachers' Retirement System of Louisiana $100M, Indiana Public Retirement System $50M, Dallas Police & Fire Pension System $4M (recommended), CPP Investments $300M, New York State Common Retirement Fund $150M, Louisiana State Employees' Retirement System $100M, Teachers' Retirement System of Illinois $30M, State of Wisconsin Investment Board $150M, Florida SBA $100M, Los Angeles City ERS $5M, CalSTRS $150M",
+     "PE large buyout",
+     "Sep 3; Sep 8; Oct (date not published) (Dakota/IMRF/PA SERS)"
+    ]
+   ]
+  },
+  {
+   "gp": "SkyKnight Capital",
+   "items": [
+    [
+     "SkyKnight Capital Fund V",
+     "Pennsylvania SERS $35M, Rhode Island State Pension $31M",
+     "PE large buyout",
+     "Jun (date not published); Jun 16 (Dakota/PA SERS)"
+    ]
+   ]
+  },
+  {
+   "gp": "Warwick Partners",
+   "items": [
+    [
+     "Warwick Partners V",
+     "Pennsylvania PSERS $75M",
+     "PE (strategy unconfirmed)",
+     "Mar 19 (PSERS)"
+    ]
+   ]
+  },
+  {
+   "gp": "Awani Capital",
+   "items": [
+    [
+     "Awani Capital Fund I",
+     "Illinois Municipal Retirement Fund $35M, Los Angeles Fire & Police Pension System $15M",
+     "PE middle-market buyout",
+     "Mar 20; May (date not published) (Dakota/IMRF)"
+    ]
+   ]
+  },
+  {
+   "gp": "Greenbriar Equity Group",
+   "items": [
+    [
+     "Greenbriar Equity Fund VII",
+     "Illinois TRS $150M, Teacher Retirement System of Texas $150M",
+     "PE middle-market buyout",
+     "Jan (date not published); Feb (date not published) (Alternatives/Dakota)"
+    ]
+   ]
+  },
+  {
+   "gp": "GCM Grosvenor",
+   "items": [
+    [
+     "CRPTF-GCM Emerging Manager Partnership 2026-1 PE Series",
+     "Connecticut CRPTF $425M",
+     "PE emerging-manager program",
+     "Jan (date not published) (Alternatives)"
+    ],
+    [
+     "Secondary Opportunities IV",
+     "Kentucky TRS $60M",
+     "Secondaries",
+     "Sep 21 (Dakota)"
+    ]
+   ]
+  },
+  {
+   "gp": "RockCreek Group",
+   "items": [
+    [
+     "CRPTF-RockCreek Emerging Manager Partnership Series II",
+     "Connecticut CRPTF $300M",
+     "Private credit emerging-manager program",
+     "Jan (date not published) (Alternatives)"
+    ]
+   ]
+  },
+  {
+   "gp": "Manulife / Comvest",
+   "items": [
+    [
+     "Comvest Credit Opportunities Fund II",
+     "Illinois Municipal Retirement Fund $75M",
+     "Private credit opportunistic",
+     "Jun (date not published) (Dakota)"
+    ]
+   ]
+  },
+  {
+   "gp": "Neuberger Berman",
+   "items": [
+    [
+     "NYSCRF NB Co-Investment Fund III",
+     "New York State Common Retirement Fund $300M, Arkansas PERS $200M, Ann Arbor Employees' Retirement System $12M, Arkansas Local Police & Fire Retirement System $50M, New Mexico State Investment Council $300M, San Antonio Fire & Police Pension Fund $30M, San Jose Police & Fire $28M",
+     "PE co-investment",
+     "Feb (date not published); Apr (date not published); Aug 31 (Dakota)"
+    ]
+   ]
+  },
+  {
+   "gp": "Insignia Capital Group",
+   "items": [
+    [
+     "Insignia Capital Fund III",
+     "New York State Common Retirement Fund $16.8M",
+     "PE lower-middle-market buyout",
+     "Jan (date not published) (Dakota)"
+    ]
+   ]
+  },
+  {
+   "gp": "PIMCO",
+   "items": [
+    [
+     "PIMCO Specialty Finance Income Fund",
+     "New York State Common Retirement Fund $125M, Texas Municipal Retirement System $150M, New Mexico SIC $300M",
+     "Private credit special situations",
+     "Jan (date not published); Sep 24 (Dakota)"
+    ]
+   ]
+  },
+  {
+   "gp": "LibreMax Capital",
+   "items": [
+    [
+     "LibreMax Structured Credit Fund",
+     "Texas Municipal Retirement System $600M",
+     "Private credit structured",
+     "Jan (date not published) (Dakota)"
+    ]
+   ]
+  },
+  {
+   "gp": "Goldman Sachs West Street",
+   "items": [
+    [
+     "West Street Strategic Solutions Fund II",
+     "School Employees Retirement System of Ohio $50M",
+     "Private credit special situations",
+     "Jan (date not published) (Dakota)"
+    ]
+   ]
+  },
+  {
+   "gp": "Siguler Guff",
+   "items": [
+    [
+     "Siguler Guff Small Buyout Opportunities Fund",
+     "Vermont Pension Investment Committee $25M",
+     "PE small buyout",
+     "Jan (date not published) (Dakota)"
+    ]
+   ]
+  },
+  {
+   "gp": "Great Hill Partners",
+   "items": [
+    [
+     "Great Hill Equity Partners IX",
+     "Maryland State Retirement & Pension System $125M",
+     "PE middle-market buyout",
+     "Jan (date not published) (Dakota)"
+    ]
+   ]
+  },
+  {
+   "gp": "Littlejohn & Co.",
+   "items": [
+    [
+     "Littlejohn Fund VII",
+     "Maryland State Retirement & Pension System $75M, Teacher Retirement System of Texas $65M",
+     "PE middle-market buyout",
+     "Jan (date not published); Jun (date not published) (Dakota)"
+    ]
+   ]
+  },
+  {
+   "gp": "OceanSound Partners",
+   "items": [
+    [
+     "OceanSound Partners Fund III",
+     "Los Angeles County ERA (LACERA) $50M, Los Angeles City ERS $50M, Teachers' Retirement System of Illinois $60M, NYC pension plan $11.1M",
+     "PE middle-market buyout",
+     "Feb 24; Jun (date not published); Oct (date not published) (Dakota)"
+    ]
+   ]
+  },
+  {
+   "gp": "Oak Hill Advisors",
+   "items": [
+    [
+     "Oak Hill Diversified Credit",
+     "Contra Costa County ERA $100M",
+     "Private credit opportunistic",
+     "Jan (date not published) (Dakota)"
+    ],
+    [
+     "Senior Lending",
+     "Fairfax County ESRS $16.5M",
+     "Direct lending",
+     "Jul (date not published) (Dakota)"
+    ]
+   ]
+  },
+  {
+   "gp": "HPS Investment Partners",
+   "items": [
+    [
+     "HPS Institutional Credit",
+     "Contra Costa County ERA $100M",
+     "Private credit opportunistic",
+     "Jan (date not published) (Dakota)"
+    ]
+   ]
+  },
+  {
+   "gp": "HarbourVest Partners",
+   "items": [
+    [
+     "HarbourVest Fund of One (credit)",
+     "Arkansas PERS $550M, Laborers' & Retirement Board Employees' A&BF of Chicago $10M, Howard County Master Trust $20M",
+     "Private credit fund-of-funds",
+     "Jan (date not published); Jun (date not published) (Dakota)"
+    ],
+    [
+     "Dover Street XII",
+     "Houston Firefighters' Relief & Retirement Fund $75M, Vermont Pension Investment Commission $25M, Anne Arundel County RPS $60M (recommended), Mass. Water Resources Authority $10M",
+     "PE secondaries",
+     "Jun (date not published); Aug 18; Aug 27 (Dakota)"
+    ],
+    [
+     "Credit Opportunities Fund IV",
+     "Boston Retirement System $20M",
+     "Special situations credit",
+     "Sep 22 (Dakota)"
+    ]
+   ]
+  },
+  {
+   "gp": "Shamrock Capital",
+   "items": [
+    [
+     "Shamrock Capital Content Fund IV",
+     "Sacramento County ERS $50M",
+     "Private credit opportunistic (per Dakota)",
+     "Jan (date not published) (Dakota)"
+    ]
+   ]
+  },
+  {
+   "gp": "Blue Wolf Capital",
+   "items": [
+    [
+     "Blue Wolf Capital Fund VI",
+     "Teacher Retirement System of Texas $100M",
+     "PE middle-market buyout",
+     "Jan (date not published) (Dakota)"
+    ]
+   ]
+  },
+  {
+   "gp": "Charlesbank Capital Partners",
+   "items": [
+    [
+     "Charlesbank Capital Partners XI",
+     "Ventura County ERA $30M",
+     "PE middle-market buyout",
+     "Jan (date not published) (Dakota)"
+    ]
+   ]
+  },
+  {
+   "gp": "Abbott Capital",
+   "items": [
+    [
+     "Abbott Capital Annual Program 2026",
+     "Marin County ERA $60M",
+     "PE fund-of-funds",
+     "Jan (date not published) (Dakota)"
+    ]
+   ]
+  },
+  {
+   "gp": "Brightwood Capital",
+   "items": [
+    [
+     "Brightwood Capital Fund VI",
+     "Chicago Firemen's Annuity & Benefit Fund $10M, Laborers' & Retirement Board Employees' A&BF of Chicago $10M, Baltimore City Fire & Police Retirement System $40M, Hartford Municipal ERF $10M",
+     "Private credit direct lending",
+     "Jan (date not published); May (date not published); Oct (date not published) (Dakota)"
+    ]
+   ]
+  },
+  {
+   "gp": "RCP Advisors",
+   "items": [
+    [
+     "RCP Multi-Strategy Fund III",
+     "Laredo Firefighters Retirement System $5M",
+     "PE multi-strategy",
+     "Jan (date not published) (Dakota)"
+    ]
+   ]
+  },
+  {
+   "gp": "STG",
+   "items": [
+    [
+     "STG Allegro II",
+     "Boston Retirement System $5M, Santa Barbara County ERS $7.5M, Illinois Municipal Retirement Fund $50M, State of Wisconsin Investment Board $5M, Idaho PERSI $45M",
+     "PE lower-middle-market buyout",
+     "Apr (date not published); Jun (date not published); Oct (date not published) (Dakota)"
+    ]
+   ]
+  },
+  {
+   "gp": "PRIM",
+   "items": [
+    [
+     "PRIM Private Equity Vintage Year 2026",
+     "Medford Contributory Retirement System $7M",
+     "PE fund-of-funds",
+     "Jan (date not published) (Dakota)"
+    ]
+   ]
+  },
+  {
+   "gp": "Franklin Park",
+   "items": [
+    [
+     "Franklin Park Co-Investment VII",
+     "Arkansas Teacher Retirement System $75M",
+     "PE co-investment",
+     "Feb (date not published) (Dakota)"
+    ]
+   ]
+  },
+  {
+   "gp": "Strategic Value Partners",
+   "items": [
+    [
+     "Strategic Value Special Situations VI",
+     "Alameda County ERA $45M",
+     "Private credit distressed",
+     "Feb (date not published) (Dakota)"
+    ]
+   ]
+  },
+  {
+   "gp": "Golub Capital",
+   "items": [
+    [
+     "Golub Capital Separate Account",
+     "New Jersey Division of Investment $250M",
+     "Private credit SMA (GP named)",
+     "Feb (date not published) (Dakota)"
+    ]
+   ]
+  },
+  {
+   "gp": "North Sky Capital",
+   "items": [
+    [
+     "North Sky Clean Growth Fund VII",
+     "Colorado Fire & Police Pension Association $25M",
+     "PE secondary",
+     "Feb (date not published) (Dakota)"
+    ]
+   ]
+  },
+  {
+   "gp": "Encore Consumer Capital",
+   "items": [
+    [
+     "Encore Consumer Capital Fund V",
+     "Teacher Retirement System of Texas $50M",
+     "PE lower-middle-market buyout",
+     "Feb (date not published) (Dakota)"
+    ]
+   ]
+  },
+  {
+   "gp": "Public Pension Capital",
+   "items": [
+    [
+     "Public Pension Capital Fund",
+     "Washington State Investment Board $100M",
+     "PE large buyout",
+     "Feb (date not published) (Dakota)"
+    ]
+   ]
+  },
+  {
+   "gp": "Avista Capital Partners",
+   "items": [
+    [
+     "Avista Healthcare Partners IV",
+     "Fresno County ERA $15M",
+     "PE middle-market buyout",
+     "Feb (date not published) (Dakota)"
+    ]
+   ]
+  },
+  {
+   "gp": "Adams Street Partners",
+   "items": [
+    [
+     "Adams Street Partners-SCERS IV",
+     "Seattle City ERS $300M",
+     "PE secondaries",
+     "Feb (date not published) (Dakota)"
+    ]
+   ]
+  },
+  {
+   "gp": "Redwood Capital",
+   "items": [
+    [
+     "Redwood Drawdown Fund IV",
+     "Maine PERS $50M",
+     "Private credit opportunistic",
+     "Feb (date not published) (Dakota)"
+    ]
+   ]
+  },
+  {
+   "gp": "Cortland Partners",
+   "items": [
+    [
+     "Cortland Co-Investment Fund VI",
+     "New York State Common Retirement Fund $100M",
+     "PE co-investment",
+     "Feb (date not published) (Dakota)"
+    ]
+   ]
+  },
+  {
+   "gp": "Square Nine",
+   "items": [
+    [
+     "Square Nine Specialty Credit Fund I",
+     "Los Angeles City ERS $20M",
+     "Private credit direct lending",
+     "Feb 24 (Dakota)"
+    ]
+   ]
+  },
+  {
+   "gp": "Warren Equity Partners",
+   "items": [
+    [
+     "Warren Equity Partners Fund V",
+     "Vermont Pension Investment Committee $40M, Alameda County ERA $60M, Kern County ERA $30M, North Dakota State Investment Board $75M",
+     "PE lower-middle-market buyout",
+     "Feb (date not published); Apr (date not published); May (date not published) (Dakota)"
+    ]
+   ]
+  },
+  {
+   "gp": "Capital Dynamics",
+   "items": [
+    [
+     "Capital Dynamics Global Secondaries Fund VII",
+     "Wayne County ERS $10M, City of Pompano Beach P&F $5M, Macomb County ERS $6M",
+     "PE secondaries",
+     "Feb (date not published); Aug (date not published); Aug 6 (Dakota)"
+    ],
+    [
+     "Mid-Market Direct Fund VI",
+     "Mass. Water Resources Authority $10M",
+     "Middle-market buyout",
+     "Aug 27 (Dakota)"
+    ]
+   ]
+  },
+  {
+   "gp": "Kinderhook Partners",
+   "items": [
+    [
+     "Kinderhook Strategic Opportunities Fund I",
+     "New Mexico State Investment Council $100M",
+     "PE middle-market buyout",
+     "Feb (date not published) (Dakota)"
+    ]
+   ]
+  },
+  {
+   "gp": "Highland Rim Capital",
+   "items": [
+    [
+     "Highland Rim Capital Fund I",
+     "Montana Board of Investments $50M",
+     "PE middle-market buyout",
+     "Feb (date not published) (Dakota)"
+    ]
+   ]
+  },
+  {
+   "gp": "Audax Private Debt",
+   "items": [
+    [
+     "Audax Direct Lending Solutions Fund III-A",
+     "Ohio Police & Fire Pension Fund $50M, Frederick County ERP $40M, Los Angeles City ERS $100M, San Diego City ERS $25M, Kentucky TRS $60M, Louisiana SERS $125M, Virginia RS $200M",
+     "Private credit direct lending",
+     "Sep 21; Sep 25; Oct (date not published) (Dakota)"
+    ]
+   ]
+  },
+  {
+   "gp": "Demopolis Equity Partners",
+   "items": [
+    [
+     "Demopolis Equity Fund I",
+     "School Employees Retirement System of Ohio $30M",
+     "PE middle-market buyout",
+     "Feb (date not published) (Dakota)"
+    ]
+   ]
+  },
+  {
+   "gp": "L Squared Capital Partners",
+   "items": [
+    [
+     "L Squared Capital Partners V",
+     "Oklahoma Police Pension & Retirement System $20M, Rhode Island State Pension $53M, Santa Barbara County ERS $10M, Fairfax County Educational Employees' SRS $4M, Contra Costa County ERA $50M, Contra Costa CERA $50M",
+     "PE middle-market buyout",
+     "Apr (date not published); May (date not published); Jul (date not published) (Dakota)"
+    ]
+   ]
+  },
+  {
+   "gp": "GEI / Green Equity Investors",
+   "items": [
+    [
+     "GEI-Jade Investors-TL",
+     "Louisiana Teachers' Retirement System $100M",
+     "PE lower-middle-market buyout (as labeled by Dakota)",
+     "Feb (date not published) (Dakota)"
+    ]
+   ]
+  },
+  {
+   "gp": "Merit Energy",
+   "items": [
+    [
+     "Merit Energy Partners M",
+     "San Antonio Fire & Police Pension Fund $30M",
+     "PE energy",
+     "Apr (date not published) (Dakota)"
+    ]
+   ]
+  },
+  {
+   "gp": "Lexington Partners",
+   "items": [
+    [
+     "Lexington Capital Partners (secondaries)",
+     "Illinois Police Officers' Pension Investment Fund $450M, New Jersey Division of Investment $600M, Kentucky Teachers' Retirement System $60M",
+     "PE secondaries",
+     "Apr (date not published); Jun (date not published) (Dakota)"
+    ]
+   ]
+  },
+  {
+   "gp": "Monarch Capital Partners",
+   "items": [
+    [
+     "Monarch Capital Partners VII",
+     "Washington State Investment Board $300M, Seattle City ERS $30M, LA Water & Power $100M",
+     "Private credit special situations",
+     "Apr (date not published); Jun (date not published); Aug 26 (Dakota)"
+    ]
+   ]
+  },
+  {
+   "gp": "Evergreen Park",
+   "items": [
+    [
+     "Evergreen Park Investment Fund",
+     "Washington State Investment Board $900M",
+     "PE co-investment",
+     "Apr (date not published) (Dakota)"
+    ]
+   ]
+  },
+  {
+   "gp": "Fisher Lynch",
+   "items": [
+    [
+     "Fisher Lynch Co-Investment Partnership VI",
+     "Washington State Investment Board $105M",
+     "PE co-investment",
+     "Apr (date not published) (Dakota)"
+    ]
+   ]
+  },
+  {
+   "gp": "Cerberus Capital Management",
+   "items": [
+    [
+     "Cerberus Verne Investor",
+     "Teacher Retirement System of Texas $100M",
+     "PE middle-market buyout",
+     "Apr (date not published) (Dakota)"
+    ]
+   ]
+  },
+  {
+   "gp": "Carlyle",
+   "items": [
+    [
+     "Carlyle Asset-Backed Income Strategic Partnership",
+     "Texas County & District Retirement System $150M",
+     "Private credit asset-backed",
+     "Apr (date not published) (Dakota)"
+    ],
+    [
+     "Credit Opportunities Fund IV",
+     "LA Fire & Police $30M",
+     "Direct lending",
+     "Oct (date not published) (Dakota)"
+    ]
+   ]
+  },
+  {
+   "gp": "Barings",
+   "items": [
+    [
+     "Barings Portfolio Finance",
+     "Virginia Retirement System $750M, South Carolina RSIC $250M",
+     "Private credit asset-backed",
+     "Apr (date not published); Jun (date not published) (Dakota)"
+    ]
+   ]
+  },
+  {
+   "gp": "Centerbridge Partners",
+   "items": [
+    [
+     "Centerbridge Special Credit Partners V",
+     "Teachers' Retirement System of Louisiana $150M",
+     "Private credit distressed",
+     "Apr (date not published) (Dakota)"
+    ]
+   ]
+  },
+  {
+   "gp": "Bain Capital Credit",
+   "items": [
+    [
+     "Bain Opportunistic Credit",
+     "Indiana Public Retirement System $570M",
+     "Private credit opportunistic",
+     "Apr (date not published) (Dakota)"
+    ]
+   ]
+  },
+  {
+   "gp": "Stride Consumer Partners",
+   "items": [
+    [
+     "Stride Consumer Fund II",
+     "Indiana Public Retirement System $30M, Florida SBA $75M",
+     "PE lower-middle-market buyout",
+     "Apr (date not published); Sep 3 (Dakota)"
+    ]
+   ]
+  },
+  {
+   "gp": "Capitol Meridian Partners",
+   "items": [
+    [
+     "Capitol Meridian Partners Fund II",
+     "Kentucky Public Pensions Authority $90M",
+     "PE middle-market buyout",
+     "Apr (date not published) (Dakota)"
+    ]
+   ]
+  },
+  {
+   "gp": "O'Brien-Staley Partners",
+   "items": [
+    [
+     "O'Brien Staley Partners Value Add Fund V",
+     "Metro Nashville & Davidson County Employees Benefit Trust $40M",
+     "Private credit distressed (per Dakota; may be real-estate related)",
+     "Apr (date not published) (Dakota)"
+    ]
+   ]
+  },
+  {
+   "gp": "Comvest Partners",
+   "items": [
+    [
+     "Comvest Credit Opportunities Fund II",
+     "New York State Teachers' Retirement System $200M",
+     "Private credit opportunistic",
+     "Apr (date not published) (Dakota)"
+    ]
+   ]
+  },
+  {
+   "gp": "JFL Capital",
+   "items": [
+    [
+     "JFL Equity Investors VII",
+     "New York State Teachers' Retirement System $50M, Arkansas Teacher Retirement System $50M, Teachers' Retirement System of Louisiana $100M, Boston Retirement System $10M, Fresno County ERA $20M, Arlington County ERS $25M, Houston Firefighters RRF $40M, Sacramento County ERS $40M",
+     "PE middle-market buyout",
+     "Jul (date not published); Aug 25; Oct (date not published) (Dakota)"
+    ]
+   ]
+  },
+  {
+   "gp": "Ironsides Partners",
+   "items": [
+    [
+     "Ironsides Co-Investment Fund VII",
+     "Chicago Policemen's Annuity & Benefit Fund $35M",
+     "PE co-investment",
+     "May (date not published) (Dakota)"
+    ]
+   ]
+  },
+  {
+   "gp": "Snowhawk Capital",
+   "items": [
+    [
+     "Snowhawk Capital Digital Opportunities Fund I",
+     "Los Angeles Fire & Police Pension System $24M",
+     "PE lower-middle-market buyout",
+     "May (date not published) (Dakota)"
+    ]
+   ]
+  },
+  {
+   "gp": "TowerBrook Capital Partners",
+   "items": [
+    [
+     "TowerBrook Investors VII",
+     "Kansas PERS $135M, New York State Common Retirement Fund $150M",
+     "PE large buyout",
+     "May (date not published); Jun (date not published) (Dakota)"
+    ]
+   ]
+  },
+  {
+   "gp": "Water Street Healthcare Partners",
+   "items": [
+    [
+     "Water Street Healthcare Partners VI",
+     "Santa Barbara County ERS $10M, Sacramento County ERS $30M, LA Water & Power $60M",
+     "PE middle-market buyout",
+     "May (date not published); Jun (date not published); Jul (date not published) (Dakota)"
+    ]
+   ]
+  },
+  {
+   "gp": "Apalachee Partners",
+   "items": [
+    [
+     "Apalachee Partners US Dynamic HY",
+     "Florida State Board of Administration $250M",
+     "Private credit opportunistic (Q1 2026 disclosure)",
+     "May (date not published) (Dakota)"
+    ]
+   ]
+  },
+  {
+   "gp": "Dunes Point Capital",
+   "items": [
+    [
+     "Dunes Point Capital IV",
+     "Minnesota State Board of Investment $150M",
+     "PE lower-middle-market buyout",
+     "May (date not published) (Dakota)"
+    ]
+   ]
+  },
+  {
+   "gp": "Seidler Equity Partners",
+   "items": [
+    [
+     "Seidler Equity Partners IX",
+     "Fairfax County Educational Employees' SRS $3.3M",
+     "PE middle-market buyout",
+     "May (date not published) (Dakota)"
+    ]
+   ]
+  },
+  {
+   "gp": "H.I.G. Capital",
+   "items": [
+    [
+     "H.I.G. Small Cap & Growth Buyout Fund IV",
+     "Lubbock Fire Pension Fund $4M",
+     "PE middle-market buyout",
+     "May (date not published) (Dakota)"
+    ]
+   ]
+  },
+  {
+   "gp": "Ampersand Capital Partners",
+   "items": [
+    [
+     "Ampersand 2026 LP",
+     "New Mexico State Investment Council $75M, Texas County & District Retirement System $50M, SFERS $50M",
+     "PE lower-middle-market buyout",
+     "May (date not published); Jun (date not published); Jul (date not published) (Dakota)"
+    ]
+   ]
+  },
+  {
+   "gp": "Assured Healthcare Partners",
+   "items": [
+    [
+     "Assured Healthcare Partners Fund III",
+     "Municipal Employees' A&BF of Chicago $20M",
+     "PE middle-market buyout",
+     "May (date not published) (Dakota)"
+    ]
+   ]
+  },
+  {
+   "gp": "Advent International",
+   "items": [
+    [
+     "Advent LAPEF VIII",
+     "CPP Investments $100M, Orange County ERS $50M, Alaska Retirement Management Board $50M, New Mexico SIC $100M",
+     "PE middle-market buyout (LatAm)",
+     "Aug 26; Sep 18; Sep 24 (Dakota)"
+    ]
+   ]
+  },
+  {
+   "gp": "Turning Rock Partners",
+   "items": [
+    [
+     "Turning Rock Fund IV",
+     "Illinois Municipal Retirement Fund $75M, NY State Teachers RS $150M, Philadelphia Board of Pensions $25M",
+     "Private credit special situations",
+     "Jun (date not published); Jul (date not published); Oct (date not published) (Dakota)"
+    ]
+   ]
+  },
+  {
+   "gp": "Napier Park",
+   "items": [
+    [
+     "Napier Park Rail Evergreen Fund",
+     "Fresno County ERA $20M",
+     "Private credit structured",
+     "Jun (date not published) (Dakota)"
+    ]
+   ]
+  },
+  {
+   "gp": "Highbridge Capital",
+   "items": [
+    [
+     "Highbridge Tactical Credit Fund",
+     "Texas County & District Retirement System $150M",
+     "Private credit opportunistic",
+     "Jun (date not published) (Dakota)"
+    ]
+   ]
+  },
+  {
+   "gp": "Crescent Capital Group",
+   "items": [
+    [
+     "Crescent Direct Lending Fund IV",
+     "New Hampshire Retirement System $50M, Texas County & District RS $250M",
+     "Private credit direct lending",
+     "Jun (date not published); Oct (date not published) (Dakota)"
+    ]
+   ]
+  },
+  {
+   "gp": "Unity Partners",
+   "items": [
+    [
+     "Unity Partners Fund II",
+     "South Carolina RSIC $75M",
+     "PE lower-middle-market buyout",
+     "Jun (date not published) (Dakota)"
+    ]
+   ]
+  },
+  {
+   "gp": "Endeavour Capital",
+   "items": [
+    [
+     "Endeavour Capital Fund IX",
+     "Washington State Investment Board $200M, SamCERA $30M",
+     "PE lower-middle-market buyout",
+     "Jun (date not published); Jul 28 (Dakota/SamCERA)"
+    ]
+   ]
+  },
+  {
+   "gp": "Lincoln International",
+   "items": [
+    [
+     "Lincoln Co-Invest Fund",
+     "Orange County ERS $10M",
+     "PE co-investment",
+     "Jun (date not published) (Dakota)"
+    ]
+   ]
+  },
+  {
+   "gp": "Resolute Capital Partners",
+   "items": [
+    [
+     "The Resolute Fund VII",
+     "Nebraska Investment Council $40M",
+     "PE middle-market buyout",
+     "Jun (date not published) (Dakota)"
+    ]
+   ]
+  },
+  {
+   "gp": "Monomoy Capital Partners",
+   "items": [
+    [
+     "Monomoy V Co-invest SMA",
+     "Virginia Retirement System $50M, Florida SBA $15M, Virginia RS $30M",
+     "PE co-investment SMA",
+     "Jun (date not published); Sep 3; Oct (date not published) (Dakota)"
+    ]
+   ]
+  },
+  {
+   "gp": "PGIM",
+   "items": [
+    [
+     "PGIM Large Cap Private Credit Fund I",
+     "Kentucky Teachers' Retirement System $125M",
+     "Private credit direct lending",
+     "Jun (date not published) (Dakota)"
+    ]
+   ]
+  },
+  {
+   "gp": "SLR Capital Partners",
+   "items": [
+    [
+     "SLR 1818, L.P.",
+     "Teachers' Retirement System of Illinois $250M",
+     "Private credit direct lending",
+     "Jun (date not published) (Dakota)"
+    ]
+   ]
+  },
+  {
+   "gp": "Percheron Capital",
+   "items": [
+    [
+     "Percheron Capital Fund III",
+     "State of Wisconsin Investment Board $100M",
+     "PE middle-market buyout",
+     "Jun (date not published) (Dakota)"
+    ]
+   ]
+  },
+  {
+   "gp": "Lone View Capital",
+   "items": [
+    [
+     "Lone View Fund II",
+     "Howard County Master Trust $20M",
+     "PE middle-market buyout",
+     "Jun (date not published) (Dakota)"
+    ]
+   ]
+  },
+  {
+   "gp": "Levine Leichtman Capital Partners",
+   "items": [
+    [
+     "Levine Leichtman Lower Middle Market Fund 4",
+     "Laborers' & Retirement Board Employees' A&BF of Chicago $10M",
+     "PE lower-middle-market buyout",
+     "Jun (date not published) (Dakota)"
+    ]
+   ]
+  },
+  {
+   "gp": "Silver Point",
+   "items": [
+    [
+     "Tactical Credit Opportunities Fund",
+     "Texas County & District RS $300M",
+     "Distressed credit",
+     "Jul (date not published) (Dakota)"
+    ],
+    [
+     "Credit Fund (U) III",
+     "LA Fire & Police $40M",
+     "Special situations credit",
+     "Oct (date not published) (Dakota)"
+    ]
+   ]
+  },
+  {
+   "gp": "Gallatin Point",
+   "items": [
+    [
+     "Capital Partners III",
+     "Texas County & District RS $100M",
+     "Middle-market buyout",
+     "Jul (date not published) (Dakota)"
+    ]
+   ]
+  },
+  {
+   "gp": "Sheridan Capital Partners",
+   "items": [
+    [
+     "Fund IV",
+     "Arkansas TRS $45M",
+     "Lower-middle-market buyout",
+     "Jul (date not published) (Dakota)"
+    ]
+   ]
+  },
+  {
+   "gp": "Miravast",
+   "items": [
+    [
+     "ILS Credit Opportunities III",
+     "SFERS $75M",
+     "Special situations credit",
+     "Jul (date not published) (Dakota)"
+    ]
+   ]
+  },
+  {
+   "gp": "Align Capital Partners",
+   "items": [
+    [
+     "Fund IV",
+     "Teacher RS of Texas $50M",
+     "Lower-middle-market buyout",
+     "Jul (date not published) (Dakota)"
+    ],
+    [
+     "Collaborate Fund II",
+     "Teacher RS of Texas $30M",
+     "Lower-middle-market buyout",
+     "Jul (date not published) (Dakota)"
+    ]
+   ]
+  },
+  {
+   "gp": "TW Pickton",
+   "items": [
+    [
+     "Co-Invest",
+     "Teacher RS of Texas $25M",
+     "Co-invest",
+     "Jul (date not published) (Dakota)"
+    ]
+   ]
+  },
+  {
+   "gp": "Cynosure Partners",
+   "items": [
+    [
+     "Fund IV",
+     "LA Fire & Police $60M, Colorado Fire & Police Pension $30M",
+     "Middle-market buyout",
+     "Jul (date not published); Aug 26 (Dakota)"
+    ]
+   ]
+  },
+  {
+   "gp": "Blue Sea Capital",
+   "items": [
+    [
+     "Fund IV",
+     "LA Fire & Police $60M, Kentucky Public Pensions Authority $90M (recommended)",
+     "Middle-market buyout",
+     "Jul (date not published); Sep 16 (Dakota)"
+    ]
+   ]
+  },
+  {
+   "gp": "Comvest",
+   "items": [
+    [
+     "Credit Partners Evergreen Fund",
+     "San Antonio Fire & Police $25M",
+     "Direct lending",
+     "Jul (date not published) (Dakota)"
+    ]
+   ]
+  },
+  {
+   "gp": "Monroe Capital",
+   "items": [
+    [
+     "ACS",
+     "City of Fresno $25M",
+     "Opportunistic credit",
+     "Jul (date not published) (Dakota)"
+    ]
+   ]
+  },
+  {
+   "gp": "Quad C Partners",
+   "items": [
+    [
+     "Fund XI",
+     "Fresno County ERA $15M",
+     "Middle-market buyout",
+     "Jul (date not published) (Dakota)"
+    ]
+   ]
+  },
+  {
+   "gp": "Aqualine",
+   "items": [
+    [
+     "Aqualine fund",
+     "Fresno County ERA $15M",
+     "Middle-market buyout",
+     "Jul (date not published) (Dakota)"
+    ]
+   ]
+  },
+  {
+   "gp": "Churchill",
+   "items": [
+    [
+     "Senior Loan V Levered Evergreen",
+     "MBTA Retirement Fund $6M",
+     "Direct lending",
+     "Jul (date not published) (Dakota)"
+    ],
+    [
+     "Churchill Secondaries Solutions II (US)",
+     "San Francisco ERS $115M",
+     "Secondaries",
+     "Sep (date not published) (Dakota)"
+    ]
+   ]
+  },
+  {
+   "gp": "Constitution Capital",
+   "items": [
+    [
+     "Ironsides Opportunities Evergreen Fund",
+     "MBTA Retirement Fund $6M",
+     "Middle-market buyout",
+     "Jul (date not published) (Dakota)"
+    ]
+   ]
+  },
+  {
+   "gp": "Truelink Capital",
+   "items": [
+    [
+     "Fund II",
+     "Contra Costa CERA $50M",
+     "Middle-market buyout",
+     "Jul (date not published) (Dakota)"
+    ]
+   ]
+  },
+  {
+   "gp": "Sound Point",
+   "items": [
+    [
+     "U.S. Direct Lending Fund IV",
+     "Boston Retirement System $20M",
+     "Direct lending",
+     "Jul (date not published) (Dakota)"
+    ]
+   ]
+  },
+  {
+   "gp": "FoxPath",
+   "items": [
+    [
+     "Credit Secondaries Fund",
+     "Ventura County ERA $10M",
+     "Credit secondaries",
+     "Jul (date not published) (Dakota)"
+    ]
+   ]
+  },
+  {
+   "gp": "Taurus",
+   "items": [
+    [
+     "Taurus Mining Fund No. 3",
+     "Teachers' Retirement System of Illinois $150M, City of Pompano Beach P&F $5M, Wayne County ERS $3M",
+     "Mining finance credit",
+     "Jul 31; Aug (date not published); Oct (date not published) (Dakota)"
+    ]
+   ]
+  },
+  {
+   "gp": "Locust Point",
+   "items": [
+    [
+     "Private Credit Fund IV-B",
+     "Teachers' Retirement System of Illinois $100M",
+     "Direct lending",
+     "Jul 31 (Dakota)"
+    ],
+    [
+     "Private Credit Fund IV (>$100M)",
+     "Illinois TRS >$100M, LA Water & Power $75M",
+     "Direct lending",
+     "Aug (date not published); Oct (date not published) (Dakota)"
+    ]
+   ]
+  },
+  {
+   "gp": "REP",
+   "items": [
+    [
+     "REP ET Coinvest V",
+     "Texas TRS $55M",
+     "Co-invest",
+     "Jul 31 (Dakota)"
+    ]
+   ]
+  },
+  {
+   "gp": "Davidson Kempner",
+   "items": [
+    [
+     "Opportunities Fund VII",
+     "Alameda County ERA $40M (recommended)",
+     "Opportunistic credit",
+     "Aug 6 (Dakota)"
+    ]
+   ]
+  },
+  {
+   "gp": "Thompson Street Capital",
+   "items": [
+    [
+     "Capital Partners VII",
+     "Oklahoma Police Pension $25M, Oklahoma Municipal Retirement Fund $10M (recommended)",
+     "Middle-market buyout",
+     "Jul 15; Aug 28 (Dakota)"
+    ]
+   ]
+  },
+  {
+   "gp": "CD&R",
+   "items": [
+    [
+     "CD&R Fund XIII",
+     "Oklahoma Police Pension $25M, Oklahoma Municipal Retirement Fund $10M (recommended), Washington SIB $300M, CalSTRS $50M, Alameda County ERA $100M, Teachers RS of Illinois $125M, PSERS $200M, CPP Investments (Canada) $700M",
+     "Large buyout",
+     "Sep 8; Oct (date not published); Nov (date not published) (Dakota)"
+    ]
+   ]
+  },
+  {
+   "gp": "Heathrow Forest",
+   "items": [
+    [
+     "Private Debt Fund LP (Series B)",
+     "Houston Firefighters RRF $175M",
+     "Direct lending",
+     "Aug 25 (Dakota)"
+    ]
+   ]
+  },
+  {
+   "gp": "Aldine Capital",
+   "items": [
+    [
+     "Fund V",
+     "Colorado Fire & Police Pension $20M",
+     "Mezzanine",
+     "Aug 26 (Dakota)"
+    ]
+   ]
+  },
+  {
+   "gp": "Heartwood Partners",
+   "items": [
+    [
+     "Fund V",
+     "Colorado Fire & Police Pension $20M",
+     "Lower-middle-market buyout",
+     "Aug 26 (Dakota)"
+    ]
+   ]
+  },
+  {
+   "gp": "57 Stars",
+   "items": [
+    [
+     "Global Opportunity Fund",
+     "NY State Common Retirement Fund $100M",
+     "Lower-middle-market buyout",
+     "Aug 28 (Dakota)"
+    ]
+   ]
+  },
+  {
+   "gp": "Macquarie",
+   "items": [
+    [
+     "Direct Lending US UnLev Onshore Fund",
+     "LA Fire & Police $40M",
+     "Direct lending",
+     "Aug 20 (Dakota)"
+    ]
+   ]
+  },
+  {
+   "gp": "Backcast Partners",
+   "items": [
+    [
+     "Credit Opportunities Fund III",
+     "Howard County Master Trust $25M (recommended)",
+     "Private debt",
+     "Aug 12 (Dakota)"
+    ]
+   ]
+  },
+  {
+   "gp": "Cube Capital",
+   "items": [
+    [
+     "Cube Salem Co-investment Sidecar",
+     "Oregon PERF $50M",
+     "Co-invest",
+     "Aug 28 (Dakota)"
+    ]
+   ]
+  },
+  {
+   "gp": "Lime Rock",
+   "items": [
+    [
+     "Lime Rock Resources III-CV",
+     "Teacher RS of Texas $43.29M",
+     "Energy PE",
+     "Aug 28 (Dakota)"
+    ]
+   ]
+  },
+  {
+   "gp": "Equacy",
+   "items": [
+    [
+     "Equacy CP I",
+     "Florida SBA $67M",
+     "Middle-market buyout",
+     "Sep 3 (Dakota)"
+    ]
+   ]
+  },
+  {
+   "gp": "Accel-KKR",
+   "items": [
+    [
+     "Strategic Capital II",
+     "Texas County & District RS $50M, Sacramento County ERS $35M, LA Fire & Police $60M",
+     "Secondaries",
+     "Aug (date not published); Sep 3; Sep 11 (Dakota)"
+    ]
+   ]
+  },
+  {
+   "gp": "StepStone",
+   "items": [
+    [
+     "Secondary Opportunities Fund VI",
+     "San Diego City ERS $25M (recommended; not approved Sep 25)",
+     "Secondaries",
+     "Sep 10 (Dakota)"
+    ]
+   ]
+  },
+  {
+   "gp": "Arctos",
+   "items": [
+    [
+     "Keystone Partners Fund & SMA",
+     "North Carolina Investment Authority $400M",
+     "Sports PE",
+     "Sep 9 (Dakota)"
+    ]
+   ]
+  },
+  {
+   "gp": "Marathon",
+   "items": [
+    [
+     "Currituck",
+     "North Carolina Investment Authority $300M",
+     "Special situations credit",
+     "Sep 9 (Dakota)"
+    ]
+   ]
+  },
+  {
+   "gp": "Consonance",
+   "items": [
+    [
+     "Consonance Private Equity III",
+     "Arkansas TRS $50M (recommended)",
+     "Middle-market buyout",
+     "Aug 31 (Dakota)"
+    ]
+   ]
+  },
+  {
+   "gp": "Gainline",
+   "items": [
+    [
+     "Gainline Equity Fund III",
+     "Arkansas TRS $50M (recommended)",
+     "Lower-middle-market buyout",
+     "Aug 31 (Dakota)"
+    ]
+   ]
+  },
+  {
+   "gp": "Cambridge Associates",
+   "items": [
+    [
+     "Secondaries Aggregation Vehicle II",
+     "Vermont PIC $20M",
+     "Secondaries",
+     "Sep 24 (Dakota)"
+    ]
+   ]
+  },
+  {
+   "gp": "Princeton Equity Group",
+   "items": [
+    [
+     "Princeton Equity Partners III",
+     "University of Alabama System Endowment $20M",
+     "Middle-market buyout",
+     "Sep 10 (Dakota)"
+    ]
+   ]
+  },
+  {
+   "gp": "Alpine Investors",
+   "items": [
+    [
+     "Alpine Investors Heroes I",
+     "South Carolina RSIC $100M, Oregon PERF $50M",
+     "Lower-middle-market buyout",
+     "Jun (date not published); Oct (date not published) (Dakota)"
+    ]
+   ]
+  },
+  {
+   "gp": "Industry Ventures",
+   "items": [
+    [
+     "Secondary XI",
+     "South Carolina RSIC $150M",
+     "Secondaries",
+     "Jun (date not published) (Dakota)"
+    ]
+   ]
+  },
+  {
+   "gp": "Searchlight Capital",
+   "items": [
+    [
+     "Searchlight Opportunities Fund III",
+     "San Francisco ERS $15M",
+     "Special situations",
+     "Sep (date not published) (Dakota)"
+    ]
+   ]
+  },
+  {
+   "gp": "Beach Point",
+   "items": [
+    [
+     "Tactical Fund II",
+     "Virginia RS $150M",
+     "Opportunistic credit",
+     "Sep 17 (Dakota)"
+    ]
+   ]
+  },
+  {
+   "gp": "Crayhill Capital",
+   "items": [
+    [
+     "Principal Strategies Fund IV",
+     "Ventura County ERA $25M",
+     "Special situations credit",
+     "Sep 24 (Dakota)"
+    ]
+   ]
+  },
+  {
+   "gp": "Soho Square Capital",
+   "items": [
+    [
+     "Fund II",
+     "Ventura County ERA $30M",
+     "Special situations credit",
+     "Sep 24 (Dakota)"
+    ]
+   ]
+  },
+  {
+   "gp": "Callodine",
+   "items": [
+    [
+     "Asset Based Loan Fund III",
+     "Boston Retirement System $20M",
+     "Asset-based credit",
+     "Sep 22 (Dakota)"
+    ]
+   ]
+  },
+  {
+   "gp": "WCAS",
+   "items": [
+    [
+     "WCAS Fund XV",
+     "Illinois Firefighters PIF $33M",
+     "Large buyout",
+     "Oct (date not published) (Dakota)"
+    ]
+   ]
+  },
+  {
+   "gp": "Odyssey Investment Partners",
+   "items": [
+    [
+     "Fund VII",
+     "San Mateo County ERA $35M, DC Retirement Board $125M",
+     "Middle-market buyout",
+     "Oct (date not published) (Dakota)"
+    ]
+   ]
+  },
+  {
+   "gp": "BPC",
+   "items": [
+    [
+     "BPC Capital Solutions Fund VI",
+     "San Antonio Fire & Police $25M",
+     "Middle-market buyout",
+     "Oct (date not published) (Dakota)"
+    ]
+   ]
+  },
+  {
+   "gp": "Ocean Avenue",
+   "items": [
+    [
+     "Ocean Avenue Fund VI",
+     "San Antonio Fire & Police $30M, San Joaquin County ERA $75M",
+     "Secondaries",
+     "Oct (date not published) (Dakota)"
+    ]
+   ]
+  },
+  {
+   "gp": "WM Partners",
+   "items": [
+    [
+     "WM Equity Investors",
+     "Teacher RS of Texas $50M",
+     "Lower-middle-market buyout",
+     "Oct (date not published) (Dakota)"
+    ]
+   ]
+  },
+  {
+   "gp": "Mesirow",
+   "items": [
+    [
+     "Mesirow Fund IX",
+     "Pontiac GERS $6M",
+     "Fund of funds",
+     "Oct (date not published) (Dakota)"
+    ]
+   ]
+  },
+  {
+   "gp": "Doug Fir",
+   "items": [
+    [
+     "Doug Fir Fund",
+     "Oregon PERF $250M",
+     "Middle-market buyout",
+     "Oct (date not published) (Dakota)"
+    ]
+   ]
+  },
+  {
+   "gp": "Castlelake",
+   "items": [
+    [
+     "Asset-Based Private Credit IV",
+     "Virginia RS $300M",
+     "Asset-based credit",
+     "Oct (date not published) (Dakota)"
+    ]
+   ]
+  },
+  {
+   "gp": "Mill Point",
+   "items": [
+    [
+     "Mill Point Capital Partners Co-Investment",
+     "LACERA $50M",
+     "Co-invest",
+     "Oct (date not published) (Dakota)"
+    ]
+   ]
+  },
+  {
+   "gp": "TCW",
+   "items": [
+    [
+     "TCW Rescue Financing Fund III",
+     "Ohio SERS $50M",
+     "Distressed credit",
+     "Oct (date not published) (Dakota)"
+    ]
+   ]
+  },
+  {
+   "gp": "Keystone Partners",
+   "items": [
+    [
+     "Keystone Partners Series B",
+     "PSERS $75M",
+     "Special situations credit",
+     "Oct (date not published) (Dakota)"
+    ]
+   ]
+  },
+  {
+   "gp": "Prairie Capital",
+   "items": [
+    [
+     "Prairie Capital VIII",
+     "Illinois Municipal RF $35M",
+     "Lower-middle-market buyout",
+     "Oct (date not published) (Dakota)"
+    ]
+   ]
+  },
+  {
+   "gp": "Crestline",
+   "items": [
+    [
+     "Portfolio Financing III",
+     "NY State Teachers RS $200M",
+     "Asset-based credit",
+     "Oct (date not published) (Dakota)"
+    ]
+   ]
+  },
+  {
+   "gp": "NMS Capital",
+   "items": [
+    [
+     "NMS Fund V",
+     "NY State Teachers RS $50M",
+     "Middle-market buyout",
+     "Oct (date not published) (Dakota)"
+    ]
+   ]
+  },
+  {
+   "gp": "Whitman Peterson",
+   "items": [
+    [
+     "Fund V co-investment",
+     "LACERA $75M",
+     "Co-invest",
+     "Aug 12 (LACERA)"
     ]
    ]
   }
@@ -881,6 +2650,162 @@
   {
    "gp": "Warburg Pincus",
    "text": "Capital Solutions II $5B target — reported Nov 11 (Bloomberg)"
+  },
+  {
+   "gp": "Princeton Equity Group",
+   "text": "Princeton Equity Partners III — $1.3B / $1.3B sold — Form D filed Oct 9 (Form D)"
+  },
+  {
+   "gp": "Mason Wells",
+   "text": "Mason Wells Buyout Fund VI — $833M / $833M sold — Form D filed Oct 13 (Form D)"
+  },
+  {
+   "gp": "Stone Point Capital",
+   "text": "Stone Point Insurance Solutions Parallel Fund — indefinite / $686M sold — Form D filed Oct 6 (Form D)"
+  },
+  {
+   "gp": "Gemspring Capital",
+   "text": "Gemspring Capital Fund IV — $3.0B / $0 — Form D filed Nov 10 (Form D)"
+  },
+  {
+   "gp": "Yellow Wood Partners",
+   "text": "Yellow Wood Capital Partners IV — $950M / $0 — Form D filed Nov 9 (Form D)"
+  },
+  {
+   "gp": "AE Industrial Partners",
+   "text": "AE Industrial Partners BR Fund — indefinite / $851M sold — Form D filed Nov 4 (Form D)"
+  },
+  {
+   "gp": "Onex",
+   "text": "Onex Partners Ranger CV — indefinite / $651M sold — Form D filed Nov 13 (Form D)"
+  },
+  {
+   "gp": "Nebari",
+   "text": "Nebari Natural Resources Credit Fund III — $1.0B / $489M sold — Form D filed Nov 23 (Form D)"
+  },
+  {
+   "gp": "Permanent Equity",
+   "text": "Permanent Equity III — $500M / $0 — Form D filed Sep 23 (Form D)"
+  },
+  {
+   "gp": "Marcypen Capital Partners",
+   "text": "Marcypen Opportunities Fund III — $1.0B / $0 — Form D filed Aug 18 (Form D)"
+  },
+  {
+   "gp": "Exponent Private Equity",
+   "text": "Exponent Var LP — indefinite / $534M sold — Form D filed Aug 17 (Form D)"
+  },
+  {
+   "gp": "Riverside",
+   "text": "RCP Fund XXI — $500M / $92.4M — Form D filed Aug 6 (Form D)"
+  },
+  {
+   "gp": "Transom Capital",
+   "text": "Transom Capital Fund V — $950M / $0 — Form D filed Jul 9 (Form D)"
+  },
+  {
+   "gp": "J.C. Flowers",
+   "text": "J.C. Flowers VI Special — indefinite / $680M sold — Form D filed Jul 21 (Form D)"
+  },
+  {
+   "gp": "Water Street Healthcare Partners",
+   "text": "Water Street Healthcare Partners VI — indefinite / $1.9B sold — Form D filed May 15 (Form D)"
+  },
+  {
+   "gp": "Seidler Equity Partners",
+   "text": "Seidler Equity Partners IX — $1.6B / $1.6B sold — Form D filed May 14 (Form D)"
+  },
+  {
+   "gp": "Whitehawk Capital",
+   "text": "Whitehawk V Onshore / V-Plus — $1.5B / $302M (V); V-Plus $94M — Form D filed May 18 (Form D)"
+  },
+  {
+   "gp": "Vector Line Capital",
+   "text": "Vector Line Capital Fund II — $1.0B / $550M — Form D filed May 15 (Form D)"
+  },
+  {
+   "gp": "Atlas Merchant Capital",
+   "text": "Atlas Merchant Capital Fund III — $750M / $0 — Form D filed May 29 (Form D)"
+  },
+  {
+   "gp": "Locust Point Capital",
+   "text": "Locust Point Private Credit Fund IV-A — $750M / $0 — Form D filed May 8 (Form D)"
+  },
+  {
+   "gp": "Align Capital Partners",
+   "text": "Align Capital Partners Fund IV — $675M / $0 — Form D filed May 29 (Form D)"
+  },
+  {
+   "gp": "Trinity Hunt Partners",
+   "text": "Trinity Hunt Partners VIII — $1.0B / $0 — Form D filed Jun 2 (Form D)"
+  },
+  {
+   "gp": "Crescent Capital Partners",
+   "text": "Crescent Capital Partners VIII — $864M / $101M — Form D filed Jun 5 (Form D)"
+  },
+  {
+   "gp": "Blue Sea Capital",
+   "text": "Blue Sea Capital Fund IV — $550M / $0 — Form D filed Jun 25 (Form D)"
+  },
+  {
+   "gp": "Osp",
+   "text": "OSP Value Fund V — $650M / $0 — Form D filed Jun 4 (Form D)"
+  },
+  {
+   "gp": "Melange",
+   "text": "Melange Secondaries Partners II — $700M / $315M — Form D filed Jun 11 (Form D)"
+  },
+  {
+   "gp": "Centerbridge Partners",
+   "text": "Centerbridge Keystone Fund — indefinite / $1.0B sold — Form D filed Mar 31 (Form D)"
+  },
+  {
+   "gp": "Carlyle",
+   "text": "Carlyle Asset-Backed Income Fund — indefinite / $1.5B sold — Form D filed Apr 10 (Form D)"
+  },
+  {
+   "gp": "Churchill Asset Management",
+   "text": "Churchill Secondary Partners III — indefinite / $604M sold — Form D filed Apr 6 (Form D)"
+  },
+  {
+   "gp": "CF Private Equity",
+   "text": "CFPE Secondary Partners V — $750M / $0 — Form D filed Apr 3 (Form D)"
+  },
+  {
+   "gp": "CSC",
+   "text": "CSC Comfort Co-Invest Aggregator — $561M / $561M — Form D filed Apr 16 (Form D)"
+  },
+  {
+   "gp": "270 Capital",
+   "text": "270 Private Capital Opportunities Fund I — indefinite / $1.5B sold — Form D filed Apr 7 (Form D)"
+  },
+  {
+   "gp": "Kline Hill Partners",
+   "text": "Kline Hill Partners Fund VI — $2.7B feeder / $1.2B core / $0 — Form D filed Feb 26 (Form D)"
+  },
+  {
+   "gp": "Tinicum",
+   "text": "Tinicum L.P. — indefinite / $2.7B sold — Form D filed Feb 5 (Form D)"
+  },
+  {
+   "gp": "Crimson Point",
+   "text": "Crimson Point LP — indefinite / $1.2B sold — Form D filed Feb 24 (Form D)"
+  },
+  {
+   "gp": "Stoneshield Capital",
+   "text": "Stoneshield Opportunity Fund IV — $1.2B / $430M — Form D filed Feb 26 (Form D)"
+  },
+  {
+   "gp": "Harbourview Equity Partners",
+   "text": "HV Entertainment Fund III — $1.3B / $100M — Form D filed Feb 26 (Form D)"
+  },
+  {
+   "gp": "Breakwall",
+   "text": "Valor Upstream Credit Partners II — indefinite / $1.0B sold — Form D filed Feb 23 (Form D)"
+  },
+  {
+   "gp": "Lumina",
+   "text": "Lumina Strategic Solutions Feeder Fund III — indefinite / $753M sold — Form D filed Jan 15 (Form D)"
   }
  ],
  "s4a": [
@@ -1233,6 +3158,196 @@
      "May (date not published) (Dakota)"
     ]
    ]
+  },
+  {
+   "gp": "Cerberus Capital Management",
+   "items": [
+    [
+     "Supply Chain Fund II; target at least $4B (predecessor ~$2.7B); marketing to existing LPs",
+     "PE – US supply chain/national security",
+     "Aug 5 (Private Equity Wire (Bloomberg)"
+    ]
+   ]
+  },
+  {
+   "gp": "Sagard Credit Partners",
+   "items": [
+    [
+     "Sagard Credit Partners III; >$1B first close (16 LPs) toward $2B target",
+     "Direct lending, non-sponsored mid-market (US/Canada)",
+     "Jul 15 (Pulse 2.0)"
+    ]
+   ]
+  },
+  {
+   "gp": "Oaktree Capital Management",
+   "items": [
+    [
+     "Special Situations Fund IV; $2.4B first close toward $4B target (final ~ $5B expected)",
+     "Distressed/special situations credit",
+     "Feb 13 (Alternative Credit Investor)"
+    ]
+   ]
+  },
+  {
+   "gp": "Lexington Partners",
+   "items": [
+    [
+     "Lexington Capital Partners XI; ~$11B raised; target ~$22.7B per Dakota (based on Fund X size)",
+     "PE secondaries",
+     "Dec 8 (Dakota Top 10 Funds to Watch)"
+    ]
+   ]
+  },
+  {
+   "gp": "Dunes Point Capital",
+   "items": [
+    [
+     "Fund IV; $1.3B target",
+     "Middle-market industrial/business services control buyouts",
+     "Mar 23 (Pipeline Road/Dakota News)"
+    ]
+   ]
+  },
+  {
+   "gp": "Quad-C Management",
+   "items": [
+    [
+     "Quad-C Partners XI; largest fund yet, target n/s (paywalled)",
+     "Middle-market buyout",
+     "May 19 (PEI)"
+    ]
+   ]
+  },
+  {
+   "gp": "Homestead Capital",
+   "items": [
+    [
+     "Inaugural ag private credit fund; $150M first close toward $350M target ($500M hard cap)",
+     "Agriculture private credit",
+     "Aug 18 (VC Wire)"
+    ]
+   ]
+  },
+  {
+   "gp": "Nuveen Green Capital",
+   "items": [
+    [
+     "CPACE Lending Fund IV; >$1B first close; target n/s",
+     "C-PACE private credit",
+     "Aug 26 (Pulse 2.0)"
+    ]
+   ]
+  },
+  {
+   "gp": "Privacore Capital / Victory Park Capital",
+   "items": [
+    [
+     "Asset Backed Credit Fund; $350M+ raised (earlier $250M target)",
+     "Asset-backed private credit",
+     "Aug (date not published) (Pulse 2.0)"
+    ]
+   ]
+  },
+  {
+   "gp": "Arctos Partners",
+   "items": [
+    [
+     "Third flagship sports fund; filed; target n/s",
+     "Sports franchise minority stakes",
+     "Jan (date not published) (Dakota Fundraising Wrapped)"
+    ]
+   ]
+  },
+  {
+   "gp": "HarbourVest Partners",
+   "items": [
+    [
+     "Private credit secondaries strategy; $2.4B raised (reported); target n/s",
+     "Private credit secondaries",
+     "Sep (date not published) (Pulse 2.0)"
+    ]
+   ]
+  },
+  {
+   "gp": "Petershill Partners",
+   "items": [
+    [
+     "Petershill V; ~$5B target",
+     "GP stakes",
+     "Feb 20 (Bloomberg Government)"
+    ]
+   ]
+  },
+  {
+   "gp": "Vista Equity Partners",
+   "items": [
+    [
+     "Vista Tactical Credit Fund; raising $250M",
+     "Distressed software credit",
+     "Apr 10 (Bloomberg)"
+    ]
+   ]
+  },
+  {
+   "gp": "Hark Capital",
+   "items": [
+    [
+     "Hark Capital V; Form D filed Nov 2026; $750M target reported Nov 2025",
+     "NAV lending",
+     "Nov 23 (Dakota Form D list)"
+    ]
+   ]
+  },
+  {
+   "gp": "PineBridge Investments",
+   "items": [
+    [
+     "PineBridge Private Credit IV; Form D filed; target n/s",
+     "US middle-market senior private credit",
+     "Nov 23 (Dakota Form D list)"
+    ]
+   ]
+  },
+  {
+   "gp": "Beach Point Capital",
+   "items": [
+    [
+     "BPC Private Senior Loan Fund; Form D ~$472M sold; target n/s",
+     "Senior secured private credit",
+     "Nov 23 (Dakota Form D list)"
+    ]
+   ]
+  },
+  {
+   "gp": "Magnetar Financial",
+   "items": [
+    [
+     "Magnetar Opportunity 5; Form D filed; target n/s",
+     "Opportunistic credit/special situations",
+     "Nov 23 (Dakota Form D list)"
+    ]
+   ]
+  },
+  {
+   "gp": "Tamarix Equity Partners",
+   "items": [
+    [
+     "Tamarix Equity Partners II; Form D filed; target n/s",
+     "Lower-middle-market minority equity/debt",
+     "Dec 7 (Dakota Form D list)"
+    ]
+   ]
+  },
+  {
+   "gp": "Roark Capital",
+   "items": [
+    [
+     "Roark Capital Partners VII; Form D filed; ~$5B reported earlier (unclear if target)",
+     "Large-market consumer/franchise buyout",
+     "Dec 7 (Dakota Form D list)"
+    ]
+   ]
   }
  ],
  "s4b": [
@@ -1293,6 +3408,11 @@
      "Junior Capital Opportunities Fund III, $1.54B final close",
      "Junior capital / private credit",
      "Week of Nov 2 (Dealroom)"
+    ],
+    [
+     "Fifth-vintage senior lending program + related vehicles – >$16B",
+     "Senior/direct lending",
+     "Jan 26 (Private Equity Professional)"
     ]
    ]
   },
@@ -1333,6 +3453,11 @@
      "Flagship fund (Fund XV), >$14.2B final close",
      "Flagship buyout",
      "Oct (Dealroom)"
+    ],
+    [
+     "Capital Solutions Fund, ~$1.25B",
+     "Minority structured equity/debt, mid-market",
+     "Jul 31 (Pulse 2.0)"
     ]
    ]
   },
@@ -1393,6 +3518,11 @@
      "Pathfinder Fund III, $8.5B hard cap",
      "Asset-based finance",
      "Jun 9 (Business Wire)"
+    ],
+    [
+     "Global Structured Solutions Fund I, ~$4.2B incl related vehicles",
+     "Structured capital/private credit",
+     "Oct 1 (Pulse 2.0 / fundopshq (final))"
     ]
    ]
   },
@@ -1503,6 +3633,11 @@
      "Private Equity Co-Investment Partners IV, >$2.8B",
      "PE co-investment",
      "Jan 22 (GSAM press release)"
+    ],
+    [
+     "West Street Capital Partners IX, $9.6B",
+     "Large PE",
+     "Sep 15 (Goldman Sachs AM press release)"
     ]
    ]
   },
@@ -1608,6 +3743,11 @@
      "Private Equity Fund XI, $597M hard cap",
      "Lower-middle-market PE",
      "Sep 8 (Yahoo Finance / Pulse 2.0)"
+    ],
+    [
+     "New secondaries fund, $1.43B hard cap",
+     "PE secondaries",
+     "Apr 1 (AltAssets)"
     ]
    ]
   },
@@ -1788,6 +3928,11 @@
      "Direct Lending Fund IV, $10.8B investable capital",
      "US direct lending",
      "Jun 3 (Business Wire)"
+    ],
+    [
+     "Credit Solutions VII CV – $3.2B",
+     "Private credit continuation vehicle (secondaries)",
+     "Jan 20 (Business Wire)"
     ]
    ]
   },
@@ -1828,6 +3973,11 @@
      "Co-Investment Fund VII program, ~$4.75B",
      "Direct co-investment",
      "Jul 12 (Pulse 2.0)"
+    ],
+    [
+     "PE Continuation Solutions (PECS) Fund – $1.1B",
+     "Continuation-vehicle secondaries",
+     "Feb 17 (Business Wire)"
     ]
    ]
   },
@@ -1858,6 +4008,11 @@
      "Private Credit Fund II, $2.75B hard cap",
      "Private credit",
      "Jul 20 (Pulse 2.0)"
+    ],
+    [
+     "Tactical Opportunities credit fund, $3B",
+     "Opportunistic/tactical credit",
+     "Apr 13 (BusinessWire)"
     ]
    ]
   },
@@ -1938,6 +4093,16 @@
      "Global Secondary Fund 8, $2.7B (program >$5B)",
      "PE secondaries",
      "Aug 3 (Pulse 2.0)"
+    ],
+    [
+     "Private Credit Fund III platform, $7.5B",
+     "Private credit",
+     "Apr 13 (BusinessWire)"
+    ],
+    [
+     "Co-Investment Fund VI, $2.5B",
+     "PE co-investment",
+     "Apr 22 (BusinessWire)"
     ]
    ]
   },
@@ -1978,6 +4143,856 @@
      "Fund IV, $254M",
      "Lower-middle-market buyout",
      "Sep 21 (PE Professional)"
+    ]
+   ]
+  },
+  {
+   "gp": "Monroe Capital",
+   "items": [
+    [
+     "Private Credit Fund V – $2.8B LP commitments; $6.1B investable capital",
+     "Direct lending (lower middle market)",
+     "Jan 6 (Business Wire)"
+    ]
+   ]
+  },
+  {
+   "gp": "Lindsay Goldberg",
+   "items": [
+    [
+     "Fund VI – $4.9B",
+     "Buyout (industrials, services, healthcare)",
+     "Jan 6 (Business Wire (via FundWatch Briefing))"
+    ]
+   ]
+  },
+  {
+   "gp": "BV Investment Partners",
+   "items": [
+    [
+     "Fund XII – $2.465B hard cap",
+     "Buyout (tech-enabled business services)",
+     "Jan 6 (Yahoo Finance (press release))"
+    ]
+   ]
+  },
+  {
+   "gp": "Warburg Pincus",
+   "items": [
+    [
+     "Financial Sector III – $3.0B (target $2.5B)",
+     "PE (financial services)",
+     "Jan 7 (PR Newswire)"
+    ]
+   ]
+  },
+  {
+   "gp": "Catalio Capital Management",
+   "items": [
+    [
+     "Structured Opportunities Fund II – >$325M",
+     "Healthcare structured credit",
+     "Jan 8 (Alternative Credit Investor)"
+    ]
+   ]
+  },
+  {
+   "gp": "Davidson Kempner",
+   "items": [
+    [
+     "Income Fund II – >$1.1B",
+     "Asset-backed private credit",
+     "Jan 9 (Pulse 2.0)"
+    ]
+   ]
+  },
+  {
+   "gp": "Bansk Group",
+   "items": [
+    [
+     "Fund II – $1.45B (target $1B)",
+     "Consumer-focused buyout",
+     "Jan 12 (PR Newswire)"
+    ]
+   ]
+  },
+  {
+   "gp": "Westwood Holdings Group",
+   "items": [
+    [
+     "Westwood Energy Secondaries Fund II – >$300M",
+     "Energy PE secondaries",
+     "Jan 14 (FundWatch Briefing (Jan 16))"
+    ]
+   ]
+  },
+  {
+   "gp": "New Mountain Capital",
+   "items": [
+    [
+     "Strategic Equity Fund II – $1.2B",
+     "Non-control PE / strategic equity",
+     "Jan 15 (FundWatch Briefing (Jan 16))"
+    ]
+   ]
+  },
+  {
+   "gp": "Eldridge / Carlyle AlpInvest",
+   "items": [
+    [
+     "Eldridge Diversified Credit Fund I – ~$1.5B investable",
+     "Credit secondaries",
+     "Jan 22 (Alternatives Watch)"
+    ]
+   ]
+  },
+  {
+   "gp": "Leonard Green & Partners",
+   "items": [
+    [
+     "Sage Equity Investors I – >$3.6B (target $1.5B)",
+     "GP-led single-asset continuation funds",
+     "Jan 26 (PR Newswire)"
+    ]
+   ]
+  },
+  {
+   "gp": "Otro Capital",
+   "items": [
+    [
+     "Fund I – $1.2B",
+     "Sports buyout (debut)",
+     "Feb 3 (Business Wire (via FundWatch Briefing))"
+    ]
+   ]
+  },
+  {
+   "gp": "HighVista Strategies",
+   "items": [
+    [
+     "Private Equity Fund XI – $800M (target $725M)",
+     "Small-company buyout (EV <$150M)",
+     "Feb 3 (PR Newswire)"
+    ]
+   ]
+  },
+  {
+   "gp": "CAVU Consumer Partners",
+   "items": [
+    [
+     "Fund V – $325M",
+     "Consumer brands buyout",
+     "Feb 3 (Yahoo Finance (press release))"
+    ]
+   ]
+  },
+  {
+   "gp": "Encore Consumer Capital",
+   "items": [
+    [
+     "Fund V – $350M",
+     "Lower-middle-market consumer buyout",
+     "Feb 3 (Nosh)"
+    ]
+   ]
+  },
+  {
+   "gp": "BayHawk Capital",
+   "items": [
+    [
+     "Fund I – $616M hard cap (target $475M)",
+     "Founder-owned tech/essential services buyout",
+     "Feb 4 (Kirkland & Ellis)"
+    ]
+   ]
+  },
+  {
+   "gp": "Blue Owl Capital",
+   "items": [
+    [
+     "Strategic Equity (BOSE) – >$3B",
+     "GP-led secondaries / strategic equity",
+     "Feb 11 (PR Newswire)"
+    ],
+    [
+     "Asset Special Opportunities Fund – ~$2.9B (target $2.5B)",
+     "Asset-backed opportunistic credit",
+     "Mar 31 (PR Newswire)"
+    ]
+   ]
+  },
+  {
+   "gp": "Brigade Capital Management",
+   "items": [
+    [
+     "Inaugural Private Credit Fund – >$1B",
+     "First-lien direct lending",
+     "Feb 12 (Business Wire)"
+    ]
+   ]
+  },
+  {
+   "gp": "Veritas Capital",
+   "items": [
+    [
+     "Fund IX strategy – $15.3B",
+     "Buyout (government/tech)",
+     "Feb 17 (Business Wire)"
+    ]
+   ]
+  },
+  {
+   "gp": "Star Mountain Capital",
+   "items": [
+    [
+     "SBIC Fund II – $286M",
+     "Lower-middle-market debt/equity (SBIC)",
+     "Feb 18 (Business Wire)"
+    ]
+   ]
+  },
+  {
+   "gp": "HGGC",
+   "items": [
+    [
+     "Fund V – $3.2B (above hard cap)",
+     "Middle-market buyout",
+     "Feb 18 (Business Wire (via FundWatch Briefing))"
+    ]
+   ]
+  },
+  {
+   "gp": "JLL Partners",
+   "items": [
+    [
+     "Fund IX – $1.4B",
+     "Middle-market buyout",
+     "Feb 18 (Business Wire (via FundWatch Briefing))"
+    ]
+   ]
+  },
+  {
+   "gp": "Soundcore Capital Partners",
+   "items": [
+    [
+     "Fund III – $450M",
+     "Lower-middle-market buy-and-build",
+     "Feb 19 (PR Newswire)"
+    ]
+   ]
+  },
+  {
+   "gp": "Bregal Sagemount",
+   "items": [
+    [
+     "Fund V – $3.5B hard cap",
+     "Growth-focused PE (flag: growth equity)",
+     "Mar 2 (Bregal Sagemount)"
+    ]
+   ]
+  },
+  {
+   "gp": "Sound Point Capital",
+   "items": [
+    [
+     "Strategic Capital Fund III – $1.5B (target $1B)",
+     "Asset-backed / first-lien private credit",
+     "Mar 5 (Business Wire / Alternative Credit Investor)"
+    ]
+   ]
+  },
+  {
+   "gp": "Treville Capital Management )",
+   "items": [
+    [
+     "Capital Solutions Fund LP – >$500M",
+     "Capital solutions / private credit",
+     "Mar 20 (PR Newswire)"
+    ]
+   ]
+  },
+  {
+   "gp": "Forward Consumer Partners",
+   "items": [
+    [
+     "Fund II – $500M hard cap",
+     "Consumer brands buyout",
+     "Mar 26 (Business Wire)"
+    ]
+   ]
+  },
+  {
+   "gp": "Lead Edge Capital",
+   "items": [
+    [
+     "Fund VII – $3.5B",
+     "Growth equity (flag: growth)",
+     "Mar 26 (Private Equity Professional)"
+    ]
+   ]
+  },
+  {
+   "gp": "KKR",
+   "items": [
+    [
+     "KKR North America Fund XIV, $23B",
+     "Large-cap buyout (North America)",
+     "Apr 2 (BusinessWire)"
+    ],
+    [
+     "Global Infrastructure Investors V, $19.2B",
+     "Infrastructure (not PE strictly; filter if needed)",
+     "Aug 4 (Pulse 2.0 / AltAssets)"
+    ]
+   ]
+  },
+  {
+   "gp": "26North Partners",
+   "items": [
+    [
+     "26North Partners Fund I (debut), $5.9B",
+     "Buyout / carve-outs / structured equity",
+     "Apr 13 (BusinessWire)"
+    ]
+   ]
+  },
+  {
+   "gp": "Mercer",
+   "items": [
+    [
+     "Private Investment Partners VIII, $3.8B",
+     "Multi-asset private markets fund-of-funds (PE, debt, infra)",
+     "Apr 9 (BusinessWire)"
+    ]
+   ]
+  },
+  {
+   "gp": "Stellex Capital Management",
+   "items": [
+    [
+     "Stellex Capital Partners III, $2.37B (below $2.5B target)",
+     "Middle-market buyout",
+     "Apr 9 (PipelineRoad (also AltAssets Apr 14))"
+    ]
+   ]
+  },
+  {
+   "gp": "Percheron Capital",
+   "items": [
+    [
+     "Percheron Capital Fund III, $3.1B hard cap",
+     "Buyout - essential services",
+     "Apr 9 (Pulse 2.0 / PipelineRoad)"
+    ]
+   ]
+  },
+  {
+   "gp": "Lightyear Capital",
+   "items": [
+    [
+     "Lightyear Capital Fund VI, $2.5B hard cap",
+     "Financial services buyout",
+     "Apr 14 (BusinessWire)"
+    ]
+   ]
+  },
+  {
+   "gp": "Webster Equity Partners",
+   "items": [
+    [
+     "Fund VI, $1.8B (firm's largest)",
+     "Healthcare services buyout",
+     "Apr 15 (AltAssets)"
+    ]
+   ]
+  },
+  {
+   "gp": "Topspin Consumer Partners",
+   "items": [
+    [
+     "Topspin Consumer Partners Fund III, $328M (hard cap)",
+     "Consumer lower-mid-market PE",
+     "Apr 15 (BusinessWire)"
+    ]
+   ]
+  },
+  {
+   "gp": "StepStone Group",
+   "items": [
+    [
+     "Credit Opportunities Fund II, $1.58B",
+     "Opportunistic private credit",
+     "Apr 23 (Alternative Credit Investor)"
+    ]
+   ]
+  },
+  {
+   "gp": "EIV Capital",
+   "items": [
+    [
+     "EIV Capital Fund V + Resources II, ~$1.1B combined",
+     "Energy infrastructure / upstream PE",
+     "Apr 23 (BusinessWire)"
+    ]
+   ]
+  },
+  {
+   "gp": "Emerald Lake Capital Management",
+   "items": [
+    [
+     "Debut fund, $800M (oversubscribed)",
+     "Buyout (per AltAssets tag)",
+     "Apr 28 (AltAssets)"
+    ]
+   ]
+  },
+  {
+   "gp": "Silver Rock Capital Partners",
+   "items": [
+    [
+     "Tactical Allocation / capital solutions strategy, $4B",
+     "Private credit",
+     "Apr 28 (BusinessWire)"
+    ]
+   ]
+  },
+  {
+   "gp": "ArcLight Capital Partners",
+   "items": [
+    [
+     "ArcLight Energy Partners Fund VIII, $3.9B",
+     "Energy transition / power infrastructure PE",
+     "Apr 7 (AltAssets)"
+    ]
+   ]
+  },
+  {
+   "gp": "Blue Owl",
+   "items": [
+    [
+     "Opportunistic asset-backed credit fund, $2.9B hard cap",
+     "Asset-based private credit",
+     "Apr 7 (AltAssets)"
+    ]
+   ]
+  },
+  {
+   "gp": "Nova Infrastructure",
+   "items": [
+    [
+     "Nova Infrastructure Fund II, $1.45B",
+     "Infrastructure equity (mid-market)",
+     "Apr 8 (AltAssets)"
+    ]
+   ]
+  },
+  {
+   "gp": "Apollo",
+   "items": [
+    [
+     "Apollo Accord Fund VII, $1.9B",
+     "Hybrid / structured credit",
+     "May 4 (Apollo IR)"
+    ]
+   ]
+  },
+  {
+   "gp": "Snowhawk",
+   "items": [
+    [
+     "Snowhawk Capital Digital Opportunities Fund I, ~$1.3B (final close)",
+     "Digital infrastructure",
+     "May 12 (Pulse 2.0 (FundOpsHQ reported May 12; AltAssets May 19))"
+    ]
+   ]
+  },
+  {
+   "gp": "Finback Investment Partners",
+   "items": [
+    [
+     "Fund II, ~$500M",
+     "Middle-market PE",
+     "May 13 (BusinessWire/CityBiz)"
+    ]
+   ]
+  },
+  {
+   "gp": "Acacia Partners",
+   "items": [
+    [
+     "Fourth fund, hard cap (size not seen)",
+     "PE (buyout)",
+     "May 14 (AltAssets)"
+    ]
+   ]
+  },
+  {
+   "gp": "Barings",
+   "items": [
+    [
+     "Barings Global Direct Lending, $19B+",
+     "Direct lending",
+     "May 19 (BusinessWire)"
+    ]
+   ]
+  },
+  {
+   "gp": "Stellus Capital Management",
+   "items": [
+    [
+     "Stellus Credit Fund IV, $1.5B",
+     "Lower-mid-market senior loans",
+     "May 20 (Alternative Credit Investor)"
+    ]
+   ]
+  },
+  {
+   "gp": "Shamrock Capital Advisors",
+   "items": [
+    [
+     "Content-focused fund, $813M",
+     "Media/content PE",
+     "May 20 (AltAssets)"
+    ]
+   ]
+  },
+  {
+   "gp": "Water Street Healthcare Partners",
+   "items": [
+    [
+     "Water Street Healthcare Partners VI, $1.9B",
+     "Healthcare buyout",
+     "May 26 (McGuireWoods blog (first and final close per Investors in Healthcare))"
+    ]
+   ]
+  },
+  {
+   "gp": "Hunter Point Capital",
+   "items": [
+    [
+     "Inaugural NAV lending + preferred solutions funds, $4.3B",
+     "GP financing / NAV lending",
+     "Jun 8 (BusinessWire)"
+    ]
+   ]
+  },
+  {
+   "gp": "Future Standard",
+   "items": [
+    [
+     "PA Secondary Fund V, ~$3B",
+     "PE secondaries",
+     "Jun 8 (PR Newswire)"
+    ]
+   ]
+  },
+  {
+   "gp": "Estancia Capital Management",
+   "items": [
+    [
+     "Financial services fund, $367M",
+     "Financial services PE",
+     "Jun 8 (AltAssets)"
+    ]
+   ]
+  },
+  {
+   "gp": "LongWater Opportunities",
+   "items": [
+    [
+     "Inaugural SBIC fund, >$262M",
+     "SBIC lower-mid-market",
+     "Jun 10 (AltAssets)"
+    ]
+   ]
+  },
+  {
+   "gp": "Conifer Infrastructure Partners",
+   "items": [
+    [
+     "Conifer Infrastructure Partners I (debut), $900M hard cap",
+     "Infrastructure",
+     "Jun 16 (AltAssets)"
+    ]
+   ]
+  },
+  {
+   "gp": "Realize Capital Partners",
+   "items": [
+    [
+     "Realize Fund I, $276.7M",
+     "Secondaries",
+     "Jun 17 (AltAssets)"
+    ]
+   ]
+  },
+  {
+   "gp": "Argosy Capital",
+   "items": [
+    [
+     "Third secondaries fund, $145M",
+     "Lower-mid-market secondaries",
+     "Jun 26 (AltAssets)"
+    ]
+   ]
+  },
+  {
+   "gp": "LionLight Capital",
+   "items": [
+    [
+     "Fund I, $215M hard cap",
+     "Growth PE, financial/professional services",
+     "Jul 9 (Business Wire / citybiz)"
+    ]
+   ]
+  },
+  {
+   "gp": "SkyKnight Capital",
+   "items": [
+    [
+     "Fund V, $2.0B hard cap",
+     "Healthcare/mid-market buyout",
+     "Jul 7 (VCA Online / Pulse 2.0)"
+    ]
+   ]
+  },
+  {
+   "gp": "Carlyle AlpInvest",
+   "items": [
+    [
+     "AlpInvest Atom Fund II, $1.7B hard cap",
+     "Secondaries (AlpInvest is Netherlands-based)",
+     "Jul 15 (Pulse 2.0)"
+    ]
+   ]
+  },
+  {
+   "gp": "Tailwater Capital",
+   "items": [
+    [
+     "Royalties Fund II, $170M",
+     "Energy royalties PE",
+     "Jul 20 (Pulse 2.0 / PR Newswire)"
+    ]
+   ]
+  },
+  {
+   "gp": "GCM Grosvenor",
+   "items": [
+    [
+     "Credit Secondaries Fund I, $1.2B incl related vehicles",
+     "Private credit secondaries",
+     "Jul 23 (GCM Grosvenor PR / Pulse 2.0)"
+    ]
+   ]
+  },
+  {
+   "gp": "LLCP",
+   "items": [
+    [
+     "Lower Middle Market Fund IV, $2.0B hard cap",
+     "Lower-mid-market PE",
+     "Jul 23 (LLCP / Alternatives Watch / PEP (Jul 28))"
+    ]
+   ]
+  },
+  {
+   "gp": "MetLife Investment Management",
+   "items": [
+    [
+     "Private Equity Partners Fund III, $1.2B (managed secondary transaction)",
+     "PE fund-of-funds/secondary",
+     "Aug 3 (Business Wire / MetLife)"
+    ]
+   ]
+  },
+  {
+   "gp": "Energy Capital Partners",
+   "items": [
+    [
+     "ECP VI, $8.1B (expanded hard cap)",
+     "Energy transition PE",
+     "Aug 6 (Business Wire / Pulse 2.0)"
+    ]
+   ]
+  },
+  {
+   "gp": "Gryphon Investors",
+   "items": [
+    [
+     "Gryphon VI Top-Up Co-Investment Partners, $770M+",
+     "Co-invest, lower-mid-market buyout",
+     "Aug 6 (Pulse 2.0)"
+    ]
+   ]
+  },
+  {
+   "gp": "Broadwing Capital Management",
+   "items": [
+    [
+     "Fund I, $440M",
+     "Mid-market PE (Dallas)",
+     "Aug 18 (PR Newswire (Morningstar) / PEP Aug 20)"
+    ]
+   ]
+  },
+  {
+   "gp": "Tyree & D'Angelo Partners",
+   "items": [
+    [
+     "Fund IV, $650M hard cap",
+     "Lower-mid-market PE",
+     "Aug 31 (Angel Investors Network (citing PEP), published Sep 6)"
+    ]
+   ]
+  },
+  {
+   "gp": "GenNx360 Capital Partners",
+   "items": [
+    [
+     "Fund IV, $865M",
+     "Mid-market PE",
+     "Sep 3 (PEP / Pulse 2.0)"
+    ]
+   ]
+  },
+  {
+   "gp": "Siguler Guff",
+   "items": [
+    [
+     "Small Buyout Opportunities Fund VI, $3B+ strategy ($2.3B commingled)",
+     "Small buyout",
+     "Sep 20 (Pulse 2.0 (fundopshq lists Sep 17))"
+    ]
+   ]
+  },
+  {
+   "gp": "Z2 Capital Partners",
+   "items": [
+    [
+     "Z2 SBIC I, $300M above original hard cap",
+     "SBIC senior debt + minority equity",
+     "Sep 22 (SBIA / PRWeb)"
+    ]
+   ]
+  },
+  {
+   "gp": "Princeton Equity Group",
+   "items": [
+    [
+     "Fund III, $1.3B hard cap",
+     "Franchisor/multi-unit PE",
+     "Sep 29 (citybiz)"
+    ]
+   ]
+  },
+  {
+   "gp": "Stride Consumer Partners",
+   "items": [
+    [
+     "Fund II, $550M hard cap",
+     "Consumer PE (Boston)",
+     "Sep 30 (PR Newswire)"
+    ]
+   ]
+  },
+  {
+   "gp": "Oaktree",
+   "items": [
+    [
+     "Asset-Backed Finance Fund I, $2B",
+     "ABF private credit; Brookfield-owned - consider excluding",
+     "Oct 1 (Pulse 2.0 / Brookfield PR)"
+    ]
+   ]
+  },
+  {
+   "gp": "Investcorp",
+   "items": [
+    [
+     "North American Private Equity Fund II, $1.22B",
+     "Mid-market buyout (parent Bahrain)",
+     "Oct 1 (Pulse 2.0)"
+    ]
+   ]
+  },
+  {
+   "gp": "Iron Path Capital",
+   "items": [
+    [
+     "Fund II, $450M (exceeded hard cap)",
+     "Specialty industrial LMM PE",
+     "Oct 5 (Business Wire (FinancialContent))"
+    ]
+   ]
+  },
+  {
+   "gp": "LS Power",
+   "items": [
+    [
+     "Equity Partners VI, ~$6B",
+     "Energy/power infrastructure PE",
+     "Oct 6 (Alternatives Watch / IREI final close)"
+    ]
+   ]
+  },
+  {
+   "gp": "Aphias Capital",
+   "items": [
+    [
+     "Fund I, $1.05B+ above hard cap",
+     "LMM healthcare/essential services",
+     "Oct 8 (citybiz)"
+    ]
+   ]
+  },
+  {
+   "gp": "Taurus Private Markets",
+   "items": [
+    [
+     "Fund III, $301M",
+     "PE fund-of-funds/co-invest",
+     "Oct 8 (GlobeNewswire / Pulse 2 Oct 13)"
+    ]
+   ]
+  },
+  {
+   "gp": "Ara Partners",
+   "items": [
+    [
+     "Energy Fund I, $2.5B hard cap",
+     "Energy PE (Houston)",
+     "Oct 20 (Pulse 2.0)"
+    ]
+   ]
+  },
+  {
+   "gp": "Monomoy Capital Partners",
+   "items": [
+    [
+     "Monomoy Family Fund I, $589M",
+     "LMM industrial/consumer PE",
+     "Oct 20 (Monomoy / citybiz / Pulse 2.0)"
+    ]
+   ]
+  },
+  {
+   "gp": "Savory Fund",
+   "items": [
+    [
+     "Fund III, $201.5M",
+     "Restaurant PE (Utah)",
+     "Oct 20 (Pulse 2.0 / Utah Business)"
+    ]
+   ]
+  },
+  {
+   "gp": "TPG",
+   "items": [
+    [
+     "Rise Climate II incl. Global South Initiative, $10.4B",
+     "Climate PE",
+     "Oct 30 (ESG News (Q3 earnings))"
     ]
    ]
   }
@@ -2225,6 +5240,50 @@
      "Ex-Madison Dearborn Partners: names not published; anchor not published",
      "National security / government technology PE",
      "Dec 21 (AltAssets)"
+    ]
+   ]
+  },
+  {
+   "gp": "Eterna Growth Partners",
+   "items": [
+    [
+     "Spun out with existing Tech Opportunities Funds ($700M 2020, $1.3B 2024)",
+     "Ex-Charlesbank: Darren Battistoni, Hiren Mankodi, Mayur Desai, Bhuvan Jain, Dhruva Kaul, Michael Zirngibl; amicable spinout, no anchor named",
+     "Control tech/tech-enabled buyouts",
+     "Feb 4 (PE Professional)"
+    ]
+   ]
+  },
+  {
+   "gp": "Uplift Investors",
+   "items": [
+    [
+     "Fund I $670M hard cap",
+     "Ex-Gridiron Capital per AltAssets title (other sources say ex-H.I.G.; unresolved): Will Hausberg, Doug Rosenstein, Brad Skaf; no anchor named",
+     "Services buyouts / MSO models",
+     "Jul 16 (Pulse 2.0 / AltAssets)"
+    ]
+   ]
+  },
+  {
+   "gp": "Aphias Capital",
+   "items": [
+    [
+     "Fund I $1.05B (target $900M)",
+     "Ex-H.I.G. Capital: Rob Wolfson + 8 team members; Orange County ERS $50M",
+     "LMM healthcare and essential services buyouts",
+     "Oct 8 (Pulse 2.0)"
+    ]
+   ]
+  },
+  {
+   "gp": "Ferghana Investment Partners",
+   "items": [
+    [
+     "Target $500M debut; first close Q2",
+     "Ex-MGG Investment Group: Hadley Ma; New Catalyst partnership Feb 10",
+     "Private credit",
+     "Feb 10 (Business Wire)"
     ]
    ]
   }
