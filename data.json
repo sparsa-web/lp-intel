@@ -8,6 +8,12 @@
      "MainePERS",
      "Aerospace / defense PE",
      "Oct 12"
+    ],
+    [
+     "Fund IV: LACERA $350M, NJ DOI $200M",
+     "LACERA; NJ DOI",
+     "Aerospace / defense buyout",
+     "Mar 11; Aug 3 (LACERA, Dakota)"
     ]
    ]
   },
@@ -80,6 +86,18 @@
      "MainePERS",
      "Private credit",
      "Sep"
+    ],
+    [
+     "SSG Capital Partners VII: Virginia RS $300M, NYSCRF $200M",
+     "Virginia RS; NYSCRF",
+     "Special situations credit",
+     "Feb 11; Apr (Dakota)"
+    ],
+    [
+     "Pathfinder Fund III $400M",
+     "Virginia RS",
+     "Asset-based credit",
+     "Jun (date not published) (Dakota)"
     ]
    ]
   },
@@ -91,6 +109,12 @@
      "Vermont PIC",
      "Middle-market buyout",
      "Oct 27"
+    ],
+    [
+     "Direct Lending Solutions Fund III-A $50M",
+     "Ohio P&F",
+     "Direct lending",
+     "Feb 27 (Dakota)"
     ]
    ]
   },
@@ -120,6 +144,12 @@
      "Oklahoma Teachers",
      "Private credit",
      "Oct 28"
+    ],
+    [
+     "Senior Direct Lending Fund $250M",
+     "MainePERS",
+     "Direct lending",
+     "Feb (date not published) (Dakota)"
     ]
    ]
   },
@@ -385,6 +415,12 @@
      "Virginia RS",
      "Energy structured credit",
      "Dec"
+    ],
+    [
+     "Quantum Energy Partners IX-O $250M",
+     "TRS Texas",
+     "Energy PE",
+     "Jan 31 (Dakota)"
     ]
    ]
   },
@@ -424,6 +460,12 @@
      "CalPERS",
      "Private credit",
      "Nov (disclosed)"
+    ],
+    [
+     "TAO 6.0: Connecticut CRPTF $300M, NMSIC $450M",
+     "Connecticut CRPTF; NMSIC",
+     "Special situations credit",
+     "May 13; Aug 26 (Dakota)"
     ]
    ]
   },
@@ -512,6 +554,221 @@
      "Plan not named",
      "Infrastructure",
      "Sep 2"
+    ]
+   ]
+  },
+  {
+   "gp": "Blue Torch Capital",
+   "items": [
+    [
+     "Credit Opportunities NJDOI Fund $400M + co-invest $200M",
+     "NJ DOI",
+     "Direct lending",
+     "Apr (date not published) (Dakota)"
+    ]
+   ]
+  },
+  {
+   "gp": "Gridiron Capital",
+   "items": [
+    [
+     "Fund VI $100M",
+     "NJ DOI; TRS Texas",
+     "Middle-market buyout",
+     "May 7 (Dakota)"
+    ]
+   ]
+  },
+  {
+   "gp": "Wind Point Partners",
+   "items": [
+    [
+     "Wind Point XI-A $150M",
+     "NJ DOI",
+     "Middle-market buyout",
+     "Jan (date not published) (Dakota)"
+    ]
+   ]
+  },
+  {
+   "gp": "Quad-C Management",
+   "items": [
+    [
+     "Quad-C Partners XI $300M",
+     "Virginia RS",
+     "Middle-market buyout",
+     "Apr (date not published) (Dakota)"
+    ]
+   ]
+  },
+  {
+   "gp": "Transom Capital Group",
+   "items": [
+    [
+     "Fund V $100M",
+     "TRS Texas",
+     "Middle-market buyout",
+     "Aug 5 (Dakota)"
+    ]
+   ]
+  },
+  {
+   "gp": "Kingswood Capital Management",
+   "items": [
+    [
+     "Opportunities Fund IV: TRS Texas $77M, SWIB $40M, LACERA $220M",
+     "TRS Texas; SWIB; LACERA",
+     "Lower / middle-market buyout",
+     "May 7; Jul (Dakota)"
+    ],
+    [
+     "Small Cap Fund I $100M",
+     "LACERA",
+     "Lower-middle-market buyout",
+     "Jul (date not published) (Dakota)"
+    ]
+   ]
+  },
+  {
+   "gp": "Patient Square Capital",
+   "items": [
+    [
+     "Equity Partners II $300M",
+     "NYSCRF",
+     "Healthcare buyout",
+     "May (date not published) (Dakota)"
+    ]
+   ]
+  },
+  {
+   "gp": "Arctos Partners",
+   "items": [
+    [
+     "Sports Partners Fund III $150M",
+     "Oregon PERF",
+     "Sports PE",
+     "Jun (date not published) (Dakota)"
+    ]
+   ]
+  },
+  {
+   "gp": "TPG",
+   "items": [
+    [
+     "TPG Partners X $250M",
+     "Oregon PERF",
+     "Large buyout",
+     "Jan (date not published) (Dakota)"
+    ]
+   ]
+  },
+  {
+   "gp": "Trinity Hunt Partners",
+   "items": [
+    [
+     "Fund VIII $100M",
+     "PSERS",
+     "Middle-market buyout",
+     "Aug 13 (Dakota)"
+    ]
+   ]
+  },
+  {
+   "gp": "Court Square Capital Partners",
+   "items": [
+    [
+     "Fund V $200M",
+     "LACERA",
+     "Middle-market buyout",
+     "Jun (date not published) (Dakota)"
+    ]
+   ]
+  },
+  {
+   "gp": "Oaktree",
+   "items": [
+    [
+     "Oaktree Sycamore $830M",
+     "Indiana PRS",
+     "Opportunistic credit",
+     "Apr (date not published) (Dakota)"
+    ]
+   ]
+  },
+  {
+   "gp": "Glendon Capital Management",
+   "items": [
+    [
+     "Opportunities Fund IV $100M",
+     "SWIB",
+     "Distressed credit",
+     "Q2 (Dakota)"
+    ]
+   ]
+  },
+  {
+   "gp": "Flexpoint Ford",
+   "items": [
+    [
+     "Special Assets III $75M",
+     "SWIB",
+     "Special assets",
+     "Q2 (Dakota)"
+    ]
+   ]
+  },
+  {
+   "gp": "Tree Line Capital Partners",
+   "items": [
+    [
+     "Direct Lending IV $75M",
+     "Ohio SERS",
+     "Direct lending",
+     "Feb 27 (Dakota)"
+    ]
+   ]
+  },
+  {
+   "gp": "Marathon Asset Management",
+   "items": [
+    [
+     "Asset Based Lending Fund IV $50M",
+     "Ohio SERS",
+     "Asset-based credit",
+     "Jul (date not published) (Dakota)"
+    ]
+   ]
+  },
+  {
+   "gp": "Welsh, Carson, Anderson & Stowe",
+   "items": [
+    [
+     "WCAS XV $300M",
+     "Connecticut CRPTF",
+     "Large buyout",
+     "May 13 (Dakota)"
+    ]
+   ]
+  },
+  {
+   "gp": "Silver Rock Financial",
+   "items": [
+    [
+     "Silver Rock Lobo Fund $550M",
+     "NMSIC",
+     "Special situations credit",
+     "May 28 (Dakota)"
+    ]
+   ]
+  },
+  {
+   "gp": "TJC",
+   "items": [
+    [
+     "Resolute Fund VII up to $150M",
+     "Penn SERS",
+     "Middle-market buyout",
+     "Jul 28 (PA SERS press release)"
     ]
    ]
   }
@@ -694,6 +951,16 @@
      "Green infrastructure credit fund IV, at least $8B target",
      "Private credit (energy transition, digital infra)",
      "Sep 15 (Bloomberg)"
+    ],
+    [
+     "Core Equity Partners III, $800M–$1B per company",
+     "Core equity PE",
+     "May (date not published) (Dakota)"
+    ],
+    [
+     "Credit continuation fund, $1B collected",
+     "Credit continuation",
+     "Oct 8 (Bloomberg)"
     ]
    ]
   },
@@ -709,6 +976,11 @@
      "Credit Opportunities Fund IV, target undisclosed, >$3B closed",
      "Opportunistic credit",
      "Dec 10 (Investing.com)"
+    ],
+    [
+     "Asset-backed finance fund, ~$1.49B raised (open-ended)",
+     "Asset-backed finance",
+     "Apr (date not published) (Dakota)"
     ]
    ]
   },
@@ -799,6 +1071,11 @@
      "Specialty Loan Fund VII, $9.5B target, first close Q1 2027",
      "Direct lending",
      "Nov 18 (IBT, citing Bloomberg)"
+    ],
+    [
+     "New direct lending fund, billions sought",
+     "Direct lending",
+     "Nov 18 (Bloomberg)"
     ]
    ]
   },
@@ -926,6 +1203,36 @@
      "Nov 11 (Bloomberg)"
     ]
    ]
+  },
+  {
+   "gp": "Goldman Sachs Asset Management",
+   "items": [
+    [
+     "Global private credit fund, $10B target",
+     "Private credit",
+     "Mar 19 (Bloomberg)"
+    ]
+   ]
+  },
+  {
+   "gp": "BlueFive Capital",
+   "items": [
+    [
+     "Aerospace & defense vehicle, $3B target ($1B first close targeted Q3)",
+     "Aerospace / defense PE",
+     "Apr (date not published) (Dakota)"
+    ]
+   ]
+  },
+  {
+   "gp": "Blue Owl",
+   "items": [
+    [
+     "Inaugural credit secondaries fund, early discussions",
+     "Private credit secondaries",
+     "May (date not published) (Dakota)"
+    ]
+   ]
   }
  ],
  "s4b": [
@@ -971,6 +1278,11 @@
      "Energy Transition Partners V, $8.7B hard cap",
      "Energy transition PE",
      "Oct 20 (Private Equity Professional)"
+    ],
+    [
+     "Opportunistic Credit Fund V, >$10B hard cap",
+     "Opportunistic credit",
+     "Apr 8 (Pulse 2.0)"
     ]
    ]
   },
@@ -1071,6 +1383,16 @@
      "Infrastructure Debt Fund VI, $8.1B incl. ~$900M anticipated leverage ($7.2B equity; target $6B)",
      "Infrastructure debt",
      "Dec 7 (Alternative Credit Investor; Pulse 2.0)"
+    ],
+    [
+     "Credit Secondaries Fund, ~$7.1B total strategy",
+     "Credit secondaries",
+     "Jan 13 (PE Professional)"
+    ],
+    [
+     "Pathfinder Fund III, $8.5B hard cap",
+     "Asset-based finance",
+     "Jun 9 (Business Wire)"
     ]
    ]
   },
@@ -1151,6 +1473,511 @@
      "Fund I, $325M (target $250M)",
      "Debut PE fund",
      "Oct 1 (PE Professional)"
+    ]
+   ]
+  },
+  {
+   "gp": "Banner Ridge Partners",
+   "items": [
+    [
+     "Fund VI, $4.2B hard cap",
+     "PE secondaries",
+     "Jan 7 (AltAssets)"
+    ]
+   ]
+  },
+  {
+   "gp": "Blueprint Equity",
+   "items": [
+    [
+     "Fund III, $333M (first and final close)",
+     "Lower-middle-market software / tech-enabled services buyout",
+     "Jan 22 (PE Professional)"
+    ]
+   ]
+  },
+  {
+   "gp": "Goldman Sachs Alternatives",
+   "items": [
+    [
+     "Private Equity Co-Investment Partners IV, >$2.8B",
+     "PE co-investment",
+     "Jan 22 (GSAM press release)"
+    ]
+   ]
+  },
+  {
+   "gp": "Black Bay Partners",
+   "items": [
+    [
+     "Black Bay III, $425M hard cap",
+     "Private equity",
+     "Jan 22 (Yahoo Finance)"
+    ]
+   ]
+  },
+  {
+   "gp": "Wincove Capital",
+   "items": [
+    [
+     "Wincove Private Holdings II, $300M hard cap",
+     "Lower-middle-market control buyout",
+     "Feb 4 (PE Professional)"
+    ]
+   ]
+  },
+  {
+   "gp": "Dynamic Core Capital",
+   "items": [
+    [
+     "DC Small Business Fund, $240M",
+     "SBIC lower-middle-market buyout",
+     "Feb 17 (PE Professional)"
+    ]
+   ]
+  },
+  {
+   "gp": "Union Capital",
+   "items": [
+    [
+     "Equity Partners IV, $450M hard cap",
+     "Lower-middle-market equity",
+     "Feb 17 (PE Professional)"
+    ]
+   ]
+  },
+  {
+   "gp": "Guardian Capital Partners",
+   "items": [
+    [
+     "Fund IV, $441M hard cap",
+     "Lower-middle-market buyout",
+     "Feb 19 (PE Professional)"
+    ]
+   ]
+  },
+  {
+   "gp": "Ascend Capital Partners",
+   "items": [
+    [
+     "Fund II, $791M",
+     "Healthcare services PE",
+     "Feb 26 (PE Professional)"
+    ]
+   ]
+  },
+  {
+   "gp": "STG",
+   "items": [
+    [
+     "Allegro Fund II, >$1.3B hard cap",
+     "Lower-middle-market tech buyout",
+     "Mar 5 (AltAssets)"
+    ]
+   ]
+  },
+  {
+   "gp": "Mangrove Equity Partners",
+   "items": [
+    [
+     "Mangrove Investors IV, $250M hard cap",
+     "Lower-middle-market buyout",
+     "Mar 10 (PE Professional)"
+    ]
+   ]
+  },
+  {
+   "gp": "Truelink Capital",
+   "items": [
+    [
+     "Fund II, $2.0B hard cap",
+     "Business services / industrials buyout",
+     "Mar 12 (PE Professional)"
+    ]
+   ]
+  },
+  {
+   "gp": "Apogem Capital",
+   "items": [
+    [
+     "Secondary Fund VII, $1.43B hard cap",
+     "PE secondaries",
+     "Mar 30 (Business Wire)"
+    ],
+    [
+     "Private Equity Fund XI, $597M hard cap",
+     "Lower-middle-market PE",
+     "Sep 8 (Yahoo Finance / Pulse 2.0)"
+    ]
+   ]
+  },
+  {
+   "gp": "OceanSound Partners",
+   "items": [
+    [
+     "Fund III, $3.0B commitments",
+     "Buyout, national security / mission-critical tech",
+     "Apr 1 (Business Wire)"
+    ]
+   ]
+  },
+  {
+   "gp": "L Squared Capital Partners",
+   "items": [
+    [
+     "Fund V, $2.0B hard cap",
+     "Lower-middle-market buyout",
+     "Apr 2 (PE Professional)"
+    ]
+   ]
+  },
+  {
+   "gp": "Guggenheim Investments",
+   "items": [
+    [
+     "Private Debt Fund IV, ~$8.4B total available capital",
+     "Private debt",
+     "Apr 2 (GlobeNewswire)"
+    ]
+   ]
+  },
+  {
+   "gp": "154 Partners",
+   "items": [
+    [
+     "Debut fund, $400M hard cap",
+     "Lower-middle-market buyout",
+     "Apr 9 (AltAssets)"
+    ]
+   ]
+  },
+  {
+   "gp": "Dawson Partners",
+   "items": [
+    [
+     "GP Finance 2, $750M hard cap",
+     "GP finance / private credit",
+     "Apr 10 (Pulse 2.0)"
+    ]
+   ]
+  },
+  {
+   "gp": "Leeds Equity Partners",
+   "items": [
+    [
+     "Fund VIII, $1.9B",
+     "Education / training / information services buyout",
+     "Apr 14 (PE Professional)"
+    ]
+   ]
+  },
+  {
+   "gp": "Court Square Capital Partners",
+   "items": [
+    [
+     "Fund V, $3.8B",
+     "Middle-market buyout",
+     "Apr 14 (PE Professional)"
+    ]
+   ]
+  },
+  {
+   "gp": "Dominus Capital",
+   "items": [
+    [
+     "Dominus Capital Partners IV, >$640M hard cap",
+     "Middle-market business services / industrials buyout",
+     "Apr 16 (PE Professional)"
+    ]
+   ]
+  },
+  {
+   "gp": "Achieve Partners",
+   "items": [
+    [
+     "Workforce Fund II, $450M",
+     "Workforce-focused buyout",
+     "Apr 28 (PE Professional)"
+    ]
+   ]
+  },
+  {
+   "gp": "Boyne Capital",
+   "items": [
+    [
+     "BCM Fund III, $355M LP commitments",
+     "Lower-middle-market buyout",
+     "Apr 28 (PE Professional)"
+    ]
+   ]
+  },
+  {
+   "gp": "THL",
+   "items": [
+    [
+     "Equity Fund X, $6.35B",
+     "Flagship buyout",
+     "May 5 (PE Professional)"
+    ]
+   ]
+  },
+  {
+   "gp": "Twin Bridge Capital Partners",
+   "items": [
+    [
+     "Pacific Street Fund VI, >$855M",
+     "Lower-middle-market buyout",
+     "May 5 (Business Wire)"
+    ]
+   ]
+  },
+  {
+   "gp": "5th Century Partners",
+   "items": [
+    [
+     "Fund II, $276M",
+     "Lower-middle-market buyout",
+     "May 7 (PE Professional)"
+    ]
+   ]
+  },
+  {
+   "gp": "Antares Capital",
+   "items": [
+    [
+     "Senior Loan Fund III (with related vehicles), ~$8.5B",
+     "Senior private credit",
+     "May 12 (Business Wire)"
+    ]
+   ]
+  },
+  {
+   "gp": "Inverness Graham Investments",
+   "items": [
+    [
+     "Fund V, $400M",
+     "Lower-middle-market buyout",
+     "May 13 (Yahoo Finance press release)"
+    ]
+   ]
+  },
+  {
+   "gp": "Avante Capital Partners",
+   "items": [
+    [
+     "SBIC Fund IV, $400M",
+     "Lower-middle-market credit / SBIC",
+     "May 19 (Avante press release)"
+    ]
+   ]
+  },
+  {
+   "gp": "Ampersand Capital Partners",
+   "items": [
+    [
+     "Ampersand 2026 (AMP-26), $1.5B hard cap",
+     "Healthcare / life sciences PE",
+     "Jun 1 (Pulse 2.0)"
+    ]
+   ]
+  },
+  {
+   "gp": "Crescent Capital",
+   "items": [
+    [
+     "Direct Lending Fund IV, $10.8B investable capital",
+     "US direct lending",
+     "Jun 3 (Business Wire)"
+    ]
+   ]
+  },
+  {
+   "gp": "Clearlake Capital",
+   "items": [
+    [
+     "Capital Partners VIII, $14.8B incl. co-invest / SMAs",
+     "Flagship buyout",
+     "Jun 16 (Business Wire)"
+    ]
+   ]
+  },
+  {
+   "gp": "Align Capital Partners",
+   "items": [
+    [
+     "Fund IV $770M + Collaborate Fund II $375M, both at hard cap",
+     "Lower-middle-market buyout / independent-sponsor co-invest",
+     "Jun 18 (PE Professional)"
+    ]
+   ]
+  },
+  {
+   "gp": "Hamilton Lane",
+   "items": [
+    [
+     "Equity Opportunities Fund VI, $3.8B",
+     "Direct equity / co-investment",
+     "Jul 2 (Pulse 2.0)"
+    ]
+   ]
+  },
+  {
+   "gp": "HarbourVest Partners",
+   "items": [
+    [
+     "Co-Investment Fund VII program, ~$4.75B",
+     "Direct co-investment",
+     "Jul 12 (Pulse 2.0)"
+    ]
+   ]
+  },
+  {
+   "gp": "Warren Equity Partners",
+   "items": [
+    [
+     "Fund V / V-A, ~$2.8B hard cap",
+     "Middle-market infrastructure-services buyout",
+     "Jul 14 (PE Professional)"
+    ]
+   ]
+  },
+  {
+   "gp": "Citation Capital",
+   "items": [
+    [
+     "Fund I, $1.2B total",
+     "Mid-cap control buyout",
+     "Jul 14 (Pulse 2.0)"
+    ]
+   ]
+  },
+  {
+   "gp": "GoldenTree",
+   "items": [
+    [
+     "Private Credit Fund II, $2.75B hard cap",
+     "Private credit",
+     "Jul 20 (Pulse 2.0)"
+    ]
+   ]
+  },
+  {
+   "gp": "Golden Gate Capital",
+   "items": [
+    [
+     "Opportunity Fund VII, >$1.5B",
+     "Middle-market buyout",
+     "Jul 20 (Golden Gate press release)"
+    ]
+   ]
+  },
+  {
+   "gp": "TruArc Partners",
+   "items": [
+    [
+     "Fund V, $1.2B",
+     "Lower-middle-market buyout",
+     "Jul 21 (Pulse 2.0)"
+    ]
+   ]
+  },
+  {
+   "gp": "Uplift Investors",
+   "items": [
+    [
+     "Fund I, $670M hard cap",
+     "Services-focused PE",
+     "Jul 21 (PE Professional)"
+    ]
+   ]
+  },
+  {
+   "gp": "Capitol Meridian Partners",
+   "items": [
+    [
+     "Fund II, $1.9B hard cap",
+     "Buyout, national security / government tech / aviation",
+     "Jul 22 (Pulse 2.0)"
+    ]
+   ]
+  },
+  {
+   "gp": "Savano Capital Partners",
+   "items": [
+    [
+     "Fund IV, $252M",
+     "Lower-middle-market buyout",
+     "Jul 23 (Pulse 2.0)"
+    ]
+   ]
+  },
+  {
+   "gp": "Francisco Partners",
+   "items": [
+    [
+     "Fund VIII + Agility IV, $21B combined",
+     "Technology buyout",
+     "Jul 23 (Business Wire)"
+    ]
+   ]
+  },
+  {
+   "gp": "Wind Point Partners",
+   "items": [
+    [
+     "Fund XI, $3.2B",
+     "Middle-market buyout",
+     "Jul 29 (Yahoo Finance / Business Wire)"
+    ]
+   ]
+  },
+  {
+   "gp": "Adams Street Partners",
+   "items": [
+    [
+     "Global Secondary Fund 8, $2.7B (program >$5B)",
+     "PE secondaries",
+     "Aug 3 (Pulse 2.0)"
+    ]
+   ]
+  },
+  {
+   "gp": "Kingswood Capital Management",
+   "items": [
+    [
+     "Opportunities Fund IV $3.1B + Small Cap Fund I $0.9B, both at hard cap",
+     "Special situations / middle-market buyout",
+     "Aug 5 (Pulse 2.0)"
+    ]
+   ]
+  },
+  {
+   "gp": "Continuum Equity Partners",
+   "items": [
+    [
+     "Fund III, $548M",
+     "Lower-middle-market buyout",
+     "Aug 14 (Pulse 2.0)"
+    ]
+   ]
+  },
+  {
+   "gp": "Comvest Credit Partners",
+   "items": [
+    [
+     "Fund VII and related vehicles, $5.4B",
+     "Direct lending",
+     "Aug 14 (Pulse 2.0)"
+    ]
+   ]
+  },
+  {
+   "gp": "Artemis Capital Partners",
+   "items": [
+    [
+     "Fund IV, $254M",
+     "Lower-middle-market buyout",
+     "Sep 21 (PE Professional)"
     ]
    ]
   }
@@ -1376,6 +2203,28 @@
      "Ex-Palantir (Jay Grewal), ex-Carlyle US tech buyout (Evan Mendez), Will Oberndorf",
      "AI-enabled control buyouts, EV $200M–$1B",
      "Oct 16 (WSJ via Private Equity Wire / AltAssets)"
+    ]
+   ]
+  },
+  {
+   "gp": "154 Partners",
+   "items": [
+    [
+     "Debut fund, $400M hard cap",
+     "Ex-Blackstone: Isaac Harrouche, Mike Berlin; David Blitzer named",
+     "Buyout",
+     "Apr 9 (AltAssets)"
+    ]
+   ]
+  },
+  {
+   "gp": "Watch Point Capital",
+   "items": [
+    [
+     "Debut fund, $687M",
+     "Ex-Madison Dearborn Partners: names not published; anchor not published",
+     "National security / government technology PE",
+     "Dec 21 (AltAssets)"
     ]
    ]
   }
