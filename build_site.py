@@ -9,7 +9,7 @@ def dkey(t):
     if c: return max(c)
     q=re.search(r"\bQ([1-4])\b",t)
     return (min(int(q.group(1))*3,12),0) if q else (0,0)
-U=datetime.date.fromisoformat(upd); CUT=U-datetime.timedelta(days=90)
+U=datetime.date.fromisoformat(upd); CUT=U-datetime.timedelta(days=365)
 def when(t):
     m,dd=dkey(t)
     if m==0: return None
@@ -63,7 +63,7 @@ wk+='</tbody></table><div class="foot">Items first added to the page in the past
 tabs=[("new","Added this week",len(nw),wk),("s1","LP Commitments",cnt("s1"),table(P["s1"])),("s2","Under Review",cnt("s2"),table(P["s2"])),
  ("s3","Form D / Raises",n3,T3),("s4a","Raising",cnt("s4a"),table(P["s4a"],("Date","Manager","Fund / target","","Strategy","Source"))),
  ("s4b","Closes",cnt("s4b"),table(P["s4b"],("Date","Manager","Fund / size","","Strategy","Source"))),("s5","Spinouts",cnt("s5"),table(P["s5"],("Date","Manager","Fund / size","Background","Strategy","Source")))]
-stats="".join(f'<div><strong>{v}</strong><span>{l}</span></div>' for v,l in [(len(nw),"Added in past 7 days"),(cnt("s1")+cnt("s2"),"LP commitments"),(cnt("s4a"),"Funds raising"),(cnt("s4b"),"Final closes, last 90 days"),(n3,"New Form D raises"),(U.strftime("%b %d, %Y").replace(" 0"," "),"Last updated")])
+stats="".join(f'<div><strong>{v}</strong><span>{l}</span></div>' for v,l in [(len(nw),"Added in past 7 days"),(cnt("s1")+cnt("s2"),"LP commitments"),(cnt("s4a"),"Funds raising"),(cnt("s4b"),"Final closes, last 12 months"),(n3,"New Form D raises"),(U.strftime("%b %d, %Y").replace(" 0"," "),"Last updated")])
 nav="".join(f'<button data-t="{k}"{" class=on" if k=="new" else ""}>{n} <i>{c}</i></button>' for k,n,c,_ in tabs)
 panes="".join(f'<div class="pane{" on" if k=="new" else ""}" id="p-{k}">{h}</div>' for k,n,c,h in tabs)
 css="""
