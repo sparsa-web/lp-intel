@@ -86,7 +86,7 @@ tr.band td{background:#f3f4f6;color:var(--acc);font-weight:700;font-size:10.5px;
 """
 js="""var B=document.querySelectorAll('.bar button'),P=document.querySelectorAll('.pane');
 B.forEach(function(b){b.onclick=function(){B.forEach(x=>x.classList.remove('on'));P.forEach(x=>x.classList.remove('on'));b.classList.add('on');document.getElementById('p-'+b.dataset.t).classList.add('on')}});
-document.getElementById('q').oninput=function(){var v=this.value.toLowerCase();document.querySelectorAll('tbody tr').forEach(function(r){r.classList.toggle('hide',v&&r.dataset.s.indexOf(v)<0)})}"""
+document.getElementById('q').oninput=function(){var v=this.value.toLowerCase();document.querySelectorAll('tr[data-s]').forEach(function(r){r.classList.toggle('hide',!!v&&r.dataset.s.indexOf(v)<0)})}"""
 page=f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex"><title>LPIntel</title><style>{css}</style></head><body>
 <header><div class="ttl"><h1>LPIntel</h1><div class="sub">US private equity &amp; private credit · fundraising, LP commitments and spinouts</div><div class="asof"><b>As of {e(U.strftime('%b %d, %Y').replace(' 0',' '))}</b><br>Public news, pension board materials and SEC Form D filings · last 90 days</div></div><input id="q" type="search" placeholder="Search…"></header>
