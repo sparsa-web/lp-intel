@@ -89,7 +89,7 @@ B.forEach(function(b){b.onclick=function(){B.forEach(x=>x.classList.remove('on')
 document.getElementById('q').oninput=function(){var v=this.value.toLowerCase();document.querySelectorAll('tr[data-s]').forEach(function(r){r.classList.toggle('hide',!!v&&r.dataset.s.indexOf(v)<0)})}"""
 page=f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex"><title>LPIntel</title><style>{css}</style></head><body>
-<header><div class="ttl"><h1>LPIntel</h1><div class="sub">US private equity &amp; private credit · fundraising, LP commitments and spinouts</div><div class="asof"><b>As of {e(U.strftime('%b %d, %Y').replace(' 0',' '))}</b><br>Public news, pension board materials and SEC Form D filings · last 90 days</div></div><input id="q" type="search" placeholder="Search…"></header>
+<header><div class="ttl"><h1>LPIntel</h1><div class="sub">US private equity &amp; private credit · fundraising, LP commitments and spinouts</div></div><input id="q" type="search" placeholder="Search…"></header>
 <div class="stats">{stats}</div>
 <div class="bar">{nav}</div><main>{panes}</main><script>{js}</script></body></html>"""
 open('index.html','w').write(page); print("built",len(page))
