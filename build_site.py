@@ -68,9 +68,9 @@ panes="".join(f'<div class="pane{" on" if k=="new" else ""}" id="p-{k}">{h}</div
 css="""
 :root{--bg:#fff;--c:#fff;--ink:#1a1a1a;--mut:#666;--line:#d9d9d9;--acc:#1f3864;--chip:#f3f4f6;--grn:#1a1a1a}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:12.5px/1.4 Arial,Helvetica,sans-serif}
-header{padding:16px 24px 10px;display:flex;align-items:baseline;gap:18px;flex-wrap:wrap;border-bottom:2px solid var(--acc);max-width:1200px;margin:0 auto}
+header{padding:18px 24px 12px;display:flex;align-items:center;gap:18px;flex-wrap:wrap;border-bottom:2px solid var(--acc);max-width:1200px;margin:0 auto}
 header h1{margin:0;font:700 22px Georgia,'Times New Roman',serif;color:var(--acc);letter-spacing:0}header span{font-size:11px;color:var(--mut);text-transform:uppercase;letter-spacing:.05em}
-header input{margin-left:auto;border:1px solid var(--line);border-radius:2px;padding:4px 8px;font-size:12px;min-width:170px;font-family:inherit}
+header .sub{font-size:12px;color:var(--mut);margin-top:3px;text-transform:none;letter-spacing:0}header .upd{margin-left:auto;text-align:right;border:1px solid var(--acc);border-left:4px solid var(--acc);padding:5px 12px;border-radius:2px;background:#f6f8fb}header .upd b{display:block;font-size:10px;color:var(--mut);text-transform:uppercase;letter-spacing:.08em;font-weight:600}header .upd em{font:700 17px Georgia,serif;color:var(--acc);font-style:normal}header input{border:1px solid var(--line);border-radius:2px;padding:4px 8px;font-size:12px;min-width:170px;font-family:inherit}
 .bar{max-width:1200px;margin:0 auto;display:flex;gap:0;padding:0 24px;overflow-x:auto;border-bottom:1px solid var(--line)}
 .bar button{border:0;background:none;color:var(--mut);font:600 12px Arial,Helvetica,sans-serif;padding:10px 14px 9px 0;margin-right:14px;cursor:pointer;border-bottom:2px solid transparent;white-space:nowrap}
 .bar button i{font-style:normal;color:#999;font-weight:400;margin-left:4px}
@@ -88,6 +88,6 @@ B.forEach(function(b){b.onclick=function(){B.forEach(x=>x.classList.remove('on')
 document.getElementById('q').oninput=function(){var v=this.value.toLowerCase();document.querySelectorAll('tbody tr').forEach(function(r){r.classList.toggle('hide',v&&r.dataset.s.indexOf(v)<0)})}"""
 page=f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex"><title>LPIntel</title><style>{css}</style></head><body>
-<header><h1>LPIntel</h1><span>PE &amp; private credit · US · {e(CUT.strftime('%b %d'))} – {e(U.strftime('%b %d'))} · updated {e(upd)}</span><input id="q" type="search" placeholder="Search…"></header>
+<header><div class="ttl"><h1>LPIntel</h1><div class="sub">PE &amp; private credit fundraising and LP commitments · US managers · {e(CUT.strftime('%b %d'))} – {e(U.strftime('%b %d, %Y'))}</div></div><div class="upd"><b>Last updated</b><em>{e(U.strftime('%B %d, %Y').replace(' 0',' '))}</em></div><input id="q" type="search" placeholder="Search…"></header>
 <div class="bar">{nav}</div><main>{panes}</main><script>{js}</script></body></html>"""
 open('index.html','w').write(page); print("built",len(page))
