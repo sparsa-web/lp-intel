@@ -63,6 +63,7 @@ wk+='</tbody></table><div class="foot">Items first added to the page in the past
 tabs=[("new","Added this week",len(nw),wk),("s1","LP Commitments",cnt("s1"),table(P["s1"])),("s2","Under Review",cnt("s2"),table(P["s2"])),
  ("s3","Form D / Raises",n3,T3),("s4a","Raising",cnt("s4a"),table(P["s4a"],("Date","Manager","Fund / target","","Strategy","Source"))),
  ("s4b","Closes",cnt("s4b"),table(P["s4b"],("Date","Manager","Fund / size","","Strategy","Source"))),("s5","Spinouts",cnt("s5"),table(P["s5"],("Date","Manager","Fund / size","Background","Strategy","Source")))]
+stats="".join(f'<div><strong>{v}</strong><span>{l}</span></div>' for v,l in [(len(nw),"Added in past 7 days"),(cnt("s1")+cnt("s2"),"LP commitments"),(cnt("s4a"),"Funds raising"),(cnt("s4b"),"Final closes, last 90 days"),(n3,"New Form D raises"),(U.strftime("%b %d, %Y").replace(" 0"," "),"Last updated")])
 nav="".join(f'<button data-t="{k}"{" class=on" if k=="new" else ""}>{n} <i>{c}</i></button>' for k,n,c,_ in tabs)
 panes="".join(f'<div class="pane{" on" if k=="new" else ""}" id="p-{k}">{h}</div>' for k,n,c,h in tabs)
 css="""
@@ -70,7 +71,7 @@ css="""
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:12.5px/1.4 Arial,Helvetica,sans-serif}
 header{padding:18px 24px 12px;display:flex;align-items:center;gap:18px;flex-wrap:wrap;border-bottom:2px solid var(--acc);max-width:1200px;margin:0 auto}
 header h1{margin:0;font:700 22px Georgia,'Times New Roman',serif;color:var(--acc);letter-spacing:0}header span{font-size:11px;color:var(--mut);text-transform:uppercase;letter-spacing:.05em}
-header .sub{font-size:12px;color:var(--mut);margin-top:3px;text-transform:none;letter-spacing:0}header .upd{margin-left:auto;text-align:right;border:1px solid var(--acc);border-left:4px solid var(--acc);padding:5px 12px;border-radius:2px;background:#f6f8fb}header .upd b{display:block;font-size:10px;color:var(--mut);text-transform:uppercase;letter-spacing:.08em;font-weight:600}header .upd em{font:700 17px Georgia,serif;color:var(--acc);font-style:normal}header input{border:1px solid var(--line);border-radius:2px;padding:4px 8px;font-size:12px;min-width:170px;font-family:inherit}
+header .sub{font-size:12px;color:var(--mut);margin-top:3px;text-transform:none;letter-spacing:0}header .updx{margin-left:auto;text-align:right;border:1px solid var(--acc);border-left:4px solid var(--acc);padding:5px 12px;border-radius:2px;background:#f6f8fb}header .upd b{display:block;font-size:10px;color:var(--mut);text-transform:uppercase;letter-spacing:.08em;font-weight:600}header .upd em{font:700 17px Georgia,serif;color:var(--acc);font-style:normal}header .asof{font-size:12px;color:var(--mut);margin-top:6px}header .asof b{color:var(--acc);font-size:13px}.stats{display:flex;flex-wrap:wrap;max-width:1200px;margin:0 auto;padding:10px 24px;gap:0;border-bottom:1px solid var(--line)}.stats div{flex:1;min-width:120px;padding:4px 14px;border-left:1px solid var(--line)}.stats div:first-child{border-left:0;padding-left:0}.stats strong{display:block;font:700 20px Georgia,serif;color:var(--acc)}.stats span{font-size:10px;text-transform:uppercase;letter-spacing:.06em;color:var(--mut)}header input{margin-left:auto;align-self:flex-start;border:1px solid var(--line);border-radius:2px;padding:4px 8px;font-size:12px;min-width:170px;font-family:inherit}
 .bar{max-width:1200px;margin:0 auto;display:flex;gap:0;padding:0 24px;overflow-x:auto;border-bottom:1px solid var(--line)}
 .bar button{border:0;background:none;color:var(--mut);font:600 12px Arial,Helvetica,sans-serif;padding:10px 14px 9px 0;margin-right:14px;cursor:pointer;border-bottom:2px solid transparent;white-space:nowrap}
 .bar button i{font-style:normal;color:#999;font-weight:400;margin-left:4px}
@@ -81,13 +82,14 @@ td{padding:4px 8px 4px 0;vertical-align:top;border-bottom:1px solid #ececec}tr.f
 td.d{white-space:nowrap;color:var(--ink);width:62px;font-variant-numeric:tabular-nums}td.g{font-weight:700;width:190px;color:var(--acc)}td.f{font-weight:600}td.l{color:var(--ink)}td.s,td.o{color:var(--mut)}td.o{font-size:11px;max-width:190px}
 td.g a{color:var(--acc);text-decoration:none}td.g a:hover{text-decoration:underline}tbody tr:hover{background:#f7f8fa}.hide{display:none}
 tr.band td{background:#f3f4f6;color:var(--acc);font-weight:700;font-size:10.5px;text-transform:uppercase;letter-spacing:.07em;padding:5px 8px;border-top:1px solid var(--line)}tr.band i{font-style:normal;color:#888;margin-left:4px;font-weight:400}.foot{color:var(--mut);font-size:11px;padding:8px 0;font-style:italic}
-@media(max-width:760px){td.o,th:last-child,td.s,th:nth-child(5){display:none}td.g{width:auto}th:nth-child(2),td.g{min-width:110px}header,main,.bar{padding-left:12px;padding-right:12px}}
+@media(max-width:760px){td.o,th:last-child,td.s,th:nth-child(5){display:none}td.g{width:auto}th:nth-child(2),td.g{min-width:110px}header,main,.bar,.stats{padding-left:12px;padding-right:12px}}
 """
 js="""var B=document.querySelectorAll('.bar button'),P=document.querySelectorAll('.pane');
 B.forEach(function(b){b.onclick=function(){B.forEach(x=>x.classList.remove('on'));P.forEach(x=>x.classList.remove('on'));b.classList.add('on');document.getElementById('p-'+b.dataset.t).classList.add('on')}});
 document.getElementById('q').oninput=function(){var v=this.value.toLowerCase();document.querySelectorAll('tbody tr').forEach(function(r){r.classList.toggle('hide',v&&r.dataset.s.indexOf(v)<0)})}"""
 page=f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex"><title>LPIntel</title><style>{css}</style></head><body>
-<header><div class="ttl"><h1>LPIntel</h1><div class="sub">PE &amp; private credit fundraising and LP commitments · US managers · {e(CUT.strftime('%b %d'))} – {e(U.strftime('%b %d, %Y'))}</div></div><div class="upd"><b>Last updated</b><em>{e(U.strftime('%B %d, %Y').replace(' 0',' '))}</em></div><input id="q" type="search" placeholder="Search…"></header>
+<header><div class="ttl"><h1>LPIntel</h1><div class="sub">US private equity &amp; private credit · fundraising, LP commitments and spinouts</div><div class="asof"><b>As of {e(U.strftime('%b %d, %Y').replace(' 0',' '))}</b><br>Public news, pension board materials and SEC Form D filings · last 90 days</div></div><input id="q" type="search" placeholder="Search…"></header>
+<div class="stats">{stats}</div>
 <div class="bar">{nav}</div><main>{panes}</main><script>{js}</script></body></html>"""
 open('index.html','w').write(page); print("built",len(page))
