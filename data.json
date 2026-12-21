@@ -648,16 +648,6 @@
    ]
   },
   {
-   "gp": "American Industrial Partners",
-   "items": [
-    [
-     "Next buyout fund, ~$8B under consideration",
-     "Buyout",
-     "Sep 1 (Bloomberg)"
-    ]
-   ]
-  },
-  {
    "gp": "Apollo",
    "items": [
     [
@@ -1093,10 +1083,80 @@
      "Dec 4 (Dealroom)"
     ]
    ]
+  },
+  {
+   "gp": "American Industrial Partners",
+   "items": [
+    [
+     "Capital Fund IX, $8B hard cap (Fund VIII: $5B)",
+     "Buyout",
+     "Dec 17 (PE Professional)"
+    ]
+   ]
+  },
+  {
+   "gp": "Keystone Capital",
+   "items": [
+    [
+     "Origins Fund I, $270M (target $175M)",
+     "Lower-middle-market PE / independent sponsors",
+     "Dec 9 (PE Professional)"
+    ]
+   ]
+  },
+  {
+   "gp": "Argonaut Private Equity",
+   "items": [
+    [
+     "Fund VI, $606M (target $550M)",
+     "Private equity",
+     "Nov 19 (PE Professional)"
+    ]
+   ]
+  },
+  {
+   "gp": "Blue Sea Capital",
+   "items": [
+    [
+     "Fund IV, $800M (target $550M)",
+     "Healthcare PE",
+     "Nov 19 (PE Professional)"
+    ]
+   ]
+  },
+  {
+   "gp": "Gemspring Capital",
+   "items": [
+    [
+     "Fund IV, $3.5B hard cap",
+     "Buyout",
+     "Nov 17 (PE Professional)"
+    ]
+   ]
+  },
+  {
+   "gp": "GEM Independent Sponsors",
+   "items": [
+    [
+     "Fund II, $685M hard cap",
+     "Independent-sponsor PE",
+     "Oct 30 (PE Professional)"
+    ]
+   ]
+  },
+  {
+   "gp": "Rising Point Capital",
+   "items": [
+    [
+     "Fund I, $325M (target $250M)",
+     "Debut PE fund",
+     "Oct 1 (PE Professional)"
+    ]
+   ]
   }
  ],
  "meta": {
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "log": [
    {
     "date": "2026-12-12",
@@ -1229,6 +1289,48 @@
     "section": "s4b",
     "gp": "Carousel Capital",
     "line": "Carousel Capital Partners VII, $850M hard cap — Dec 4"
+   },
+   {
+    "date": "2026-12-21",
+    "section": "s4b",
+    "gp": "American Industrial Partners",
+    "line": "Capital Fund IX, $8B hard cap (Fund VIII: $5B) — Buyout — Dec 17 (PE Professional)"
+   },
+   {
+    "date": "2026-12-21",
+    "section": "s4b",
+    "gp": "Keystone Capital",
+    "line": "Origins Fund I, $270M (target $175M) — Lower-middle-market PE / independent sponsors — Dec 9 (PE Professional)"
+   },
+   {
+    "date": "2026-12-21",
+    "section": "s4b",
+    "gp": "Argonaut Private Equity",
+    "line": "Fund VI, $606M (target $550M) — Private equity — Nov 19 (PE Professional)"
+   },
+   {
+    "date": "2026-12-21",
+    "section": "s4b",
+    "gp": "Blue Sea Capital",
+    "line": "Fund IV, $800M (target $550M) — Healthcare PE — Nov 19 (PE Professional)"
+   },
+   {
+    "date": "2026-12-21",
+    "section": "s4b",
+    "gp": "Gemspring Capital",
+    "line": "Fund IV, $3.5B hard cap — Buyout — Nov 17 (PE Professional)"
+   },
+   {
+    "date": "2026-12-21",
+    "section": "s4b",
+    "gp": "GEM Independent Sponsors",
+    "line": "Fund II, $685M hard cap — Independent-sponsor PE — Oct 30 (PE Professional)"
+   },
+   {
+    "date": "2026-12-21",
+    "section": "s4b",
+    "gp": "Rising Point Capital",
+    "line": "Fund I, $325M (target $250M) — Debut PE fund — Oct 1 (PE Professional)"
    }
   ]
  },
