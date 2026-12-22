@@ -15,7 +15,7 @@ Repo contents: data.json (all entries), build_site.py (renders index.html), this
    - Excluded managers: Brookfield and any CRE manager, Lone Star.
    - Nothing unsourced. If sources conflict, keep the better-sourced figure.
 5. Do not drop old entries by age. Remove an entry only if it is wrong, superseded (e.g. an active raise that has since closed moves from s4a to s4b) or violates the rules. Log new items in meta.log (see Page format).
-6. Run `python3 build_site.py`, commit data.json and index.html, push to main. Commit message: "LPIntel update <date> (+N items)".
+6. Run `python3 build_site.py`, commit data.json, index.html and LPIntel.xlsx, push to main. Commit message: "LPIntel update <date> (+N items)".
 7. Do not publish the relationship-manager mapping or watchlist markers. They stay out of the public page.
 
 ## Page format

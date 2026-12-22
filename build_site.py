@@ -71,7 +71,7 @@ css="""
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:12.5px/1.4 Arial,Helvetica,sans-serif}
 header{padding:18px 24px 12px;display:flex;align-items:center;gap:18px;flex-wrap:wrap;border-bottom:2px solid var(--acc);max-width:1200px;margin:0 auto}
 header h1{margin:0;font:700 22px Georgia,'Times New Roman',serif;color:var(--acc);letter-spacing:0}header span{font-size:11px;color:var(--mut);text-transform:uppercase;letter-spacing:.05em}
-header .sub{font-size:12px;color:var(--mut);margin-top:3px;text-transform:none;letter-spacing:0}header .updx{margin-left:auto;text-align:right;border:1px solid var(--acc);border-left:4px solid var(--acc);padding:5px 12px;border-radius:2px;background:#f6f8fb}header .upd b{display:block;font-size:10px;color:var(--mut);text-transform:uppercase;letter-spacing:.08em;font-weight:600}header .upd em{font:700 17px Georgia,serif;color:var(--acc);font-style:normal}header .asof{font-size:12px;color:var(--mut);margin-top:6px}header .asof b{color:var(--acc);font-size:13px}.stats{display:flex;flex-wrap:wrap;max-width:1200px;margin:0 auto;padding:10px 24px;gap:0;border-bottom:1px solid var(--line)}.stats div{flex:1;min-width:120px;padding:4px 14px;border-left:1px solid var(--line)}.stats div:first-child{border-left:0;padding-left:0}.stats strong{display:block;font:700 20px Georgia,serif;color:var(--acc)}.stats span{font-size:10px;text-transform:uppercase;letter-spacing:.06em;color:var(--mut)}.bar .upd2{margin-left:auto;align-self:center;font-size:12px;color:var(--mut);white-space:nowrap}.bar .upd2 b{color:var(--acc)}header input{margin-left:auto;align-self:flex-start;border:1px solid var(--line);border-radius:2px;padding:4px 8px;font-size:12px;min-width:170px;font-family:inherit}
+header .sub{font-size:12px;color:var(--mut);margin-top:3px;text-transform:none;letter-spacing:0}header .updx{margin-left:auto;text-align:right;border:1px solid var(--acc);border-left:4px solid var(--acc);padding:5px 12px;border-radius:2px;background:#f6f8fb}header .upd b{display:block;font-size:10px;color:var(--mut);text-transform:uppercase;letter-spacing:.08em;font-weight:600}header .upd em{font:700 17px Georgia,serif;color:var(--acc);font-style:normal}header .asof{font-size:12px;color:var(--mut);margin-top:6px}header .asof b{color:var(--acc);font-size:13px}.stats{display:flex;flex-wrap:wrap;max-width:1200px;margin:0 auto;padding:10px 24px;gap:0;border-bottom:1px solid var(--line)}.stats div{flex:1;min-width:120px;padding:4px 14px;border-left:1px solid var(--line)}.stats div:first-child{border-left:0;padding-left:0}.stats strong{display:block;font:700 20px Georgia,serif;color:var(--acc)}.stats span{font-size:10px;text-transform:uppercase;letter-spacing:.06em;color:var(--mut)}.bar .upd2{margin-left:auto;align-self:center;font-size:12px;color:var(--mut);white-space:nowrap}.bar .upd2 b{color:var(--acc)}header .dl{margin-left:auto;align-self:flex-start;border:1px solid var(--acc);background:var(--acc);color:#fff;text-decoration:none;border-radius:2px;padding:5px 10px;font-size:12px;font-weight:600}header input{margin-left:0;align-self:flex-start;border:1px solid var(--line);border-radius:2px;padding:4px 8px;font-size:12px;min-width:170px;font-family:inherit}
 .bar{max-width:1200px;margin:0 auto;display:flex;gap:0;padding:0 24px;overflow-x:auto;border-bottom:1px solid var(--line)}
 .bar button{border:0;background:none;color:var(--mut);font:600 12px Arial,Helvetica,sans-serif;padding:10px 14px 9px 0;margin-right:14px;cursor:pointer;border-bottom:2px solid transparent;white-space:nowrap}
 .bar button i{font-style:normal;color:#999;font-weight:400;margin-left:4px}
@@ -87,8 +87,41 @@ tr.band td{background:#f3f4f6;color:var(--acc);font-weight:700;font-size:10.5px;
 js="""var B=document.querySelectorAll('.bar button'),P=document.querySelectorAll('.pane');
 B.forEach(function(b){b.onclick=function(){B.forEach(x=>x.classList.remove('on'));P.forEach(x=>x.classList.remove('on'));b.classList.add('on');document.getElementById('p-'+b.dataset.t).classList.add('on')}});
 document.getElementById('q').oninput=function(){var v=this.value.toLowerCase();document.querySelectorAll('tr[data-s]').forEach(function(r){r.classList.toggle('hide',!!v&&r.dataset.s.indexOf(v)<0)})}"""
+
+# ---- Excel export (same filtered data as the page) ----
+from openpyxl import Workbook
+from openpyxl.styles import Font,PatternFill,Alignment
+from openpyxl.utils import get_column_letter
+wb=Workbook(); wb.remove(wb.active)
+def sheet(name,heads,rows,widths):
+    ws=wb.create_sheet(name); ws.append(heads)
+    for c in ws[1]: c.font=Font(bold=True,color="FFFFFF"); c.fill=PatternFill("solid",fgColor="1F3864")
+    for r in rows: ws.append(r)
+    for i,w in enumerate(widths,1): ws.column_dimensions[get_column_letter(i)].width=w
+    for row in ws.iter_rows(min_row=2):
+        for c in row: c.alignment=Alignment(wrap_text=True,vertical="top")
+    ws.freeze_panes="A2"; ws.auto_filter.ref=ws.dimensions
+def xrows(rows):
+    out=[]
+    for r in rows:
+        for i in r['items']:
+            f,lp,st,dt=i if len(i)==4 else (i[0],"",i[1],i[2])
+            out.append([when(dt),r['gp'],f,lp,st,dt])
+    return out
+H=["Date","Manager","Fund / size","LP","Strategy","Source / date text"]; W=[12,28,50,40,32,32]
+sheet("Added this week",["Section","Deal date","Manager","What was added"],[[FULL[x['section']],when(x['line']) or datetime.date.fromisoformat(x['date']),x['gp'],x['line']] for x in nw],[28,12,28,90])
+sheet("LP Commitments",H,xrows(P["s1"]),W); sheet("Under Review",H,xrows(P["s2"]),W)
+sheet("Form D Raises",["Date","Manager","Raise"],[[when(r['text']),r['gp'],r['text']] for r in sorted([r for r in d['s3'] if keep(r['text'])],key=lambda r:when(r['text']),reverse=True)],[12,28,90])
+sheet("Raising",["Date","Manager","Fund / target","","Strategy","Source / date text"],xrows(P["s4a"]),W)
+sheet("Closes",["Date","Manager","Fund / size","","Strategy","Source / date text"],xrows(P["s4b"]),W)
+sheet("Spinouts",["Date","Manager","Fund / size","Background","Strategy","Source / date text"],xrows(P["s5"]),W)
+for ws in wb:
+    for row in ws.iter_rows(min_row=2,max_col=1 if ws.title not in("Added this week",) else 2):
+        for c in row:
+            if isinstance(c.value,datetime.date): c.number_format="mmm d, yyyy"
+wb.save('LPIntel.xlsx')
 page=f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex"><title>LPIntel</title><style>{css}</style></head><body>
-<header><div class="ttl"><h1>LPIntel</h1><div class="sub">US private equity &amp; private credit · fundraising, LP commitments and spinouts</div></div><input id="q" type="search" placeholder="Search…"></header>
+<header><div class="ttl"><h1>LPIntel</h1><div class="sub">US private equity &amp; private credit · fundraising, LP commitments and spinouts</div></div><a class="dl" href="LPIntel.xlsx" download>Download Excel</a><input id="q" type="search" placeholder="Search…"></header>
 <div class="bar">{nav}<span class="upd2">Last updated <b>{e(U.strftime("%b %d, %Y").replace(" 0"," "))}</b></span></div><main>{panes}</main><script>{js}</script></body></html>"""
 open('index.html','w').write(page); print("built",len(page))
