@@ -122,6 +122,6 @@ for ws in wb:
 wb.save('LPIntel.xlsx')
 page=f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex"><title>LPIntel</title><style>{css}</style></head><body>
-<header><div class="ttl"><h1>LPIntel</h1><div class="sub">US private equity &amp; private credit · fundraising, LP commitments and spinouts</div></div><a class="dl" href="LPIntel.xlsx" download>Download Excel</a><input id="q" type="search" placeholder="Search…"></header>
+<header><div class="ttl"><h1>LPIntel</h1><div class="sub">US private equity &amp; private credit · fundraising, LP commitments and spinouts</div></div><a class="dl" href="LPIntel.xlsx" download>Export to Excel</a><input id="q" type="search" placeholder="Search…"></header>
 <div class="bar">{nav}<span class="upd2">Last updated <b>{e(U.strftime("%b %d, %Y").replace(" 0"," "))}</b></span></div><main>{panes}</main><script>{js}</script></body></html>"""
 open('index.html','w').write(page); print("built",len(page))
