@@ -3726,6 +3726,11 @@
    "gp": "Banner Ridge Partners",
    "items": [
     [
+     "DSCO Fund III, $1.26B hard cap",
+     "Opportunistic credit co-investments / early secondaries",
+     "Dec 21 (HedgeCo.Net)"
+    ],
+    [
      "Fund VI, $4.2B hard cap",
      "PE secondaries",
      "Jan 7 (AltAssets)"
@@ -5114,7 +5119,7 @@
   }
  ],
  "meta": {
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "log": [
    {
     "date": "2026-12-12",
@@ -5289,6 +5294,12 @@
     "section": "s4b",
     "gp": "Rising Point Capital",
     "line": "Fund I, $325M (target $250M) — Debut PE fund — Oct 1 (PE Professional)"
+   },
+   {
+    "date": "2026-12-24",
+    "section": "s4b",
+    "gp": "Banner Ridge Partners",
+    "line": "DSCO Fund III, $1.26B hard cap — Opportunistic credit co-investments / early secondaries — Dec 21 (HedgeCo.Net)"
    }
   ]
  },
