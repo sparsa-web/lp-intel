@@ -5116,10 +5116,20 @@
      "Oct 30 (ESG News (Q3 earnings))"
     ]
    ]
+  },
+  {
+   "gp": "Mirror Partners",
+   "items": [
+    [
+     "Fund II, $130M+ (target $100M)",
+     "Small secondaries (LP interests, deals <$10M)",
+     "Dec 3 (citybiz)"
+    ]
+   ]
   }
  ],
  "meta": {
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "log": [
    {
     "date": "2026-12-12",
@@ -5300,6 +5310,12 @@
     "section": "s4b",
     "gp": "Banner Ridge Partners",
     "line": "DSCO Fund III, $1.26B hard cap — Opportunistic credit co-investments / early secondaries — Dec 21 (HedgeCo.Net)"
+   },
+   {
+    "date": "2026-12-25",
+    "section": "s4b",
+    "gp": "Mirror Partners",
+    "line": "Fund II, $130M+ (target $100M) — Small secondaries — Dec 3 (citybiz)"
    }
   ]
  },
