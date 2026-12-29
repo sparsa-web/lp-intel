@@ -3086,16 +3086,6 @@
    ]
   },
   {
-   "gp": "Godspeed Capital",
-   "items": [
-    [
-     "Fund IV, $1B target",
-     "Lower-middle-market PE",
-     "Nov 26 (PEI)"
-    ]
-   ]
-  },
-  {
    "gp": "H.I.G. Capital",
    "items": [
     [
@@ -5126,10 +5116,20 @@
      "Dec 3 (citybiz)"
     ]
    ]
+  },
+  {
+   "gp": "Godspeed Capital",
+   "items": [
+    [
+     "Fund IV, $1.4B total ($1.35B hard cap + ~$50M GP affiliates); ~2x oversubscribed",
+     "Lower-middle-market PE (defense & government)",
+     "Dec 17 (Business Wire)"
+    ]
+   ]
   }
  ],
  "meta": {
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "log": [
    {
     "date": "2026-12-12",
@@ -5316,6 +5316,12 @@
     "section": "s4b",
     "gp": "Mirror Partners",
     "line": "Fund II, $130M+ (target $100M) — Small secondaries — Dec 3 (citybiz)"
+   },
+   {
+    "date": "2026-12-29",
+    "section": "s4b",
+    "gp": "Godspeed Capital",
+    "line": "Fund IV, $1.4B total ($1.35B hard cap + ~$50M GP affiliates); ~2x oversubscribed — Lower-middle-market PE (defense & government) — Dec 17 (Business Wire)"
    }
   ]
  },
